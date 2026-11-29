@@ -23,8 +23,8 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
+|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|2|
 |[magnesium](/docs/definitions/resource/magnesium)|Resource|1.6 kg|
-|[steel sheet](/docs/definitions/part/steel-sheet)|Part|2|
 |[steel wire](/docs/definitions/part/steel-wire)|Part|40|
 
 ## Products
@@ -32,11 +32,12 @@ hide_summary: true
 
 | Produce      | Amount |
 |--------:|:------|
+|[Steel scrap](/docs/definitions/resource/steel-scrap)|2.4 kg|
 |[rover wheel](/docs/definitions/part/rover-wheel)|4|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

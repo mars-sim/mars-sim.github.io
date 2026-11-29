@@ -14,9 +14,9 @@ hide_summary: true
 |Type:|Manufacture|
 |Skill Level:|0|
 |Tech Level:|0|
-|Process Time:|10.0 millisols|
+|Process Time:|50.0 millisols|
 |Tooling:|Metalwork|
-|Work Level:|50.0 millisols|
+|Work Level:|15.0 millisols|
 |Power Required:|0.3 kW/hr|
 
 ## Inputs
@@ -32,11 +32,11 @@ hide_summary: true
 
 | Produce      | Amount |
 |--------:|:------|
-|[steel sheet](/docs/definitions/part/steel-sheet)|1|
+|[Steel sheet](/docs/definitions/part/steel-sheet)|1|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

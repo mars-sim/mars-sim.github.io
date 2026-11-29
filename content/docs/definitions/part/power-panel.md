@@ -13,18 +13,18 @@ no description available.
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|5.0 kg|
+|Mass:|4.8 kg|
 |Type:|Electrical|
 
 ## Made by Manufacturing Process
 
-- [Make Power Panel](/docs/definitions/process/make-power-panel)
-- [Make Power Panel with Styrene](/docs/definitions/process/make-power-panel-with-styrene)
+- [Make power panel](/docs/definitions/process/make-power-panel)
+- [Make power panel with Styrene](/docs/definitions/process/make-power-panel-with-styrene)
 
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

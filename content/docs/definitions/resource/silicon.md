@@ -19,21 +19,22 @@ An element.
  
 ## Made by Manufacturing Process
 
-- [Draw optical fiber glass](/docs/definitions/process/draw-optical-fiber-glass)
+- [Convert to high purity silicon](/docs/definitions/process/convert-to-high-purity-silicon)
+- [Fabricate light emitting diode bulb](/docs/definitions/process/fabricate-light-emitting-diode-bulb)
+- [Fabricate microcontroller](/docs/definitions/process/fabricate-microcontroller)
 
 ## Used by Manufacturing Process
 
+- [Make alloy gears](/docs/definitions/process/make-alloy-gears)
 - [Fabricate solar panel](/docs/definitions/process/fabricate-solar-panel)
-- [Fabricate semiconductor wafer](/docs/definitions/process/fabricate-semiconductor-wafer)
-- [Manufacture capacitors](/docs/definitions/process/manufacture-capacitors)
-- [Manufacture capacitors with Aluminum oxide](/docs/definitions/process/manufacture-capacitors-with-aluminum-oxide)
-- [Manufacture diodes](/docs/definitions/process/manufacture-diodes)
-- [Manufacture diodes with Aluminum oxide](/docs/definitions/process/manufacture-diodes-with-aluminum-oxide)
+- [Source high purity quartz](/docs/definitions/process/source-high-purity-quartz)
+- [Manufacture diode](/docs/definitions/process/manufacture-diode)
+- [Manufacture power transistor](/docs/definitions/process/manufacture-power-transistor)
 
 
     
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

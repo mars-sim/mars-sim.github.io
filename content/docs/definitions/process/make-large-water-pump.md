@@ -23,22 +23,24 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[aluminum wire](/docs/definitions/part/aluminum-wire)|Part|5|
-|[electrical wire](/docs/definitions/part/electrical-wire)|Part|10|
-|[iron ingot](/docs/definitions/part/iron-ingot)|Part|2|
-|[steel sheet](/docs/definitions/part/steel-sheet)|Part|2|
-|[wire connector](/docs/definitions/part/wire-connector)|Part|10|
+|[Aluminum wire](/docs/definitions/part/aluminum-wire)|Part|2|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|10|
+|[Iron ingot](/docs/definitions/part/iron-ingot)|Part|1|
+|[Steel ingot](/docs/definitions/part/steel-ingot)|Part|1|
+|[Wire connector](/docs/definitions/part/wire-connector)|Part|10|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[water pump large](/docs/definitions/part/water-pump-large)|1|
+|[Iron scrap](/docs/definitions/resource/iron-scrap)|2.0 kg|
+|[Steel scrap](/docs/definitions/resource/steel-scrap)|1.638 kg|
+|[water pump large](/docs/definitions/part/water-pump-large)|2|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

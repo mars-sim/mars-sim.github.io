@@ -1,6 +1,6 @@
 ---
-title: Food Recipe - Extract Soy Protein from Soy Flour
-linkTitle: Extract Soy Protein from Soy Flour
+title: Food Recipe - Extract Soy Protein from Soy flour
+linkTitle: Extract Soy Protein from Soy flour
 toc_hide: true
 hide_summary: true
 ---
@@ -23,7 +23,7 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Soy Flour](/docs/definitions/resource/soy-flour)|Resource|1.0 kg|
+|[Soy flour](/docs/definitions/resource/soy-flour)|Resource|1.0 kg|
 |[Water](/docs/definitions/resource/water)|Resource|3.0 kg|
 
 ## Outcomes
@@ -31,11 +31,12 @@ hide_summary: true
 
 | Produce      | Amount |
 |--------:|:------|
+|[Grey water](/docs/definitions/resource/grey-water)|3.0 kg|
 |[Soy Protein](/docs/definitions/resource/soy-protein)|1.0 kg|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

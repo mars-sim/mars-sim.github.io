@@ -18,18 +18,17 @@ A biopolymer sensor that can be printed on a wide range of materials &#10;&#9;&#
 
 ## Made by Manufacturing Process
 
-- [Make biosensor](/docs/definitions/process/make-biosensor)
-- [Make biosensor with Soy fiber](/docs/definitions/process/make-biosensor-with-soy-fiber)
-- [Make biosensor with Polyester fiber](/docs/definitions/process/make-biosensor-with-polyester-fiber)
+- [Fabricate biosensor](/docs/definitions/process/fabricate-biosensor)
+- [Fabricate biosensor with Polyester fiber](/docs/definitions/process/fabricate-biosensor-with-polyester-fiber)
 
 ## Used by Manufacturing Process
 
-- [Assemble a RepairBot](/docs/definitions/process/assemble-a-repairbot)
+- [Assemble repairBot](/docs/definitions/process/assemble-repairbot)
 - [Assemble EVA suit](/docs/definitions/process/assemble-eva-suit)
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

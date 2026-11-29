@@ -13,20 +13,22 @@ hide_summary: true
 |--------:|:------|
 |Type:|Manufacture|
 |Skill Level:|2|
-|Tech Level:|1|
-|Process Time:|50.0 millisols|
+|Tech Level:|2|
+|Process Time:|20.0 millisols|
 |Tooling:|Soldering|
-|Work Level:|200.0 millisols|
+|Work Level:|50.0 millisols|
 |Power Required:|1.0 kW/hr|
 
 ## Inputs
 
 | Input      | Amount |
 |--------:|:------|
+|[Polycarbonate resin](/docs/definitions/resource/polycarbonate-resin)|Resource|0.4 kg|
+|[Power supply](/docs/definitions/part/power-supply)|Part|1|
 |[Stepper Motor](/docs/definitions/part/stepper-motor)|Part|1|
+|[Thermoplastic elastomer](/docs/definitions/resource/thermoplastic-elastomer)|Resource|0.011 kg|
 |[aluminum wire](/docs/definitions/part/aluminum-wire)|Part|1|
 |[electrical wire](/docs/definitions/part/electrical-wire)|Part|1|
-|[plastic sheet](/docs/definitions/part/plastic-sheet)|Part|1|
 |[wire connector](/docs/definitions/part/wire-connector)|Part|5|
 
 ## Products
@@ -38,7 +40,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

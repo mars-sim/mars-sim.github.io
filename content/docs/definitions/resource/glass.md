@@ -20,22 +20,30 @@ For making vessels
 
 ## Used by Manufacturing Process
 
+- [Make clear glass bottle](/docs/definitions/process/make-clear-glass-bottle)
+- [Make glass sheet](/docs/definitions/process/make-glass-sheet)
 - [Make helmet visor](/docs/definitions/process/make-helmet-visor)
+- [Manufacture rover windshield](/docs/definitions/process/manufacture-rover-windshield)
+- [Fabricate wind turbine blade with Glass](/docs/definitions/process/fabricate-wind-turbine-blade-with-glass)
 - [Fabricate solar panel](/docs/definitions/process/fabricate-solar-panel)
-- [Fabricate solar parabolic mirror](/docs/definitions/process/fabricate-solar-parabolic-mirror)
+- [Manufacture solar parabolic mirror](/docs/definitions/process/manufacture-solar-parabolic-mirror)
+- [Manufacture LCD screen](/docs/definitions/process/manufacture-lcd-screen)
+- [Fabricate memory module](/docs/definitions/process/fabricate-memory-module)
+- [Fabricate microcontroller](/docs/definitions/process/fabricate-microcontroller)
+- [Make light emitting diode kit](/docs/definitions/process/make-light-emitting-diode-kit)
+- [Fabricate carbon dioxide laser](/docs/definitions/process/fabricate-carbon-dioxide-laser)
+- [Manufacture optical lens](/docs/definitions/process/manufacture-optical-lens)
+- [Manufacture optical prism](/docs/definitions/process/manufacture-optical-prism)
 - [Manufacture optical cable](/docs/definitions/process/manufacture-optical-cable)
-- [Manufacture helium neon laser](/docs/definitions/process/manufacture-helium-neon-laser)
+- [Fabricate helium neon laser](/docs/definitions/process/fabricate-helium-neon-laser)
 - [Make ceramic electrolyte](/docs/definitions/process/make-ceramic-electrolyte)
-- [Make ceramic electrolyte with Aluminum oxide](/docs/definitions/process/make-ceramic-electrolyte-with-aluminum-oxide)
-- [Make methane solid oxide fuel cells](/docs/definitions/process/make-methane-solid-oxide-fuel-cells)
-- [Make methane solid oxide fuel cells with Aluminum oxide](/docs/definitions/process/make-methane-solid-oxide-fuel-cells-with-aluminum-oxide)
-- [Make methanol fuel cells](/docs/definitions/process/make-methanol-fuel-cells)
-- [Make methanol fuel cells with Aluminum oxide](/docs/definitions/process/make-methanol-fuel-cells-with-aluminum-oxide)
+- [Manufacture methane solid oxide fuel cells](/docs/definitions/process/manufacture-methane-solid-oxide-fuel-cells)
+- [Manufacture methanol fuel cells](/docs/definitions/process/manufacture-methanol-fuel-cells)
 
 
     
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

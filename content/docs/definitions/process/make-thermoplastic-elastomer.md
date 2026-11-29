@@ -25,18 +25,18 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Carbon](/docs/definitions/resource/carbon)|Resource|7.8 kg|
+|[Carbon](/docs/definitions/resource/carbon)|Resource|6.0 kg|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[Thermoplastic Elastomer](/docs/definitions/resource/thermoplastic-elastomer)|6.0 kg|
+|[Thermoplastic elastomer](/docs/definitions/resource/thermoplastic-elastomer)|6.0 kg|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

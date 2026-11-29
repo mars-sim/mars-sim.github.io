@@ -13,9 +13,9 @@ hide_summary: true
 |--------:|:------|
 |Type:|Manufacture|
 |Skill Level:|2|
-|Tech Level:|2|
+|Tech Level:|4|
 |Process Time:|20.0 millisols|
-|Tooling:|Soldering|
+|Tooling:|Fabrication|
 |Work Level:|60.0 millisols|
 |Power Required:|0.2 kW/hr|
 
@@ -23,8 +23,8 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
+|[Iron ingot](/docs/definitions/part/iron-ingot)|Part|1|
 |[electrical wire](/docs/definitions/part/electrical-wire)|Part|6|
-|[iron sheet](/docs/definitions/part/iron-sheet)|Part|1|
 
 ## Products
 
@@ -32,11 +32,11 @@ hide_summary: true
 | Produce      | Amount |
 |--------:|:------|
 |[Bot Arm](/docs/definitions/part/bot-arm)|2|
-|[iron scrap](/docs/definitions/part/iron-scrap)|2|
+|[Iron scrap](/docs/definitions/resource/iron-scrap)|3.3 kg|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

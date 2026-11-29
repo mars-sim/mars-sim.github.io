@@ -24,14 +24,14 @@ hide_summary: true
 - [Convert bio-based oil into hydraulic fluid with Garlic Oil](/docs/definitions/process/convert-bio-based-oil-into-hydraulic-fluid-with-garlic-oil)
 - [Convert bio-based oil into hydraulic fluid with Sesame Oil](/docs/definitions/process/convert-bio-based-oil-into-hydraulic-fluid-with-sesame-oil)
 - [Convert bio-based oil into hydraulic fluid with Olive Oil](/docs/definitions/process/convert-bio-based-oil-into-hydraulic-fluid-with-olive-oil)
-- [Convert bio-based oil into hydraulic fluid with Soybean Oil](/docs/definitions/process/convert-bio-based-oil-into-hydraulic-fluid-with-soybean-oil)
 - [Convert bio-based oil into hydraulic fluid with Fish Oil](/docs/definitions/process/convert-bio-based-oil-into-hydraulic-fluid-with-fish-oil)
+- [Convert bio-based oil into hydraulic fluid with Soybean Oil](/docs/definitions/process/convert-bio-based-oil-into-hydraulic-fluid-with-soybean-oil)
 - [Convert bio-based oil into hydraulic fluid with Peanut Oil](/docs/definitions/process/convert-bio-based-oil-into-hydraulic-fluid-with-peanut-oil)
 
 
     
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

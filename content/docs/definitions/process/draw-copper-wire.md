@@ -17,24 +17,24 @@ hide_summary: true
 |Process Time:|20.0 millisols|
 |Tooling:|3D Printer|
 |Work Level:|30.0 millisols|
-|Power Required:|2.0 kW/hr|
+|Power Required:|0.2 kW/hr|
 
 ## Inputs
 
 | Input      | Amount |
 |--------:|:------|
-|[copper sheet](/docs/definitions/part/copper-sheet)|Part|1|
+|[Copper sheet](/docs/definitions/part/copper-sheet)|Part|1|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[copper wire](/docs/definitions/part/copper-wire)|17|
+|[Copper wire](/docs/definitions/part/copper-wire)|18|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

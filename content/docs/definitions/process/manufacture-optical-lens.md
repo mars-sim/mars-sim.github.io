@@ -15,7 +15,7 @@ hide_summary: true
 |Skill Level:|2|
 |Tech Level:|2|
 |Process Time:|300.0 millisols|
-|Tooling:|3D Printer|
+|Tooling:|Fabrication|
 |Work Level:|90.0 millisols|
 |Power Required:|0.5 kW/hr|
 
@@ -23,18 +23,18 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[glass sheet](/docs/definitions/part/glass-sheet)|Part|1|
+|[Glass](/docs/definitions/resource/glass)|Resource|1.0 kg|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[optical lens](/docs/definitions/part/optical-lens)|5|
+|[Optical lens](/docs/definitions/part/optical-lens)|5|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

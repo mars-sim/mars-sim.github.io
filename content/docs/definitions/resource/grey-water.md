@@ -21,7 +21,7 @@ Sewage water from washing, bathing, cooking and cleaning and can be converted in
 
 - [Make pulp from cane fiber and crop waste](/docs/definitions/process/make-pulp-from-cane-fiber-and-crop-waste)
 - [Make pulp from cane fiber and crop waste (large batch)](/docs/definitions/process/make-pulp-from-cane-fiber-and-crop-waste--large-batch-)
-- [Do hydrogen iron reduction](/docs/definitions/process/do-hydrogen-iron-reduction)
+- [Reduce iron oxide with hydrogen](/docs/definitions/process/reduce-iron-oxide-with-hydrogen)
 - [Bake regolith brick](/docs/definitions/process/bake-regolith-brick)
 - [Bake sand brick](/docs/definitions/process/bake-sand-brick)
 
@@ -43,16 +43,27 @@ Sewage water from washing, bathing, cooking and cleaning and can be converted in
 - [Make Tofu and Tempeh from Soybeans and Epsom Salt (large batch)](/docs/definitions/food/make-tofu-and-tempeh-from-soybeans-and-epsom-salt--large-batch-)
 - [Make Tofu, Soymilk, and Tempeh from Soybeans and Vinegar](/docs/definitions/food/make-tofu--soymilk--and-tempeh-from-soybeans-and-vinegar)
 - [Make Tofu, Soymilk, and Tempeh from Soybeans and Epsom Salt](/docs/definitions/food/make-tofu--soymilk--and-tempeh-from-soybeans-and-epsom-salt)
-- [Process Brown Rice into Rice Flour](/docs/definitions/food/process-brown-rice-into-rice-flour)
-- [Process Wheat into Wheat Flour](/docs/definitions/food/process-wheat-into-wheat-flour)
+- [Process Brown Rice into Rice flour](/docs/definitions/food/process-brown-rice-into-rice-flour)
+- [Process Wheat into Wheat flour](/docs/definitions/food/process-wheat-into-wheat-flour)
+- [Extract Soy Protein from Soy flour](/docs/definitions/food/extract-soy-protein-from-soy-flour)
 - [Make Veggie Patty from Quinoa Tempeh and Spice](/docs/definitions/food/make-veggie-patty-from-quinoa-tempeh-and-spice)
+- [Make Veggie Patty from Quinoa Tempeh and Spice with white rice](/docs/definitions/food/make-veggie-patty-from-quinoa-tempeh-and-spice-with-white-rice)
+- [Make Veggie Patty from Quinoa Tempeh and Spice with Spirulina](/docs/definitions/food/make-veggie-patty-from-quinoa-tempeh-and-spice-with-spirulina)
+- [Make Veggie Patty from Quinoa Tempeh and Spice with sugarcane juice](/docs/definitions/food/make-veggie-patty-from-quinoa-tempeh-and-spice-with-sugarcane-juice)
+- [Make Veggie Patty from Quinoa Tempeh and Spice with honey](/docs/definitions/food/make-veggie-patty-from-quinoa-tempeh-and-spice-with-honey)
+- [Bake Wheat Bun from Wheat flour](/docs/definitions/food/bake-wheat-bun-from-wheat-flour)
+- [Make Wheat Noodles from Wheat flour](/docs/definitions/food/make-wheat-noodles-from-wheat-flour)
+- [Make Rice Noodles from Rice flour](/docs/definitions/food/make-rice-noodles-from-rice-flour)
 - [Make Rice Vinegar by Fermentation](/docs/definitions/food/make-rice-vinegar-by-fermentation)
 - [Make Soy Sauce by Fermentation](/docs/definitions/food/make-soy-sauce-by-fermentation)
 - [Make Miso by Fermentation](/docs/definitions/food/make-miso-by-fermentation)
+- [Make Blueberry Muffin](/docs/definitions/food/make-blueberry-muffin)
+- [Make Blueberry Muffin with glucose](/docs/definitions/food/make-blueberry-muffin-with-glucose)
+- [Make Blueberry Muffin with sugarcane juice](/docs/definitions/food/make-blueberry-muffin-with-sugarcane-juice)
 
     
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

@@ -16,14 +16,23 @@ no description available.
 |Mass:|0.01 kg|
 |Type:|Electronic|
 
+## Made by Manufacturing Process
+
+- [Manufacture power transistor](/docs/definitions/process/manufacture-power-transistor)
 
 ## Used by Manufacturing Process
 
-- [Manufacture microwave](/docs/definitions/process/manufacture-microwave)
+- [Make Power supply](/docs/definitions/process/make-power-supply)
+- [Make Power supply with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/make-power-supply-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture navigation circuit board](/docs/definitions/process/manufacture-navigation-circuit-board)
+- [Manufacture communications circuit board](/docs/definitions/process/manufacture-communications-circuit-board)
+- [Manufacture radio](/docs/definitions/process/manufacture-radio)
+- [Manufacture loudspeaker](/docs/definitions/process/manufacture-loudspeaker)
+- [Manufacture headset](/docs/definitions/process/manufacture-headset)
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

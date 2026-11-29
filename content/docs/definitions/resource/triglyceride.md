@@ -23,8 +23,8 @@ hide_summary: true
 - [Make triglyceride with Garlic oil](/docs/definitions/process/make-triglyceride-with-garlic-oil)
 - [Make triglyceride with Sesame oil](/docs/definitions/process/make-triglyceride-with-sesame-oil)
 - [Make triglyceride with Olive oil](/docs/definitions/process/make-triglyceride-with-olive-oil)
-- [Make triglyceride with Rice bran oil](/docs/definitions/process/make-triglyceride-with-rice-bran-oil)
 - [Make triglyceride with Fish oil](/docs/definitions/process/make-triglyceride-with-fish-oil)
+- [Make triglyceride with Rice bran oil](/docs/definitions/process/make-triglyceride-with-rice-bran-oil)
 - [Make triglyceride with Peanut oil](/docs/definitions/process/make-triglyceride-with-peanut-oil)
 
 
@@ -32,6 +32,6 @@ hide_summary: true
     
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

@@ -13,9 +13,9 @@ hide_summary: true
 |--------:|:------|
 |Type:|Manufacture|
 |Skill Level:|3|
-|Tech Level:|3|
+|Tech Level:|4|
 |Process Time:|200.0 millisols|
-|Tooling:|Soldering|
+|Tooling:|Fabrication|
 |Work Level:|200.0 millisols|
 |Power Required:|1.0 kW/hr|
 
@@ -23,11 +23,11 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Polyester resin](/docs/definitions/resource/polyester-resin)|Resource|2.0 kg|
+|[Polyester resin](/docs/definitions/resource/polyester-resin)|Resource|1.897 kg|
 |[Polypropylene](/docs/definitions/resource/polypropylene)|Resource|0.5 kg|
 |[communications circuit board](/docs/definitions/part/communications-circuit-board)|Part|1|
 |[electrical wire](/docs/definitions/part/electrical-wire)|Part|2|
-|[fiberglass](/docs/definitions/part/fiberglass)|Part|5|
+|[fiberglass](/docs/definitions/part/fiberglass)|Part|4|
 |[navigation circuit board](/docs/definitions/part/navigation-circuit-board)|Part|1|
 |[plastic bottle](/docs/definitions/part/plastic-bottle)|Part|1|
 |[polystyrene](/docs/definitions/resource/polystyrene)|Resource|1.0 kg|
@@ -43,7 +43,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

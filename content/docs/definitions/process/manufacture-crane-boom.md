@@ -13,7 +13,7 @@ hide_summary: true
 |--------:|:------|
 |Type:|Manufacture|
 |Skill Level:|3|
-|Tech Level:|2|
+|Tech Level:|3|
 |Process Time:|100.0 millisols|
 |Tooling:|Lifting|
 |Work Level:|40.0 millisols|
@@ -23,22 +23,22 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|2|
 |[Motor 5 kW](/docs/definitions/part/motor-5-kw)|Part|1|
-|[electrical wire](/docs/definitions/part/electrical-wire)|Part|2|
-|[steel sheet](/docs/definitions/part/steel-sheet)|Part|4|
-|[steel wire](/docs/definitions/part/steel-wire)|Part|5|
-|[wire connector](/docs/definitions/part/wire-connector)|Part|2|
+|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|3|
+|[Steel wire](/docs/definitions/part/steel-wire)|Part|5|
+|[Wire connector](/docs/definitions/part/wire-connector)|Part|2|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[crane boom](/docs/definitions/part/crane-boom)|1|
+|[Crane boom](/docs/definitions/part/crane-boom)|1|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

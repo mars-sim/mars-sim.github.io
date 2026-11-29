@@ -1,6 +1,6 @@
 ---
-title: Manufacturing Process - Make Polypropylene rope
-linkTitle: Make Polypropylene rope
+title: Manufacturing Process - Make polypropylene rope
+linkTitle: Make polypropylene rope
 toc_hide: true
 hide_summary: true
 ---
@@ -34,7 +34,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

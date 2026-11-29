@@ -12,7 +12,7 @@ hide_summary: true
 | Attribute      | Value |
 |--------:|:------|
 |Type:|Manufacture|
-|Skill Level:|3|
+|Skill Level:|2|
 |Tech Level:|2|
 |Process Time:|100.0 millisols|
 |Tooling:|3D Printer|
@@ -23,19 +23,19 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[steel ingot](/docs/definitions/part/steel-ingot)|Part|14|
-|[steel sheet](/docs/definitions/part/steel-sheet)|Part|2|
+|[Steel ingot](/docs/definitions/part/steel-ingot)|Part|14|
+|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|2|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[soil compactor](/docs/definitions/part/soil-compactor)|1|
+|[Soil compactor](/docs/definitions/part/soil-compactor)|1|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

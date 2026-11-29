@@ -23,7 +23,7 @@ Cut potatoes and make French Fries.
 
 | Input      | Amount |
 |--------:|:------|
-|[Peanut Oil](/docs/definitions/resource/peanut-oil)|Resource|1.0 kg|
+|[Peanut oil](/docs/definitions/resource/peanut-oil)|Resource|1.0 kg|
 |[Potato](/docs/definitions/resource/potato)|Resource|10.0 kg|
 
 ## Outcomes
@@ -31,11 +31,11 @@ Cut potatoes and make French Fries.
 
 | Produce      | Amount |
 |--------:|:------|
-|[French Fries](/docs/definitions/resource/french-fries)|10.0 kg|
+|[French Fries](/docs/definitions/resource/french-fries)|10.5 kg|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

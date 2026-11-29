@@ -23,10 +23,17 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Motor 30 kW](/docs/definitions/part/motor-30-kw)|Part|1|
-|[calcium](/docs/definitions/resource/calcium)|Resource|2.0 kg|
-|[steel cable](/docs/definitions/part/steel-cable)|Part|4|
-|[steel sheet](/docs/definitions/part/steel-sheet)|Part|1|
+|[Gasket](/docs/definitions/part/gasket)|Part|5|
+|[Motor 10 kW](/docs/definitions/part/motor-10-kw)|Part|2|
+|[Mud pump](/docs/definitions/part/mud-pump)|Part|1|
+|[Plastic pipe](/docs/definitions/part/plastic-pipe)|Part|3|
+|[Steel cable](/docs/definitions/part/steel-cable)|Part|2|
+|[Steel pipe](/docs/definitions/part/steel-pipe)|Part|1|
+|[Steel post](/docs/definitions/part/steel-post)|Part|2|
+|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|1|
+|[Steel truss](/docs/definitions/part/steel-truss)|Part|2|
+|[Valve](/docs/definitions/part/valve)|Part|5|
+|[calcium](/docs/definitions/resource/calcium)|Resource|0.207 kg|
 
 ## Products
 
@@ -37,7 +44,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

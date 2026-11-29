@@ -1,6 +1,6 @@
 ---
-title: Food Recipe - Make Wheat Noodles from Wheat Flour
-linkTitle: Make Wheat Noodles from Wheat Flour
+title: Food Recipe - Make Wheat Noodles from Wheat flour
+linkTitle: Make Wheat Noodles from Wheat flour
 toc_hide: true
 hide_summary: true
 ---
@@ -26,18 +26,19 @@ hide_summary: true
 |[Baking soda](/docs/definitions/resource/baking-soda)|Resource|0.02 kg|
 |[Soy Protein](/docs/definitions/resource/soy-protein)|Resource|0.08 kg|
 |[Water](/docs/definitions/resource/water)|Resource|1.0 kg|
-|[Wheat Flour](/docs/definitions/resource/wheat-flour)|Resource|1.0 kg|
+|[Wheat flour](/docs/definitions/resource/wheat-flour)|Resource|1.0 kg|
 
 ## Outcomes
 
 
 | Produce      | Amount |
 |--------:|:------|
+|[Grey water](/docs/definitions/resource/grey-water)|1.0 kg|
 |[Wheat Noodle](/docs/definitions/resource/wheat-noodle)|1.0 kg|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

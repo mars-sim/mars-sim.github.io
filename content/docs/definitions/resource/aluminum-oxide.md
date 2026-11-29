@@ -17,32 +17,24 @@ No Description
 |Type:|Compound|
 |Form:|Solid|
  
-## Made by Manufacturing Process
-
-- [Roll aluminum sheet](/docs/definitions/process/roll-aluminum-sheet)
 
 ## Used by Manufacturing Process
 
 - [Cast aluminum ingot](/docs/definitions/process/cast-aluminum-ingot)
-- [Cast aluminum ingot (large batch)](/docs/definitions/process/cast-aluminum-ingot--large-batch-)
 - [Make aluminum sheet](/docs/definitions/process/make-aluminum-sheet)
-- [Roll aluminized mylar foil with Aluminum oxide](/docs/definitions/process/roll-aluminized-mylar-foil-with-aluminum-oxide)
+- [Make airleak patch](/docs/definitions/process/make-airleak-patch)
+- [Make airleak patch with Bisphenol-a](/docs/definitions/process/make-airleak-patch-with-bisphenol-a)
 - [Make spark plug](/docs/definitions/process/make-spark-plug)
-- [Manufacture thermal bottle with Aluminum oxide](/docs/definitions/process/manufacture-thermal-bottle-with-aluminum-oxide)
-- [Make ceramic electrolyte with Aluminum oxide](/docs/definitions/process/make-ceramic-electrolyte-with-aluminum-oxide)
-- [Make methane solid oxide fuel cells with Aluminum oxide](/docs/definitions/process/make-methane-solid-oxide-fuel-cells-with-aluminum-oxide)
-- [Make methanol fuel cells with Aluminum oxide](/docs/definitions/process/make-methanol-fuel-cells-with-aluminum-oxide)
-- [Manufacture resistors with Aluminum oxide](/docs/definitions/process/manufacture-resistors-with-aluminum-oxide)
-- [Manufacture capacitors with Aluminum oxide](/docs/definitions/process/manufacture-capacitors-with-aluminum-oxide)
-- [Manufacture diodes with Aluminum oxide](/docs/definitions/process/manufacture-diodes-with-aluminum-oxide)
-- [Manufacture logic board with Aluminum oxide](/docs/definitions/process/manufacture-logic-board-with-aluminum-oxide)
-- [Manufacture plasma cutter with Aluminum oxide](/docs/definitions/process/manufacture-plasma-cutter-with-aluminum-oxide)
-- [Manufacture insulation board with Aluminum oxide](/docs/definitions/process/manufacture-insulation-board-with-aluminum-oxide)
+- [Reduce aluminum oxide by electrolysis](/docs/definitions/process/reduce-aluminum-oxide-by-electrolysis)
 
+
+## Made by Food Process
+
+- [Extract Minerals from Soybean Ash](/docs/definitions/food/extract-minerals-from-soybean-ash)
 
     
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

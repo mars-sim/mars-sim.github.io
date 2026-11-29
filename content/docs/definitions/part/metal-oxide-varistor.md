@@ -13,22 +13,22 @@ no description available.
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|0.2 kg|
+|Mass:|0.1 kg|
 |Type:|Electronic|
 
 ## Made by Manufacturing Process
 
-- [Make Metal Oxide Varistor](/docs/definitions/process/make-metal-oxide-varistor)
-- [Make Metal Oxide Varistor with Styrene](/docs/definitions/process/make-metal-oxide-varistor-with-styrene)
+- [Make metal oxide varistor](/docs/definitions/process/make-metal-oxide-varistor)
+- [Make metal oxide varistor with Epoxy resin](/docs/definitions/process/make-metal-oxide-varistor-with-epoxy-resin)
 
 ## Used by Manufacturing Process
 
-- [Make Surge Protector](/docs/definitions/process/make-surge-protector)
-- [Make Surge Protector with Styrene](/docs/definitions/process/make-surge-protector-with-styrene)
+- [Make surge protector](/docs/definitions/process/make-surge-protector)
+- [Make surge protector with Styrene](/docs/definitions/process/make-surge-protector-with-styrene)
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

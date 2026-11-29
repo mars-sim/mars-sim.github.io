@@ -1,6 +1,6 @@
 ---
-title: Manufacturing Process - Make Metal Oxide Varistor
-linkTitle: Make Metal Oxide Varistor
+title: Manufacturing Process - Make metal oxide varistor
+linkTitle: Make metal oxide varistor
 toc_hide: true
 hide_summary: true
 ---
@@ -17,28 +17,33 @@ hide_summary: true
 |Skill Level:|2|
 |Tech Level:|2|
 |Process Time:|50.0 millisols|
-|Tooling:|Soldering|
-|Work Level:|50.0 millisols|
-|Power Required:|0.1 kW/hr|
+|Tooling:|Chemical|
+|Work Level:|20.0 millisols|
+|Power Required:|1.5 kW/hr|
 
 ## Inputs
 
 | Input      | Amount |
 |--------:|:------|
-|[Electrical Wire](/docs/definitions/part/electrical-wire)|Part|1|
-|[Polycarbonate resin](/docs/definitions/resource/polycarbonate-resin)|Resource|0.05 kg|
-|[Sand](/docs/definitions/resource/sand)|Resource|0.25 kg|
+|[Antimony](/docs/definitions/resource/antimony)|Resource|0.01 kg|
+|[Bismuth](/docs/definitions/resource/bismuth)|Resource|0.005 kg|
+|[Chromium](/docs/definitions/resource/chromium)|Resource|0.005 kg|
+|[Cobalt](/docs/definitions/resource/cobalt)|Resource|0.005 kg|
+|[Manganese](/docs/definitions/resource/manganese)|Resource|0.005 kg|
+|[Nylon](/docs/definitions/resource/nylon)|Resource|0.1 kg|
+|[Polycarbonate resin](/docs/definitions/resource/polycarbonate-resin)|Resource|0.1 kg|
+|[Zinc](/docs/definitions/resource/zinc)|Resource|0.97 kg|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[Metal Oxide Varistor](/docs/definitions/part/metal-oxide-varistor)|4|
+|[Metal oxide varistor](/docs/definitions/part/metal-oxide-varistor)|12|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

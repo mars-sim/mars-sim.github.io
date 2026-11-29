@@ -12,30 +12,30 @@ hide_summary: true
 | Attribute      | Value |
 |--------:|:------|
 |Type:|Manufacture|
-|Skill Level:|0|
+|Skill Level:|1|
 |Tech Level:|1|
 |Process Time:|40.0 millisols|
 |Tooling:|3D Printer|
 |Work Level:|20.0 millisols|
-|Power Required:|0.1 kW/hr|
+|Power Required:|0.3 kW/hr|
 
 ## Inputs
 
 | Input      | Amount |
 |--------:|:------|
-|[aluminum wire](/docs/definitions/part/aluminum-wire)|Part|1|
-|[styrene](/docs/definitions/resource/styrene)|Resource|0.5 kg|
+|[Copper](/docs/definitions/resource/copper)|Resource|0.06 kg|
+|[Styrene](/docs/definitions/resource/styrene)|Resource|0.015 kg|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[wire connector](/docs/definitions/part/wire-connector)|15|
+|[Wire connector](/docs/definitions/part/wire-connector)|15|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

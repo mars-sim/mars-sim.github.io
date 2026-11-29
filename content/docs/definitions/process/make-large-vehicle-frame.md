@@ -15,7 +15,7 @@ hide_summary: true
 |Skill Level:|2|
 |Tech Level:|2|
 |Process Time:|150.0 millisols|
-|Tooling:|Metalwork|
+|Tooling:|Welding|
 |Work Level:|200.0 millisols|
 |Power Required:|5.0 kW/hr|
 
@@ -33,11 +33,12 @@ hide_summary: true
 
 | Produce      | Amount |
 |--------:|:------|
+|[Steel scrap](/docs/definitions/resource/steel-scrap)|1.2 kg|
 |[vehicle frame large](/docs/definitions/part/vehicle-frame-large)|1|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -15,34 +15,34 @@ hide_summary: true
 |Skill Level:|4|
 |Tech Level:|3|
 |Process Time:|150.0 millisols|
-|Tooling:|3D Printer|
-|Work Level:|300.0 millisols|
+|Tooling:|Fabrication|
+|Work Level:|200.0 millisols|
 |Power Required:|1.0 kW/hr|
 
 ## Inputs
 
 | Input      | Amount |
 |--------:|:------|
-|[aluminum sheet](/docs/definitions/part/aluminum-sheet)|Part|3|
-|[electrical wire](/docs/definitions/part/electrical-wire)|Part|4|
-|[fiberglass](/docs/definitions/part/fiberglass)|Part|2|
-|[glass](/docs/definitions/resource/glass)|Resource|5.0 kg|
-|[logic board](/docs/definitions/part/logic-board)|Part|3|
-|[magnesium](/docs/definitions/resource/magnesium)|Resource|0.75 kg|
-|[semiconductor wafer](/docs/definitions/part/semiconductor-wafer)|Part|2|
-|[silicon](/docs/definitions/resource/silicon)|Resource|5.0 kg|
-|[wire connector](/docs/definitions/part/wire-connector)|Part|10|
+|[Aluminum sheet](/docs/definitions/part/aluminum-sheet)|Part|3|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|4|
+|[Fiberglass](/docs/definitions/part/fiberglass)|Part|2|
+|[Glass](/docs/definitions/resource/glass)|Resource|5.0 kg|
+|[Logic board](/docs/definitions/part/logic-board)|Part|3|
+|[Magnesium](/docs/definitions/resource/magnesium)|Resource|0.75 kg|
+|[Semiconductor wafer](/docs/definitions/part/semiconductor-wafer)|Part|2|
+|[Silicon](/docs/definitions/resource/silicon)|Resource|5.0 kg|
+|[Wire connector](/docs/definitions/part/wire-connector)|Part|10|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[solar panel](/docs/definitions/part/solar-panel)|3|
+|[Solar panel](/docs/definitions/part/solar-panel)|1|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

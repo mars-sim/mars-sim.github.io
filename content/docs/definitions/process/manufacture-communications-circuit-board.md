@@ -14,22 +14,23 @@ hide_summary: true
 |Type:|Manufacture|
 |Skill Level:|4|
 |Tech Level:|3|
-|Process Time:|500.0 millisols|
-|Tooling:|Soldering|
+|Process Time:|100.0 millisols|
+|Tooling:|Fabrication|
 |Work Level:|300.0 millisols|
-|Power Required:|1.0 kW/hr|
+|Power Required:|0.5 kW/hr|
 
 ## Inputs
 
 | Input      | Amount |
 |--------:|:------|
-|[electrical wire](/docs/definitions/part/electrical-wire)|Part|1|
+|[Capacitor](/docs/definitions/part/capacitor)|Part|4|
+|[Power transistor](/docs/definitions/part/power-transistor)|Part|1|
+|[electrical wire](/docs/definitions/part/electrical-wire)|Part|4|
 |[light emitting diode bulb](/docs/definitions/part/light-emitting-diode-bulb)|Part|10|
-|[logic board](/docs/definitions/part/logic-board)|Part|2|
+|[logic board](/docs/definitions/part/logic-board)|Part|1|
 |[microcontroller](/docs/definitions/part/microcontroller)|Part|1|
-|[plastic sheet](/docs/definitions/part/plastic-sheet)|Part|1|
-|[steel sheet](/docs/definitions/part/steel-sheet)|Part|1|
-|[wire connector](/docs/definitions/part/wire-connector)|Part|1|
+|[radio](/docs/definitions/part/radio)|Part|1|
+|[wire connector](/docs/definitions/part/wire-connector)|Part|4|
 
 ## Products
 
@@ -40,7 +41,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

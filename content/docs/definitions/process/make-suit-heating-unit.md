@@ -23,22 +23,21 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[aluminum sheet](/docs/definitions/part/aluminum-sheet)|Part|1|
-|[electrical wire](/docs/definitions/part/electrical-wire)|Part|1|
-|[heat pipe](/docs/definitions/part/heat-pipe)|Part|1|
-|[heating element](/docs/definitions/part/heating-element)|Part|1|
-|[wire connector](/docs/definitions/part/wire-connector)|Part|4|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|1|
+|[Heat pipe](/docs/definitions/part/heat-pipe)|Part|5|
+|[Heating element](/docs/definitions/part/heating-element)|Part|5|
+|[Wire connector](/docs/definitions/part/wire-connector)|Part|5|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[suit heating unit](/docs/definitions/part/suit-heating-unit)|5|
+|[Suit heating unit](/docs/definitions/part/suit-heating-unit)|5|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

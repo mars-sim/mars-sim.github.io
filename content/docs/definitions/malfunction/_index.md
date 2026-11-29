@@ -26,7 +26,8 @@ Grouped by Severity.
 
 ### 15 {#A-15}
 
-- [Carbon Dioxide Pump Failure](../malfunction/carbon-dioxide-pump-failure)
+- [Carbon Dioxide Large Pump Failure](../malfunction/carbon-dioxide-large-pump-failure)
+- [Carbon Dioxide Small Pump Failure](../malfunction/carbon-dioxide-small-pump-failure)
 - [Navigation System Failure](../malfunction/navigation-system-failure)
 
 ### 30 {#A-30}
@@ -107,5 +108,5 @@ Grouped by Severity.
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

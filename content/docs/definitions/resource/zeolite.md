@@ -18,11 +18,24 @@ hide_summary: true
 |Form:|Solid|
  
 
+## Used by Manufacturing Process
+
+- [Make cleaning agent](/docs/definitions/process/make-cleaning-agent)
+- [Make cleaning agent with Ammonia](/docs/definitions/process/make-cleaning-agent-with-ammonia)
+- [Make cleaning agent with Perchlorate](/docs/definitions/process/make-cleaning-agent-with-perchlorate)
+- [Make cleaning agent with Potash lye](/docs/definitions/process/make-cleaning-agent-with-potash-lye)
+- [Make cleaning agent with Chlorine](/docs/definitions/process/make-cleaning-agent-with-chlorine)
+- [Make cleaning agent with Sodium hypochlorite](/docs/definitions/process/make-cleaning-agent-with-sodium-hypochlorite)
+- [Make cleaning agent with Sodium carbonate](/docs/definitions/process/make-cleaning-agent-with-sodium-carbonate)
+- [Make cleaning agent with Baking soda](/docs/definitions/process/make-cleaning-agent-with-baking-soda)
+- [Make cleaning agent with Rice vinegar](/docs/definitions/process/make-cleaning-agent-with-rice-vinegar)
+- [Manufacture battery module](/docs/definitions/process/manufacture-battery-module)
+- [Manufacture battery module with Polypropylene](/docs/definitions/process/manufacture-battery-module-with-polypropylene)
 
 
     
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

@@ -20,17 +20,15 @@ hide_summary: true
 ## Made by Manufacturing Process
 
 - [Roll mylar film](/docs/definitions/process/roll-mylar-film)
-- [Roll mylar film with Polypropylene](/docs/definitions/process/roll-mylar-film-with-polypropylene)
 
 ## Used by Manufacturing Process
 
 - [Roll aluminized mylar foil](/docs/definitions/process/roll-aluminized-mylar-foil)
-- [Roll aluminized mylar foil with Aluminum oxide](/docs/definitions/process/roll-aluminized-mylar-foil-with-aluminum-oxide)
 
 
     
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

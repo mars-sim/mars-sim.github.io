@@ -26,10 +26,8 @@ Using reinforced fiberglass wrapped in aluminum sheeting to make antenna.
 | Input      | Amount |
 |--------:|:------|
 |[Polyester resin](/docs/definitions/resource/polyester-resin)|Resource|0.5 kg|
-|[aluminum sheet](/docs/definitions/part/aluminum-sheet)|Part|1|
+|[aluminum ingot](/docs/definitions/part/aluminum-ingot)|Part|1|
 |[electrical wire](/docs/definitions/part/electrical-wire)|Part|1|
-|[fiberglass](/docs/definitions/part/fiberglass)|Part|1|
-|[optical cable](/docs/definitions/part/optical-cable)|Part|1|
 |[styrene](/docs/definitions/resource/styrene)|Resource|0.5 kg|
 |[wire connector](/docs/definitions/part/wire-connector)|Part|10|
 
@@ -42,7 +40,7 @@ Using reinforced fiberglass wrapped in aluminum sheeting to make antenna.
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

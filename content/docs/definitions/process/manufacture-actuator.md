@@ -1,6 +1,6 @@
 ---
-title: Manufacturing Process - Manufacture Actuator
-linkTitle: Manufacture Actuator
+title: Manufacturing Process - Manufacture actuator
+linkTitle: Manufacture actuator
 toc_hide: true
 hide_summary: true
 ---
@@ -13,24 +13,22 @@ hide_summary: true
 |--------:|:------|
 |Type:|Manufacture|
 |Skill Level:|3|
-|Tech Level:|3|
-|Process Time:|200.0 millisols|
+|Tech Level:|4|
+|Process Time:|30.0 millisols|
 |Tooling:|Soldering|
-|Work Level:|600.0 millisols|
+|Work Level:|200.0 millisols|
 |Power Required:|0.2 kW/hr|
 
 ## Inputs
 
 | Input      | Amount |
 |--------:|:------|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|3|
 |[Gear](/docs/definitions/part/gear)|Part|24|
-|[copper wire](/docs/definitions/part/copper-wire)|Part|12|
-|[electrical wire](/docs/definitions/part/electrical-wire)|Part|12|
-|[iron ingot](/docs/definitions/part/iron-ingot)|Part|1|
-|[logic board](/docs/definitions/part/logic-board)|Part|6|
+|[Iron ingot](/docs/definitions/part/iron-ingot)|Part|1|
+|[Logic board](/docs/definitions/part/logic-board)|Part|6|
+|[Wire connector](/docs/definitions/part/wire-connector)|Part|6|
 |[magnesium](/docs/definitions/resource/magnesium)|Resource|0.6 kg|
-|[steel sheet](/docs/definitions/part/steel-sheet)|Part|1|
-|[wire connector](/docs/definitions/part/wire-connector)|Part|12|
 
 ## Products
 
@@ -38,10 +36,11 @@ hide_summary: true
 | Produce      | Amount |
 |--------:|:------|
 |[Actuator](/docs/definitions/part/actuator)|6|
+|[Iron scrap](/docs/definitions/resource/iron-scrap)|2.884 kg|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

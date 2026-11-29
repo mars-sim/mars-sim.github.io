@@ -23,21 +23,21 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[calcium carbonate](/docs/definitions/resource/calcium-carbonate)|Resource|2.6 kg|
-|[regolith](/docs/definitions/resource/regolith)|Resource|30.0 kg|
-|[water](/docs/definitions/resource/water)|Resource|1.0 kg|
+|[Calcium carbonate](/docs/definitions/resource/calcium-carbonate)|Resource|2.6 kg|
+|[Regolith](/docs/definitions/resource/regolith)|Resource|26.0 kg|
+|[Water](/docs/definitions/resource/water)|Resource|1.0 kg|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[brick](/docs/definitions/part/brick)|10|
-|[grey water](/docs/definitions/resource/grey-water)|0.6 kg|
+|[Brick](/docs/definitions/part/brick)|10|
+|[Grey water](/docs/definitions/resource/grey-water)|1.0 kg|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

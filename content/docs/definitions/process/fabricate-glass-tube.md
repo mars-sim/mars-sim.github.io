@@ -15,7 +15,7 @@ hide_summary: true
 |Skill Level:|2|
 |Tech Level:|1|
 |Process Time:|20.0 millisols|
-|Tooling:|3D Printer|
+|Tooling:|Chemical|
 |Work Level:|10.0 millisols|
 |Power Required:|0.7 kW/hr|
 
@@ -23,18 +23,18 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[sand](/docs/definitions/resource/sand)|Resource|10.0 kg|
+|[Sand](/docs/definitions/resource/sand)|Resource|10.0 kg|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[glass tube](/docs/definitions/part/glass-tube)|2|
+|[Glass tube](/docs/definitions/part/glass-tube)|2|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

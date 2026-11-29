@@ -14,7 +14,7 @@ A density of 7.8 g/cm3. 1m x 1m x 1mm sheet of steel
 | Attribute      | Value |
 |--------:|:------|
 |Mass:|7.8 kg|
-|Type:|Metallic|
+|Type:|Construction|
 
 ## Made by Manufacturing Process
 
@@ -28,51 +28,52 @@ A density of 7.8 g/cm3. 1m x 1m x 1mm sheet of steel
 - [Make small wheels](/docs/definitions/process/make-small-wheels)
 - [Make rover wheels](/docs/definitions/process/make-rover-wheels)
 - [Make winch](/docs/definitions/process/make-winch)
-- [Manufacture turbine generator](/docs/definitions/process/manufacture-turbine-generator)
-- [Manufacture Actuator](/docs/definitions/process/manufacture-actuator)
 - [Manufacture 5 kW Motor](/docs/definitions/process/manufacture-5-kw-motor)
+- [Manufacture 5 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-5-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 5 kW Motor with Polyester resin](/docs/definitions/process/manufacture-5-kw-motor-with-polyester-resin)
 - [Manufacture 10 kW Motor](/docs/definitions/process/manufacture-10-kw-motor)
+- [Manufacture 10 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-10-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 10 kW Motor with Polyester resin](/docs/definitions/process/manufacture-10-kw-motor-with-polyester-resin)
 - [Manufacture 30 kW Motor](/docs/definitions/process/manufacture-30-kw-motor)
-- [Manufacture fuel tank](/docs/definitions/process/manufacture-fuel-tank)
+- [Manufacture 30 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-30-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 30 kW Motor with Polyester resin](/docs/definitions/process/manufacture-30-kw-motor-with-polyester-resin)
+- [Manufacture large methane fuel tank](/docs/definitions/process/manufacture-large-methane-fuel-tank)
+- [Manufacture medium methane fuel tank](/docs/definitions/process/manufacture-medium-methane-fuel-tank)
+- [Manufacture small methane fuel tank](/docs/definitions/process/manufacture-small-methane-fuel-tank)
+- [Manufacture large methanol fuel tank](/docs/definitions/process/manufacture-large-methanol-fuel-tank)
+- [Manufacture medium methanol fuel tank](/docs/definitions/process/manufacture-medium-methanol-fuel-tank)
 - [Manufacture gas tank](/docs/definitions/process/manufacture-gas-tank)
-- [Manufacture water tank](/docs/definitions/process/manufacture-water-tank)
 - [Make fuel pump](/docs/definitions/process/make-fuel-pump)
 - [Make oxygen pump](/docs/definitions/process/make-oxygen-pump)
-- [Make carbon dioxide pump](/docs/definitions/process/make-carbon-dioxide-pump)
 - [Manufacture pneumatic drill](/docs/definitions/process/manufacture-pneumatic-drill)
-- [Assemble backhoe](/docs/definitions/process/assemble-backhoe)
 - [Manufacture bulldozer blade](/docs/definitions/process/manufacture-bulldozer-blade)
 - [Manufacture crane boom](/docs/definitions/process/manufacture-crane-boom)
 - [Manufacture soil compactor](/docs/definitions/process/manufacture-soil-compactor)
-- [Fabricate solar parabolic mirror](/docs/definitions/process/fabricate-solar-parabolic-mirror)
 - [Manufacture bore drill pipe](/docs/definitions/process/manufacture-bore-drill-pipe)
 - [Assemble drilling rig](/docs/definitions/process/assemble-drilling-rig)
-- [Make large water pump](/docs/definitions/process/make-large-water-pump)
-- [Make small water pump](/docs/definitions/process/make-small-water-pump)
 - [Manufacture oven](/docs/definitions/process/manufacture-oven)
-- [Manufacture microwave](/docs/definitions/process/manufacture-microwave)
-- [Manufacture ventilation fan](/docs/definitions/process/manufacture-ventilation-fan)
 - [Manufacture kitchen stove](/docs/definitions/process/manufacture-kitchen-stove)
 - [Manufacture refrigerator](/docs/definitions/process/manufacture-refrigerator)
 - [Manufacture autoclave](/docs/definitions/process/manufacture-autoclave)
-- [Manufacture navigation circuit board](/docs/definitions/process/manufacture-navigation-circuit-board)
-- [Manufacture communications circuit board](/docs/definitions/process/manufacture-communications-circuit-board)
-- [Manufacture carbon dioxide laser](/docs/definitions/process/manufacture-carbon-dioxide-laser)
-- [Manufacture helium neon laser](/docs/definitions/process/manufacture-helium-neon-laser)
+- [Fabricate carbon dioxide laser](/docs/definitions/process/fabricate-carbon-dioxide-laser)
+- [Fabricate helium neon laser](/docs/definitions/process/fabricate-helium-neon-laser)
 - [Manufacture SLS 3D Printer](/docs/definitions/process/manufacture-sls-3d-printer)
-- [Manufacture transformer](/docs/definitions/process/manufacture-transformer)
+- [Manufacture transformer large](/docs/definitions/process/manufacture-transformer-large)
 - [Manufacture electrostatic precipitator](/docs/definitions/process/manufacture-electrostatic-precipitator)
-- [Make methane fuel cell stack](/docs/definitions/process/make-methane-fuel-cell-stack)
-- [Make methanol fuel cell stack](/docs/definitions/process/make-methanol-fuel-cell-stack)
+- [Manufacture methane fuel cell stack](/docs/definitions/process/manufacture-methane-fuel-cell-stack)
+- [Manufacture large methanol fuel cell stack](/docs/definitions/process/manufacture-large-methanol-fuel-cell-stack)
+- [Manufacture medium methanol fuel cell stack](/docs/definitions/process/manufacture-medium-methanol-fuel-cell-stack)
+- [Manufacture Methanol reformer medium](/docs/definitions/process/manufacture-methanol-reformer-medium)
+- [Manufacture Methanol reformer large](/docs/definitions/process/manufacture-methanol-reformer-large)
 - [Manufacture turbopump](/docs/definitions/process/manufacture-turbopump)
+- [Manufacture mud pump](/docs/definitions/process/manufacture-mud-pump)
 - [Manufacture plasma cutter](/docs/definitions/process/manufacture-plasma-cutter)
-- [Manufacture plasma cutter with Aluminum oxide](/docs/definitions/process/manufacture-plasma-cutter-with-aluminum-oxide)
-- [Make Power Panel](/docs/definitions/process/make-power-panel)
-- [Make Power Panel with Styrene](/docs/definitions/process/make-power-panel-with-styrene)
+- [Make power panel](/docs/definitions/process/make-power-panel)
+- [Make power panel with Styrene](/docs/definitions/process/make-power-panel-with-styrene)
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

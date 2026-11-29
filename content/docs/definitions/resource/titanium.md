@@ -31,11 +31,14 @@ An element.
 - [Manufacture drone chassis panel with Polycarbonate resin](/docs/definitions/process/manufacture-drone-chassis-panel-with-polycarbonate-resin)
 - [Manufacture propeller](/docs/definitions/process/manufacture-propeller)
 - [Manufacture propeller with Polyester resin](/docs/definitions/process/manufacture-propeller-with-polyester-resin)
+- [Manufacture resistor](/docs/definitions/process/manufacture-resistor)
+- [Manufacture capacitor](/docs/definitions/process/manufacture-capacitor)
+- [Manufacture diode](/docs/definitions/process/manufacture-diode)
 
 
     
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

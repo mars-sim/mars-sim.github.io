@@ -26,19 +26,19 @@ hide_summary: true
 | Input      | Amount |
 |--------:|:------|
 |[Carbon](/docs/definitions/resource/carbon)|Resource|0.5 kg|
-|[iron powder](/docs/definitions/resource/iron-powder)|Resource|24.0 kg|
-|[nickel](/docs/definitions/resource/nickel)|Resource|0.5 kg|
+|[Iron powder](/docs/definitions/resource/iron-powder)|Resource|24.0 kg|
+|[Nickel](/docs/definitions/resource/nickel)|Resource|0.5 kg|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[steel ingot](/docs/definitions/part/steel-ingot)|5|
+|[Steel ingot](/docs/definitions/part/steel-ingot)|5|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

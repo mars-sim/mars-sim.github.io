@@ -23,20 +23,20 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Cane fiber](/docs/definitions/resource/cane-fiber)|Resource|0.2 kg|
-|[Polyester resin](/docs/definitions/resource/polyester-resin)|Resource|1.0 kg|
-|[Polyurethane](/docs/definitions/resource/polyurethane)|Resource|0.1 kg|
+|[Cane fiber](/docs/definitions/resource/cane-fiber)|Resource|0.4 kg|
+|[Polyester resin](/docs/definitions/resource/polyester-resin)|Resource|0.3 kg|
+|[Polyurethane](/docs/definitions/resource/polyurethane)|Resource|0.3 kg|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[Garment](/docs/definitions/part/garment)|2|
+|[Garment](/docs/definitions/part/garment)|4|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

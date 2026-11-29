@@ -23,25 +23,25 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[calcium](/docs/definitions/resource/calcium)|Resource|1.0 kg|
-|[copper wire](/docs/definitions/part/copper-wire)|Part|1|
-|[electrical wire](/docs/definitions/part/electrical-wire)|Part|4|
-|[lime](/docs/definitions/resource/lime)|Resource|0.25 kg|
-|[magnesium](/docs/definitions/resource/magnesium)|Resource|0.25 kg|
-|[sand](/docs/definitions/resource/sand)|Resource|0.25 kg|
-|[steel wire](/docs/definitions/part/steel-wire)|Part|1|
-|[wire connector](/docs/definitions/part/wire-connector)|Part|4|
+|[Calcium](/docs/definitions/resource/calcium)|Resource|0.573 kg|
+|[Copper wire](/docs/definitions/part/copper-wire)|Part|1|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|2|
+|[Lime](/docs/definitions/resource/lime)|Resource|0.1 kg|
+|[Magnesium](/docs/definitions/resource/magnesium)|Resource|0.1 kg|
+|[Sand](/docs/definitions/resource/sand)|Resource|0.1 kg|
+|[Steel wire](/docs/definitions/part/steel-wire)|Part|1|
+|[Wire connector](/docs/definitions/part/wire-connector)|Part|2|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[heating element](/docs/definitions/part/heating-element)|2|
+|[Heating element](/docs/definitions/part/heating-element)|8|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -18,9 +18,10 @@ no description available.
 
 ## Made by Manufacturing Process
 
-- [Do steel ingot alloying](/docs/definitions/process/do-steel-ingot-alloying)
-- [Do steel ingot nickel alloying](/docs/definitions/process/do-steel-ingot-nickel-alloying)
 - [Recycle steel scrap](/docs/definitions/process/recycle-steel-scrap)
+- [Do steel ingot alloying](/docs/definitions/process/do-steel-ingot-alloying)
+- [Make steel ingot from iron oxide](/docs/definitions/process/make-steel-ingot-from-iron-oxide)
+- [Do steel ingot nickel alloying](/docs/definitions/process/do-steel-ingot-nickel-alloying)
 
 ## Used by Manufacturing Process
 
@@ -28,34 +29,46 @@ no description available.
 - [Draw steel wire](/docs/definitions/process/draw-steel-wire)
 - [Do steel cable winding](/docs/definitions/process/do-steel-cable-winding)
 - [Make steel valve](/docs/definitions/process/make-steel-valve)
+- [Manufacture pry bar](/docs/definitions/process/manufacture-pry-bar)
 - [Make spark plug](/docs/definitions/process/make-spark-plug)
-- [Make EVA boots](/docs/definitions/process/make-eva-boots)
-- [Make EVA boots with Soy fiber](/docs/definitions/process/make-eva-boots-with-soy-fiber)
-- [Make EVA boots with Polyester fiber](/docs/definitions/process/make-eva-boots-with-polyester-fiber)
-- [Make EVA pads](/docs/definitions/process/make-eva-pads)
-- [Make EVA pads with Soy fiber](/docs/definitions/process/make-eva-pads-with-soy-fiber)
-- [Make EVA pads with Polyester fiber](/docs/definitions/process/make-eva-pads-with-polyester-fiber)
-- [Make EVA backpack](/docs/definitions/process/make-eva-backpack)
-- [Make EVA backpack with Polypropylene](/docs/definitions/process/make-eva-backpack-with-polypropylene)
-- [Make EVA backpack with Soy fiber](/docs/definitions/process/make-eva-backpack-with-soy-fiber)
-- [Make EVA backpack with Polyester fiber](/docs/definitions/process/make-eva-backpack-with-polyester-fiber)
 - [Make small vehicle frame](/docs/definitions/process/make-small-vehicle-frame)
 - [Make large vehicle frame](/docs/definitions/process/make-large-vehicle-frame)
-- [Manufacture rover windshield](/docs/definitions/process/manufacture-rover-windshield)
 - [Manufacture window](/docs/definitions/process/manufacture-window)
 - [Make winch](/docs/definitions/process/make-winch)
 - [Make socket wrench](/docs/definitions/process/make-socket-wrench)
 - [Make pipe wrench](/docs/definitions/process/make-pipe-wrench)
+- [Manufacture turbine generator](/docs/definitions/process/manufacture-turbine-generator)
+- [Manufacture stator small](/docs/definitions/process/manufacture-stator-small)
+- [Manufacture stepper rotor](/docs/definitions/process/manufacture-stepper-rotor)
+- [Manufacture 1 kW Motor](/docs/definitions/process/manufacture-1-kw-motor)
+- [Manufacture 1 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-1-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 1 kW Motor with Polyester resin](/docs/definitions/process/manufacture-1-kw-motor-with-polyester-resin)
+- [Manufacture 10 kW Motor](/docs/definitions/process/manufacture-10-kw-motor)
+- [Manufacture 10 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-10-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 10 kW Motor with Polyester resin](/docs/definitions/process/manufacture-10-kw-motor-with-polyester-resin)
+- [Make carbon dioxide small pump](/docs/definitions/process/make-carbon-dioxide-small-pump)
+- [Make carbon dioxide small pump with Polyethylene](/docs/definitions/process/make-carbon-dioxide-small-pump-with-polyethylene)
+- [Make carbon dioxide large pump](/docs/definitions/process/make-carbon-dioxide-large-pump)
+- [Make carbon dioxide large pump with Polyethylene](/docs/definitions/process/make-carbon-dioxide-large-pump-with-polyethylene)
 - [Manufacture pneumatic drill](/docs/definitions/process/manufacture-pneumatic-drill)
+- [Assemble backhoe](/docs/definitions/process/assemble-backhoe)
 - [Manufacture bulldozer blade](/docs/definitions/process/manufacture-bulldozer-blade)
 - [Manufacture soil compactor](/docs/definitions/process/manufacture-soil-compactor)
 - [Manufacture steel truss](/docs/definitions/process/manufacture-steel-truss)
 - [Manufacture steel post](/docs/definitions/process/manufacture-steel-post)
+- [Fabricate wind turbine blade](/docs/definitions/process/fabricate-wind-turbine-blade)
+- [Fabricate wind turbine blade with Polycarbonate resin](/docs/definitions/process/fabricate-wind-turbine-blade-with-polycarbonate-resin)
+- [Fabricate wind turbine blade with Fiber Cloth](/docs/definitions/process/fabricate-wind-turbine-blade-with-fiber-cloth)
+- [Fabricate wind turbine blade with Glass](/docs/definitions/process/fabricate-wind-turbine-blade-with-glass)
+- [Fabricate wind turbine blade with Epoxy resin](/docs/definitions/process/fabricate-wind-turbine-blade-with-epoxy-resin)
 - [Manufacture bore drill bit](/docs/definitions/process/manufacture-bore-drill-bit)
+- [Make large water pump](/docs/definitions/process/make-large-water-pump)
+- [Make small water pump](/docs/definitions/process/make-small-water-pump)
+- [Make floodlight](/docs/definitions/process/make-floodlight)
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -24,28 +24,43 @@ hide_summary: true
 ## Used by Manufacturing Process
 
 - [Make satellite dish with Polycarbonate resin](/docs/definitions/process/make-satellite-dish-with-polycarbonate-resin)
-- [Make radio antenna with Polycarbonate resin](/docs/definitions/process/make-radio-antenna-with-polycarbonate-resin)
 - [Make EVA helmet](/docs/definitions/process/make-eva-helmet)
+- [Make EVA helmet with Kevlar](/docs/definitions/process/make-eva-helmet-with-kevlar)
 - [Make EVA helmet with Polypropylene](/docs/definitions/process/make-eva-helmet-with-polypropylene)
-- [Make EVA helmet with Soy fiber](/docs/definitions/process/make-eva-helmet-with-soy-fiber)
-- [Make EVA helmet with Polyester fiber](/docs/definitions/process/make-eva-helmet-with-polyester-fiber)
 - [Make helmet visor](/docs/definitions/process/make-helmet-visor)
+- [Make radio antenna with Polycarbonate resin](/docs/definitions/process/make-radio-antenna-with-polycarbonate-resin)
 - [Make EVA antenna with Polycarbonate resin](/docs/definitions/process/make-eva-antenna-with-polycarbonate-resin)
+- [Make steering wheel with Polycarbonate resin](/docs/definitions/process/make-steering-wheel-with-polycarbonate-resin)
 - [Manufacture vehicle chassis panel with Polycarbonate resin](/docs/definitions/process/manufacture-vehicle-chassis-panel-with-polycarbonate-resin)
 - [Manufacture drone chassis panel with Polycarbonate resin](/docs/definitions/process/manufacture-drone-chassis-panel-with-polycarbonate-resin)
+- [Manufacture 1 kW Motor](/docs/definitions/process/manufacture-1-kw-motor)
+- [Manufacture 1 kW Motor with Polyester resin](/docs/definitions/process/manufacture-1-kw-motor-with-polyester-resin)
+- [Manufacture 5 kW Motor](/docs/definitions/process/manufacture-5-kw-motor)
+- [Manufacture 5 kW Motor with Polyester resin](/docs/definitions/process/manufacture-5-kw-motor-with-polyester-resin)
+- [Manufacture 10 kW Motor](/docs/definitions/process/manufacture-10-kw-motor)
+- [Manufacture 10 kW Motor with Polyester resin](/docs/definitions/process/manufacture-10-kw-motor-with-polyester-resin)
+- [Manufacture 30 kW Motor](/docs/definitions/process/manufacture-30-kw-motor)
+- [Manufacture 30 kW Motor with Polyester resin](/docs/definitions/process/manufacture-30-kw-motor-with-polyester-resin)
 - [Manufacture propeller](/docs/definitions/process/manufacture-propeller)
 - [Manufacture rover control panel with Polycarbonate resin](/docs/definitions/process/manufacture-rover-control-panel-with-polycarbonate-resin)
 - [Manufacture utility vehicle control panel with Polycarbonate resin](/docs/definitions/process/manufacture-utility-vehicle-control-panel-with-polycarbonate-resin)
-- [Fabricate turbine blade with Polycarbonate resin](/docs/definitions/process/fabricate-turbine-blade-with-polycarbonate-resin)
-- [Manufacture polycarbonate roofing](/docs/definitions/process/manufacture-polycarbonate-roofing)
-- [Make Power Panel](/docs/definitions/process/make-power-panel)
-- [Make Surge Protector](/docs/definitions/process/make-surge-protector)
-- [Make Metal Oxide Varistor](/docs/definitions/process/make-metal-oxide-varistor)
+- [Fabricate wind turbine blade with Polycarbonate resin](/docs/definitions/process/fabricate-wind-turbine-blade-with-polycarbonate-resin)
+- [Make Power supply](/docs/definitions/process/make-power-supply)
+- [Manufacture food blender](/docs/definitions/process/manufacture-food-blender)
+- [Manufacture ventilation fan](/docs/definitions/process/manufacture-ventilation-fan)
+- [Make floodlight](/docs/definitions/process/make-floodlight)
+- [Manufacture polycarbonate roofing panel](/docs/definitions/process/manufacture-polycarbonate-roofing-panel)
+- [Manufacture fuse](/docs/definitions/process/manufacture-fuse)
+- [Manufacture fuse with Brass](/docs/definitions/process/manufacture-fuse-with-brass)
+- [Manufacture fuse with Silica](/docs/definitions/process/manufacture-fuse-with-silica)
+- [Make power panel](/docs/definitions/process/make-power-panel)
+- [Make surge protector](/docs/definitions/process/make-surge-protector)
+- [Make metal oxide varistor](/docs/definitions/process/make-metal-oxide-varistor)
 
 
     
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

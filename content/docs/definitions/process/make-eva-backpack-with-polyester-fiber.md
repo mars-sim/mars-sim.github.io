@@ -25,27 +25,30 @@ Polyethylene box with steel frame and fiberglass cloth straps.
 
 | Input      | Amount |
 |--------:|:------|
-|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|2|
+|[Aluminum ingot](/docs/definitions/part/aluminum-ingot)|Part|1|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|3|
 |[Fiberglass cloth](/docs/definitions/part/fiberglass-cloth)|Part|1|
-|[Gasket](/docs/definitions/part/gasket)|Part|3|
-|[Plastic tubing](/docs/definitions/part/plastic-tubing)|Part|3|
-|[Polyester fiber](/docs/definitions/resource/polyester-fiber)|Resource|0.5 kg|
-|[Polyethylene](/docs/definitions/resource/polyethylene)|Resource|5.0 kg|
+|[Gas tubing](/docs/definitions/part/gas-tubing)|Part|2|
+|[Gasket](/docs/definitions/part/gasket)|Part|1|
+|[Logic board](/docs/definitions/part/logic-board)|Part|1|
+|[Polyester fiber](/docs/definitions/resource/polyester-fiber)|Resource|0.1 kg|
+|[Polyethylene](/docs/definitions/resource/polyethylene)|Resource|0.1 kg|
+|[Power supply](/docs/definitions/part/power-supply)|Part|1|
 |[Steel canister](/docs/definitions/part/steel-canister)|Part|1|
-|[Steel ingot](/docs/definitions/part/steel-ingot)|Part|1|
 |[Valve](/docs/definitions/part/valve)|Part|1|
-|[Wire connector](/docs/definitions/part/wire-connector)|Part|10|
+|[Wire connector](/docs/definitions/part/wire-connector)|Part|3|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
+|[Aluminum scrap](/docs/definitions/resource/aluminum-scrap)|4.819 kg|
 |[EVA backpack](/docs/definitions/part/eva-backpack)|1|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

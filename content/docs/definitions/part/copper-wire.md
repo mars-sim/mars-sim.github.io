@@ -13,7 +13,7 @@ no description available.
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|0.526 kg|
+|Mass:|0.496667 kg|
 |Type:|Electrical|
 
 ## Made by Manufacturing Process
@@ -22,25 +22,29 @@ no description available.
 
 ## Used by Manufacturing Process
 
-- [Assemble a RepairBot](/docs/definitions/process/assemble-a-repairbot)
 - [Manufacture turbine generator](/docs/definitions/process/manufacture-turbine-generator)
-- [Manufacture Gearbox](/docs/definitions/process/manufacture-gearbox)
-- [Manufacture Actuator](/docs/definitions/process/manufacture-actuator)
-- [Manufacture Servo Motor](/docs/definitions/process/manufacture-servo-motor)
-- [Manufacture Stepper Motor](/docs/definitions/process/manufacture-stepper-motor)
+- [Manufacture stator small](/docs/definitions/process/manufacture-stator-small)
+- [Manufacture 1 kW Motor](/docs/definitions/process/manufacture-1-kw-motor)
+- [Manufacture 1 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-1-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 1 kW Motor with Polyester resin](/docs/definitions/process/manufacture-1-kw-motor-with-polyester-resin)
 - [Manufacture 5 kW Motor](/docs/definitions/process/manufacture-5-kw-motor)
+- [Manufacture 5 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-5-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 5 kW Motor with Polyester resin](/docs/definitions/process/manufacture-5-kw-motor-with-polyester-resin)
 - [Manufacture 10 kW Motor](/docs/definitions/process/manufacture-10-kw-motor)
+- [Manufacture 10 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-10-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 10 kW Motor with Polyester resin](/docs/definitions/process/manufacture-10-kw-motor-with-polyester-resin)
 - [Manufacture 30 kW Motor](/docs/definitions/process/manufacture-30-kw-motor)
-- [Make copper electrical wire](/docs/definitions/process/make-copper-electrical-wire)
-- [Make copper power cable](/docs/definitions/process/make-copper-power-cable)
-- [Make copper wire connector](/docs/definitions/process/make-copper-wire-connector)
+- [Manufacture 30 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-30-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 30 kW Motor with Polyester resin](/docs/definitions/process/manufacture-30-kw-motor-with-polyester-resin)
 - [Make heating element](/docs/definitions/process/make-heating-element)
-- [Make flood light](/docs/definitions/process/make-flood-light)
-- [Manufacture transformer](/docs/definitions/process/manufacture-transformer)
+- [Make floodlight](/docs/definitions/process/make-floodlight)
+- [Manufacture transformer large](/docs/definitions/process/manufacture-transformer-large)
+- [Manufacture transformer small](/docs/definitions/process/manufacture-transformer-small)
+- [Assemble repairBot](/docs/definitions/process/assemble-repairbot)
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

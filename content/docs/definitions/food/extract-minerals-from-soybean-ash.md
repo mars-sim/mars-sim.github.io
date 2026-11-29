@@ -23,21 +23,27 @@ Extract minerals from Soybean Ash.
 
 | Input      | Amount |
 |--------:|:------|
-|[Soybean Ash](/docs/definitions/resource/soybean-ash)|Resource|1.0 kg|
+|[soybean ash](/docs/definitions/resource/soybean-ash)|Resource|1.0 kg|
 
 ## Outcomes
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[Calcium](/docs/definitions/resource/calcium)|0.028 kg|
-|[Magnesium](/docs/definitions/resource/magnesium)|0.028 kg|
-|[Phosphorus](/docs/definitions/resource/phosphorus)|0.07 kg|
-|[Potassium](/docs/definitions/resource/potassium)|0.018 kg|
+|[Aluminum oxide](/docs/definitions/resource/aluminum-oxide)|0.0458 kg|
+|[Chlorine](/docs/definitions/resource/chlorine)|0.00127 kg|
+|[Iron oxide](/docs/definitions/resource/iron-oxide)|0.014 kg|
+|[Lime](/docs/definitions/resource/lime)|0.1578 kg|
+|[Magnesium](/docs/definitions/resource/magnesium)|0.083 kg|
+|[Phosphorus](/docs/definitions/resource/phosphorus)|0.0372 kg|
+|[Potassium](/docs/definitions/resource/potassium)|0.2096 kg|
+|[Silica](/docs/definitions/resource/silica)|0.326 kg|
+|[Sodium oxide](/docs/definitions/resource/sodium-oxide)|0.0085 kg|
+|[Sulfur](/docs/definitions/resource/sulfur)|0.0047 kg|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

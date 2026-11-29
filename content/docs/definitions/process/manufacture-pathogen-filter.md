@@ -23,23 +23,23 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[charcoal filter](/docs/definitions/part/charcoal-filter)|Part|2|
-|[electrical wire](/docs/definitions/part/electrical-wire)|Part|1|
-|[flexible hose](/docs/definitions/part/flexible-hose)|Part|2|
-|[plastic sheet](/docs/definitions/part/plastic-sheet)|Part|1|
-|[valve](/docs/definitions/part/valve)|Part|4|
-|[wire connector](/docs/definitions/part/wire-connector)|Part|1|
+|[Charcoal filter](/docs/definitions/part/charcoal-filter)|Part|2|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|2|
+|[Fiberglass](/docs/definitions/part/fiberglass)|Part|2|
+|[Gas tubing](/docs/definitions/part/gas-tubing)|Part|2|
+|[Valve](/docs/definitions/part/valve)|Part|4|
+|[Wire connector](/docs/definitions/part/wire-connector)|Part|2|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[pathogen filter](/docs/definitions/part/pathogen-filter)|1|
+|[Pathogen filter](/docs/definitions/part/pathogen-filter)|2|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

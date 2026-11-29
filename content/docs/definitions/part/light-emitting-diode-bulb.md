@@ -13,22 +13,23 @@ Solid State Light bulb
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|0.1 kg|
+|Mass:|0.0075 kg|
 |Type:|Electronic|
 
 ## Made by Manufacturing Process
 
-- [Manufacture light emitting diode bulb](/docs/definitions/process/manufacture-light-emitting-diode-bulb)
+- [Fabricate light emitting diode bulb](/docs/definitions/process/fabricate-light-emitting-diode-bulb)
 
 ## Used by Manufacturing Process
 
 - [Manufacture navigation circuit board](/docs/definitions/process/manufacture-navigation-circuit-board)
 - [Manufacture communications circuit board](/docs/definitions/process/manufacture-communications-circuit-board)
 - [Make light emitting diode kit](/docs/definitions/process/make-light-emitting-diode-kit)
+- [Manufacture optical encoder](/docs/definitions/process/manufacture-optical-encoder)
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

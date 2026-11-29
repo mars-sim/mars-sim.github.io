@@ -16,7 +16,7 @@ hide_summary: true
 |Type:|Manufacture|
 |Skill Level:|1|
 |Tech Level:|2|
-|Process Time:|40.0 millisols|
+|Process Time:|30.0 millisols|
 |Tooling:|Chemical|
 |Work Level:|10.0 millisols|
 |Power Required:|0.05 kW/hr|
@@ -38,7 +38,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

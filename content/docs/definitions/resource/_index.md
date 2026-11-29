@@ -20,7 +20,6 @@ Grouped by Type.
 ### Chemical {#A-chemical}
 
 - [Acetic acid](../resource/acetic-acid)
-- [Acetylene](../resource/acetylene)
 - [Activated charcoal](../resource/activated-charcoal)
 - [Baking soda](../resource/baking-soda)
 - [Bis(2-hydroxyethyl) terephthalate](../resource/bis-2-hydroxyethyl--terephthalate)
@@ -35,36 +34,43 @@ Grouped by Type.
 - [Ethylene](../resource/ethylene)
 - [Ethylene glycol](../resource/ethylene-glycol)
 - [Fertilizer](../resource/fertilizer)
+- [Hydrogen fluoride](../resource/hydrogen-fluoride)
 - [Hydrogen peroxide](../resource/hydrogen-peroxide)
 - [Lime](../resource/lime)
 - [Perchlorate](../resource/perchlorate)
+- [Phosphoric acid](../resource/phosphoric-acid)
 - [Polycarbonate resin](../resource/polycarbonate-resin)
 - [Polyester fiber](../resource/polyester-fiber)
 - [Polyester resin](../resource/polyester-resin)
 - [Polyethylene](../resource/polyethylene)
+- [Polyethylene terephthalate (PET)](../resource/polyethylene-terephthalate--pet-)
 - [Polypropylene](../resource/polypropylene)
 - [Polystyrene](../resource/polystyrene)
 - [Polyurethane](../resource/polyurethane)
+- [Polyvinyl chloride resin](../resource/polyvinyl-chloride-resin)
 - [Propylene](../resource/propylene)
 - [Rock salt](../resource/rock-salt)
-- [Silicone Elastomer](../resource/silicone-elastomer)
+- [Silicone elastomer](../resource/silicone-elastomer)
 - [Sodium hypochlorite](../resource/sodium-hypochlorite)
 - [Styrene](../resource/styrene)
+- [Sulphuric acid](../resource/sulphuric-acid)
 - [Table salt](../resource/table-salt)
 - [Terephthalic acid](../resource/terephthalic-acid)
-- [Thermoplastic Elastomer](../resource/thermoplastic-elastomer)
+- [Thermoplastic elastomer](../resource/thermoplastic-elastomer)
 
 ### Compound {#A-compound}
 
 - [Aluminum oxide](../resource/aluminum-oxide)
 - [Ammonia](../resource/ammonia)
+- [Barium carbonate](../resource/barium-carbonate)
+- [Barium hexaferrite](../resource/barium-hexaferrite)
 - [Brine Water](../resource/brine-water)
 - [Calcium carbonate](../resource/calcium-carbonate)
 - [Calcium sulfate](../resource/calcium-sulfate)
 - [Carbon dioxide](../resource/carbon-dioxide)
 - [Carbon monoxide](../resource/carbon-monoxide)
 - [Gypsum plaster](../resource/gypsum-plaster)
-- [Hydraulic Fluid](../resource/hydraulic-fluid)
+- [Hydraulic fluid](../resource/hydraulic-fluid)
 - [Ice](../resource/ice)
 - [Iron chloride](../resource/iron-chloride)
 - [Iron hydroxide](../resource/iron-hydroxide)
@@ -74,14 +80,16 @@ Grouped by Type.
 - [Nitrate](../resource/nitrate)
 - [Nitrite](../resource/nitrite)
 - [Potash lye](../resource/potash-lye)
-- [Sand](../resource/sand)
 - [Silica](../resource/silica)
 - [Sodium carbonate](../resource/sodium-carbonate)
 - [Sodium oxide](../resource/sodium-oxide)
+- [Strontium carbonate](../resource/strontium-carbonate)
+- [Strontium hexaferrite](../resource/strontium-hexaferrite)
 - [Water](../resource/water)
 
 ### Construction {#A-construction}
 
+- [Acetylene](../resource/acetylene)
 - [Cement](../resource/cement)
 - [Concrete](../resource/concrete)
 
@@ -158,7 +166,6 @@ Grouped by Type.
 - [Roasted peanut](../resource/roasted-peanut)
 - [Sesame milk](../resource/sesame-milk)
 - [Sesame seed](../resource/sesame-seed)
-- [Sugar](../resource/sugar)
 - [Sugarcane juice](../resource/sugarcane-juice)
 - [Veggie patty](../resource/veggie-patty)
 - [Wheat bread](../resource/wheat-bread)
@@ -169,18 +176,29 @@ Grouped by Type.
 - [White bun](../resource/white-bun)
 - [White rice](../resource/white-rice)
 
+### Electronic {#A-electronic}
+
+- [Fiberglass-epoxy composite](../resource/fiberglass-epoxy-composite)
+
 ### Element {#A-element}
 
 - [Aluminum](../resource/aluminum)
+- [Antimony](../resource/antimony)
 - [Argon](../resource/argon)
+- [Barium](../resource/barium)
+- [Bismuth](../resource/bismuth)
 - [Calcium](../resource/calcium)
 - [Carbon](../resource/carbon)
 - [Chlorine](../resource/chlorine)
 - [Chromium](../resource/chromium)
+- [Cobalt](../resource/cobalt)
 - [Copper](../resource/copper)
+- [Fluorine](../resource/fluorine)
 - [Gold](../resource/gold)
 - [Hydrogen](../resource/hydrogen)
+- [Iodine](../resource/iodine)
 - [Iron powder](../resource/iron-powder)
+- [Lead](../resource/lead)
 - [Lithium](../resource/lithium)
 - [Magnesium](../resource/magnesium)
 - [Manganese](../resource/manganese)
@@ -193,6 +211,7 @@ Grouped by Type.
 - [Scandium](../resource/scandium)
 - [Silicon](../resource/silicon)
 - [Silver](../resource/silver)
+- [Strontium](../resource/strontium)
 - [Sulfur](../resource/sulfur)
 - [Tin](../resource/tin)
 - [Titanium](../resource/titanium)
@@ -213,9 +232,18 @@ Grouped by Type.
 
 - [Immune booster](../resource/immune-booster)
 
+### Metallic {#A-metallic}
+
+- [Aluminum scrap](../resource/aluminum-scrap)
+- [Brass](../resource/brass)
+- [Iron scrap](../resource/iron-scrap)
+- [Steel scrap](../resource/steel-scrap)
+
 ### Mineral {#A-mineral}
 
 - [Chalcopyrite](../resource/chalcopyrite)
+- [Fluorapatite](../resource/fluorapatite)
+- [Fluorite](../resource/fluorite)
 - [Goethite](../resource/goethite)
 - [Hematite](../resource/hematite)
 - [Kamacite](../resource/kamacite)
@@ -223,6 +251,7 @@ Grouped by Type.
 - [Magnetite](../resource/magnetite)
 - [Malachite](../resource/malachite)
 - [Olivine](../resource/olivine)
+- [Plagioclase feldspar](../resource/plagioclase-feldspar)
 - [Pyroxene](../resource/pyroxene)
 - [Sylvite](../resource/sylvite)
 - [Taenite](../resource/taenite)
@@ -250,7 +279,12 @@ Grouped by Type.
 ### Organism {#A-organism}
 
 - [Acetic acid bacteria](../resource/acetic-acid-bacteria)
+- [Anaerobes](../resource/anaerobes)
 - [Aspergillus mix](../resource/aspergillus-mix)
+- [Chlorella](../resource/chlorella)
+- [Cyanobacteria](../resource/cyanobacteria)
+- [Methanoarchaea](../resource/methanoarchaea)
+- [Methanotrophs](../resource/methanotrophs)
 - [Nitrosomonas SPP](../resource/nitrosomonas-spp)
 - [Nitrospira SPP](../resource/nitrospira-spp)
 - [Rhizobia](../resource/rhizobia)
@@ -258,12 +292,13 @@ Grouped by Type.
 - [Spirulina](../resource/spirulina)
 - [Yeast](../resource/yeast)
 
-### Regolith {#A-regolith}
+### Raw {#A-raw}
 
 - [Regolith](../resource/regolith)
 - [Regolith-B](../resource/regolith-b)
 - [Regolith-C](../resource/regolith-c)
 - [Regolith-D](../resource/regolith-d)
+- [Sand](../resource/sand)
 
 ### Rock {#A-rock}
 
@@ -340,16 +375,26 @@ Grouped by Type.
 
 ### Utility {#A-utility}
 
-- [Aluminized Mylar](../resource/aluminized-mylar)
+- [Acrylonitrile-Butadiene-Styrene (ABS)](../resource/acrylonitrile-butadiene-styrene--abs-)
+- [Aluminized mylar](../resource/aluminized-mylar)
+- [Ferrite magnet](../resource/ferrite-magnet)
 - [Fiber cloth](../resource/fiber-cloth)
+- [Graphite anode](../resource/graphite-anode)
+- [Graphite plate](../resource/graphite-plate)
+- [Kapton tape](../resource/kapton-tape)
 - [Kevlar](../resource/kevlar)
+- [Lexan disk](../resource/lexan-disk)
+- [Liquid crystal](../resource/liquid-crystal)
 - [Mylar](../resource/mylar)
 - [Napkin](../resource/napkin)
 - [Nylon](../resource/nylon)
 - [Paper](../resource/paper)
-- [Paraffin Composites](../resource/paraffin-composites)
+- [Paraffin composites](../resource/paraffin-composites)
+- [Polyamide](../resource/polyamide)
 - [Pulp](../resource/pulp)
+- [Self-healing resin](../resource/self-healing-resin)
 - [Toilet tissue](../resource/toilet-tissue)
+- [Vectran](../resource/vectran)
 - [Zeolite](../resource/zeolite)
 
 ### Waste {#A-waste}
@@ -366,5 +411,5 @@ Grouped by Type.
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

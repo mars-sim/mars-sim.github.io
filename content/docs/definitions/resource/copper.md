@@ -24,18 +24,32 @@ An elemen.
 
 ## Used by Manufacturing Process
 
-- [Make crop fertilizers with copper](/docs/definitions/process/make-crop-fertilizers-with-copper)
+- [Make crop fertilizers with Copper](/docs/definitions/process/make-crop-fertilizers-with-copper)
 - [Make spark plug](/docs/definitions/process/make-spark-plug)
 - [Make copper sheet](/docs/definitions/process/make-copper-sheet)
+- [Make electrical wire](/docs/definitions/process/make-electrical-wire)
+- [Make power cable](/docs/definitions/process/make-power-cable)
+- [Make wire connector](/docs/definitions/process/make-wire-connector)
+- [Roll heat pipe from copper](/docs/definitions/process/roll-heat-pipe-from-copper)
+- [Make brass alloy](/docs/definitions/process/make-brass-alloy)
+- [Fabricate memory module](/docs/definitions/process/fabricate-memory-module)
+- [Fabricate microcontroller](/docs/definitions/process/fabricate-microcontroller)
+- [Manufacture Methanol reformer medium](/docs/definitions/process/manufacture-methanol-reformer-medium)
+- [Manufacture Methanol reformer large](/docs/definitions/process/manufacture-methanol-reformer-large)
+- [Manufacture resistor](/docs/definitions/process/manufacture-resistor)
+- [Manufacture capacitor](/docs/definitions/process/manufacture-capacitor)
+- [Manufacture diode](/docs/definitions/process/manufacture-diode)
+- [Manufacture power transistor](/docs/definitions/process/manufacture-power-transistor)
+- [Manufacture fuse](/docs/definitions/process/manufacture-fuse)
+- [Manufacture fuse with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-fuse-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture fuse with Silica](/docs/definitions/process/manufacture-fuse-with-silica)
 - [Manufacture logic board](/docs/definitions/process/manufacture-logic-board)
-- [Manufacture logic board with Aluminum oxide](/docs/definitions/process/manufacture-logic-board-with-aluminum-oxide)
 - [Manufacture plasma cutter](/docs/definitions/process/manufacture-plasma-cutter)
-- [Manufacture plasma cutter with Aluminum oxide](/docs/definitions/process/manufacture-plasma-cutter-with-aluminum-oxide)
 
 
     
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

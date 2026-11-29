@@ -1,6 +1,6 @@
 ---
-title: Manufacturing Process - Manufacture Stepper Motor
-linkTitle: Manufacture Stepper Motor
+title: Manufacturing Process - Manufacture stepper motor
+linkTitle: Manufacture stepper motor
 toc_hide: true
 hide_summary: true
 ---
@@ -13,33 +13,35 @@ hide_summary: true
 |--------:|:------|
 |Type:|Manufacture|
 |Skill Level:|3|
-|Tech Level:|3|
-|Process Time:|200.0 millisols|
+|Tech Level:|4|
+|Process Time:|30.0 millisols|
 |Tooling:|Soldering|
-|Work Level:|400.0 millisols|
+|Work Level:|100.0 millisols|
 |Power Required:|0.2 kW/hr|
 
 ## Inputs
 
 | Input      | Amount |
 |--------:|:------|
-|[copper wire](/docs/definitions/part/copper-wire)|Part|8|
-|[electrical wire](/docs/definitions/part/electrical-wire)|Part|8|
-|[iron ingot](/docs/definitions/part/iron-ingot)|Part|1|
-|[logic board](/docs/definitions/part/logic-board)|Part|1|
-|[plastic sheet](/docs/definitions/part/plastic-sheet)|Part|1|
-|[wire connector](/docs/definitions/part/wire-connector)|Part|8|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|8|
+|[Iron ingot](/docs/definitions/part/iron-ingot)|Part|1|
+|[Logic board](/docs/definitions/part/logic-board)|Part|6|
+|[Stator small](/docs/definitions/part/stator-small)|Part|6|
+|[Stepper rotor](/docs/definitions/part/stepper-rotor)|Part|6|
+|[Styrene](/docs/definitions/resource/styrene)|Resource|0.4 kg|
+|[Wire connector](/docs/definitions/part/wire-connector)|Part|8|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[Stepper Motor](/docs/definitions/part/stepper-motor)|4|
+|[Iron scrap](/docs/definitions/resource/iron-scrap)|3.964 kg|
+|[Stepper motor](/docs/definitions/part/stepper-motor)|6|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -14,7 +14,7 @@ hide_summary: true
 | Attribute      | Value |
 |--------:|:------|
 |Edible:|false|
-|Type:|Regolith|
+|Type:|Raw|
 |Form:|Solid|
  
 
@@ -23,6 +23,6 @@ hide_summary: true
     
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

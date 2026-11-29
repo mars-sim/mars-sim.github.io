@@ -13,17 +13,18 @@ no description available.
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|2.0 kg|
+|Mass:|3.28 kg|
 |Type:|Kitchen|
 
 ## Made by Manufacturing Process
 
 - [Manufacture food blender](/docs/definitions/process/manufacture-food-blender)
+- [Manufacture food blender with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-food-blender-with-acrylonitrile-butadiene-styrene--abs-)
 
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

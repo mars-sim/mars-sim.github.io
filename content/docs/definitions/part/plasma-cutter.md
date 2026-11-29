@@ -13,18 +13,17 @@ hide_summary: true
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|20.0 kg|
-|Type:|Instrument|
+|Mass:|10.11 kg|
+|Type:|Utility|
 
 ## Made by Manufacturing Process
 
 - [Manufacture plasma cutter](/docs/definitions/process/manufacture-plasma-cutter)
-- [Manufacture plasma cutter with Aluminum oxide](/docs/definitions/process/manufacture-plasma-cutter-with-aluminum-oxide)
 
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

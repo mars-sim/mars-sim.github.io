@@ -12,7 +12,7 @@ hide_summary: true
 | Attribute      | Value |
 |--------:|:------|
 |Type:|Manufacture|
-|Skill Level:|1|
+|Skill Level:|2|
 |Tech Level:|2|
 |Process Time:|100.0 millisols|
 |Tooling:|Soldering|
@@ -23,24 +23,24 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[aluminum wire](/docs/definitions/part/aluminum-wire)|Part|2|
-|[electrical wire](/docs/definitions/part/electrical-wire)|Part|2|
-|[heating element](/docs/definitions/part/heating-element)|Part|4|
-|[plastic sheet](/docs/definitions/part/plastic-sheet)|Part|1|
-|[steel sheet](/docs/definitions/part/steel-sheet)|Part|2|
-|[ventilation fan](/docs/definitions/part/ventilation-fan)|Part|1|
-|[wire connector](/docs/definitions/part/wire-connector)|Part|6|
+|[Aluminum wire](/docs/definitions/part/aluminum-wire)|Part|2|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|2|
+|[Heating element](/docs/definitions/part/heating-element)|Part|4|
+|[Power supply](/docs/definitions/part/power-supply)|Part|1|
+|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|1|
+|[Ventilation fan](/docs/definitions/part/ventilation-fan)|Part|1|
+|[Wire connector](/docs/definitions/part/wire-connector)|Part|6|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[stove](/docs/definitions/part/stove)|1|
+|[Stove](/docs/definitions/part/stove)|1|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

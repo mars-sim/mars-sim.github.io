@@ -15,7 +15,7 @@ hide_summary: true
 |Skill Level:|2|
 |Tech Level:|3|
 |Process Time:|50.0 millisols|
-|Tooling:|Soldering|
+|Tooling:|Fabrication|
 |Work Level:|100.0 millisols|
 |Power Required:|0.2 kW/hr|
 
@@ -23,23 +23,24 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[aluminum sheet](/docs/definitions/part/aluminum-sheet)|Part|1|
-|[electrical wire](/docs/definitions/part/electrical-wire)|Part|3|
-|[glass sheet](/docs/definitions/part/glass-sheet)|Part|1|
-|[light emitting diode bulb](/docs/definitions/part/light-emitting-diode-bulb)|Part|20|
-|[logic board](/docs/definitions/part/logic-board)|Part|1|
-|[wire connector](/docs/definitions/part/wire-connector)|Part|1|
+|[Aluminum sheet](/docs/definitions/part/aluminum-sheet)|Part|1|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|3|
+|[Glass](/docs/definitions/resource/glass)|Resource|2.5 kg|
+|[Light emitting diode bulb](/docs/definitions/part/light-emitting-diode-bulb)|Part|20|
+|[Logic board](/docs/definitions/part/logic-board)|Part|1|
+|[Wire connector](/docs/definitions/part/wire-connector)|Part|1|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[light emitting diode kit](/docs/definitions/part/light-emitting-diode-kit)|5|
+|[Aluminum scrap](/docs/definitions/resource/aluminum-scrap)|0.629 kg|
+|[Light emitting diode kit](/docs/definitions/part/light-emitting-diode-kit)|5|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

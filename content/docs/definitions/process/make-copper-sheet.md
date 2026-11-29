@@ -13,7 +13,7 @@ hide_summary: true
 |--------:|:------|
 |Type:|Manufacture|
 |Skill Level:|1|
-|Tech Level:|2|
+|Tech Level:|1|
 |Process Time:|20.0 millisols|
 |Tooling:|Metalwork|
 |Work Level:|20.0 millisols|
@@ -23,18 +23,18 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[copper](/docs/definitions/resource/copper)|Resource|8.94 kg|
+|[Copper](/docs/definitions/resource/copper)|Resource|8.94 kg|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[copper sheet](/docs/definitions/part/copper-sheet)|1|
+|[Copper sheet](/docs/definitions/part/copper-sheet)|1|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

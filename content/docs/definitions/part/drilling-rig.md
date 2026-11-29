@@ -13,7 +13,7 @@ hide_summary: true
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|135.0 kg|
+|Mass:|195.5 kg|
 |Type:|Tool|
 
 ## Made by Manufacturing Process
@@ -23,7 +23,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

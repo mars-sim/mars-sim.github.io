@@ -20,13 +20,18 @@ hide_summary: true
 
 ## Used by Manufacturing Process
 
+- [Make crop fertilizers with Lime](/docs/definitions/process/make-crop-fertilizers-with-lime)
 - [Make spark plug](/docs/definitions/process/make-spark-plug)
 - [Make heating element](/docs/definitions/process/make-heating-element)
 
 
+## Made by Food Process
+
+- [Extract Minerals from Soybean Ash](/docs/definitions/food/extract-minerals-from-soybean-ash)
+
     
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

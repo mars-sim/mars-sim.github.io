@@ -14,21 +14,24 @@ hide_summary: true
 |Type:|Manufacture|
 |Skill Level:|3|
 |Tech Level:|3|
-|Process Time:|200.0 millisols|
+|Process Time:|250.0 millisols|
 |Tooling:|Soldering|
-|Work Level:|200.0 millisols|
+|Work Level:|150.0 millisols|
 |Power Required:|0.2 kW/hr|
 
 ## Inputs
 
 | Input      | Amount |
 |--------:|:------|
-|[copper wire](/docs/definitions/part/copper-wire)|Part|9|
-|[electrical wire](/docs/definitions/part/electrical-wire)|Part|9|
-|[iron ingot](/docs/definitions/part/iron-ingot)|Part|1|
-|[iron sheet](/docs/definitions/part/iron-sheet)|Part|1|
-|[steel sheet](/docs/definitions/part/steel-sheet)|Part|1|
-|[wire connector](/docs/definitions/part/wire-connector)|Part|9|
+|[Copper wire](/docs/definitions/part/copper-wire)|Part|9|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|9|
+|[Epoxy resin](/docs/definitions/resource/epoxy-resin)|Resource|2.385 kg|
+|[Iron ingot](/docs/definitions/part/iron-ingot)|Part|1|
+|[Iron sheet](/docs/definitions/part/iron-sheet)|Part|1|
+|[Polycarbonate resin](/docs/definitions/resource/polycarbonate-resin)|Resource|0.2 kg|
+|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|1|
+|[Thermoplastic elastomer](/docs/definitions/resource/thermoplastic-elastomer)|Resource|0.1 kg|
+|[Wire connector](/docs/definitions/part/wire-connector)|Part|9|
 
 ## Products
 
@@ -39,7 +42,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -16,18 +16,19 @@ hide_summary: true
 |Type:|Manufacture|
 |Skill Level:|4|
 |Tech Level:|3|
-|Process Time:|50.0 millisols|
+|Process Time:|25.0 millisols|
 |Tooling:|Chemical|
-|Work Level:|200.0 millisols|
+|Work Level:|50.0 millisols|
 |Power Required:|1.0 kW/hr|
 
 ## Inputs
 
 | Input      | Amount |
 |--------:|:------|
-|[Aluminum oxide](/docs/definitions/resource/aluminum-oxide)|Resource|1.0 kg|
-|[ceramic electrolyte](/docs/definitions/resource/ceramic-electrolyte)|Resource|0.6 kg|
-|[glass](/docs/definitions/resource/glass)|Resource|0.1 kg|
+|[Aluminum oxide](/docs/definitions/resource/aluminum-oxide)|Resource|0.943 kg|
+|[Glass](/docs/definitions/resource/glass)|Resource|0.1 kg|
+|[Graphite anode](/docs/definitions/resource/graphite-anode)|Resource|0.3 kg|
+|[ceramic electrolyte](/docs/definitions/resource/ceramic-electrolyte)|Resource|0.3 kg|
 |[iron powder](/docs/definitions/resource/iron-powder)|Resource|0.5 kg|
 |[lithium](/docs/definitions/resource/lithium)|Resource|0.025 kg|
 |[nickel](/docs/definitions/resource/nickel)|Resource|0.025 kg|
@@ -38,11 +39,11 @@ hide_summary: true
 
 | Produce      | Amount |
 |--------:|:------|
-|[methane fuel cell](/docs/definitions/part/methane-fuel-cell)|10|
+|[methanol fuel cell](/docs/definitions/part/methanol-fuel-cell)|5|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-13T21:32:43.6769624" >}}
 
 
 

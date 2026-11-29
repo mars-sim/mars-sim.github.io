@@ -14,7 +14,7 @@ hide_summary: true
 |Type:|Manufacture|
 |Skill Level:|1|
 |Tech Level:|2|
-|Process Time:|200.0 millisols|
+|Process Time:|80.0 millisols|
 |Tooling:|Metalwork|
 |Work Level:|50.0 millisols|
 |Power Required:|0.3 kW/hr|
@@ -23,23 +23,24 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[acetylene](/docs/definitions/resource/acetylene)|Resource|0.1 kg|
-|[gasket](/docs/definitions/part/gasket)|Part|1|
-|[plastic bottle](/docs/definitions/part/plastic-bottle)|Part|1|
-|[plastic tubing](/docs/definitions/part/plastic-tubing)|Part|1|
-|[steel sheet](/docs/definitions/part/steel-sheet)|Part|2|
-|[valve](/docs/definitions/part/valve)|Part|1|
+|[Acetylene](/docs/definitions/resource/acetylene)|Resource|0.1 kg|
+|[Gas tubing](/docs/definitions/part/gas-tubing)|Part|2|
+|[Gasket](/docs/definitions/part/gasket)|Part|2|
+|[Plastic bottle](/docs/definitions/part/plastic-bottle)|Part|2|
+|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|3|
+|[Valve](/docs/definitions/part/valve)|Part|2|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[gas tank](/docs/definitions/part/gas-tank)|1|
+|[Gas tank](/docs/definitions/part/gas-tank)|2|
+|[Steel scrap](/docs/definitions/resource/steel-scrap)|4.7 kg|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

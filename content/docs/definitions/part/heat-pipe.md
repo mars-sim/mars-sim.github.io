@@ -13,23 +13,23 @@ Heat pipe is a passive heat transfer device with an extremely&#10;&#9;&#9;effect
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|0.2 kg|
+|Mass:|0.1 kg|
 |Type:|Utility|
 
 ## Made by Manufacturing Process
 
-- [Roll heat pipe from copper sheet](/docs/definitions/process/roll-heat-pipe-from-copper-sheet)
-- [Roll heat pipe from aluminum sheet](/docs/definitions/process/roll-heat-pipe-from-aluminum-sheet)
+- [Roll heat pipe from copper](/docs/definitions/process/roll-heat-pipe-from-copper)
+- [Roll heat pipe from aluminum](/docs/definitions/process/roll-heat-pipe-from-aluminum)
 
 ## Used by Manufacturing Process
 
 - [Make suit heating unit](/docs/definitions/process/make-suit-heating-unit)
-- [Make heat pump](/docs/definitions/process/make-heat-pump)
+- [Make heat exchanger](/docs/definitions/process/make-heat-exchanger)
 - [Manufacture SLS 3D Printer](/docs/definitions/process/manufacture-sls-3d-printer)
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

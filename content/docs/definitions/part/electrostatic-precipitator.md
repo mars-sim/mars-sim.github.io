@@ -13,7 +13,7 @@ A filterless device that removes fine particles,&#10;&#9;&#9;&#9;like dust and s
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|0.7 kg|
+|Mass:|11.882 kg|
 |Type:|Utility|
 
 ## Made by Manufacturing Process
@@ -23,7 +23,7 @@ A filterless device that removes fine particles,&#10;&#9;&#9;&#9;like dust and s
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

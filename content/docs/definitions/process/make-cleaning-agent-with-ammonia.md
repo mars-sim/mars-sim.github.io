@@ -25,17 +25,18 @@ hide_summary: true
 |--------:|:------|
 |[Ammonia](/docs/definitions/resource/ammonia)|Resource|4.5 kg|
 |[Bleaching chemical](/docs/definitions/resource/bleaching-chemical)|Resource|0.5 kg|
+|[Zeolite](/docs/definitions/resource/zeolite)|Resource|0.5 kg|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[Cleaning agent](/docs/definitions/resource/cleaning-agent)|5.0 kg|
+|[Cleaning agent](/docs/definitions/resource/cleaning-agent)|5.5 kg|
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

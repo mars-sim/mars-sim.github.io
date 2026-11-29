@@ -1,6 +1,6 @@
 ---
-title: Manufacturing Process - Salvage light utility vehicle
-linkTitle: Salvage light utility vehicle
+title: Manufacturing Process - Salvage Light Utility Vehicle
+linkTitle: Salvage Light Utility Vehicle
 toc_hide: true
 hide_summary: true
 ---
@@ -23,7 +23,7 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[light utility vehicle](/docs/definitions/vehicle/light-utility-vehicle)|Vehicle|1|
+|[Light Utility Vehicle](/docs/definitions/vehicle/light-utility-vehicle)|Vehicle|1|
 
 ## Products
 
@@ -32,7 +32,6 @@ hide_summary: true
 |--------:|:------|
 |[CMOS sensor](/docs/definitions/part/cmos-sensor)|4|
 |[Motor 10 kW](/docs/definitions/part/motor-10-kw)|2|
-|[aluminum scrap](/docs/definitions/part/aluminum-scrap)|2|
 |[battery module](/docs/definitions/part/battery-module)|1|
 |[electrical wire](/docs/definitions/part/electrical-wire)|10|
 |[lubricant bottle](/docs/definitions/part/lubricant-bottle)|1|
@@ -40,7 +39,6 @@ hide_summary: true
 |[optical cable](/docs/definitions/part/optical-cable)|3|
 |[plastic bottle](/docs/definitions/part/plastic-bottle)|1|
 |[radio antenna](/docs/definitions/part/radio-antenna)|1|
-|[steel scrap](/docs/definitions/part/steel-scrap)|1|
 |[utility vehicle control panel](/docs/definitions/part/utility-vehicle-control-panel)|1|
 |[vehicle frame small](/docs/definitions/part/vehicle-frame-small)|1|
 |[wheel small](/docs/definitions/part/wheel-small)|8|
@@ -48,7 +46,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.0" generatedOn="2026-04-18T21:37:42.3137878" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 
