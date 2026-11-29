@@ -225,7 +225,7 @@ Sector base 1 (216 + 16)
 |[Bore drill pipe](/docs/definitions/part/bore-drill-pipe)|Part|240|
 |[Bulldozer blade](/docs/definitions/part/bulldozer-blade)|Part|24|
 |[Carbon dioxide laser](/docs/definitions/part/carbon-dioxide-laser)|Part|70|
-|[Carbon dioxide pump](/docs/definitions/part/carbon-dioxide-pump)|Part|36|
+|[Carbon dioxide small pump](/docs/definitions/part/carbon-dioxide-small-pump)|Part|36|
 |[Charcoal filter](/docs/definitions/part/charcoal-filter)|Part|60|
 |[Communications circuit board](/docs/definitions/part/communications-circuit-board)|Part|84|
 |[Condenser coil](/docs/definitions/part/condenser-coil)|Part|12|
@@ -236,7 +236,7 @@ Sector base 1 (216 + 16)
 |[Decontamination kit](/docs/definitions/part/decontamination-kit)|Part|24|
 |[Drilling rig](/docs/definitions/part/drilling-rig)|Part|12|
 |[Dynamic Albedo of Neutrons Meter](/docs/definitions/part/dynamic-albedo-of-neutrons-meter)|Part|12|
-|[EVA antenna](/docs/definitions/part/eva-antenna)|Part|384|
+|[EVA antenna](/docs/definitions/part/eva-antenna)|Part|394|
 |[EVA backpack](/docs/definitions/part/eva-backpack)|Part|96|
 |[EVA battery](/docs/definitions/part/eva-battery)|Part|192|
 |[EVA boot](/docs/definitions/part/eva-boot)|Part|192|
@@ -259,9 +259,10 @@ Sector base 1 (216 + 16)
 |[Gearbox](/docs/definitions/part/gearbox)|Part|24|
 |[Gravity Gradiometer](/docs/definitions/part/gravity-gradiometer)|Part|12|
 |[Ground Penetrating Radar](/docs/definitions/part/ground-penetrating-radar)|Part|12|
+|[Headset](/docs/definitions/part/headset)|Part|60|
+|[Heat Exchanger](/docs/definitions/part/heat-exchanger)|Part|24|
 |[Heat pipe](/docs/definitions/part/heat-pipe)|Part|312|
 |[Heat probe](/docs/definitions/part/heat-probe)|Part|110|
-|[Heat pump](/docs/definitions/part/heat-pump)|Part|24|
 |[Heating element](/docs/definitions/part/heating-element)|Part|312|
 |[Helium neon laser](/docs/definitions/part/helium-neon-laser)|Part|70|
 |[Helmet visor](/docs/definitions/part/helmet-visor)|Part|96|
@@ -278,18 +279,21 @@ Sector base 1 (216 + 16)
 |[Methanol fuel cell stack medium](/docs/definitions/part/methanol-fuel-cell-stack-medium)|Part|56|
 |[Microcontroller](/docs/definitions/part/microcontroller)|Part|840|
 |[Microwave](/docs/definitions/part/microwave)|Part|36|
+|[Motor 1 kW](/docs/definitions/part/motor-1-kw)|Part|108|
 |[Motor 10 kW](/docs/definitions/part/motor-10-kw)|Part|56|
 |[Motor 30 kW](/docs/definitions/part/motor-30-kw)|Part|28|
 |[Motor 5 kW](/docs/definitions/part/motor-5-kw)|Part|84|
 |[Mushroom containment kit](/docs/definitions/part/mushroom-containment-kit)|Part|60|
 |[Navigation circuit board](/docs/definitions/part/navigation-circuit-board)|Part|56|
-|[Optical lens](/docs/definitions/part/optical-lens)|Part|280|
-|[Optical prism](/docs/definitions/part/optical-prism)|Part|280|
+|[Optical lens](/docs/definitions/part/optical-lens)|Part|160|
+|[Optical prism](/docs/definitions/part/optical-prism)|Part|160|
 |[Oven](/docs/definitions/part/oven)|Part|60|
 |[Oxygen](/docs/definitions/resource/oxygen)|Resource|12000.0 kg|
 |[Oxygen pump](/docs/definitions/part/oxygen-pump)|Part|24|
 |[Pathogen filter](/docs/definitions/part/pathogen-filter)|Part|36|
 |[Petri dish](/docs/definitions/part/petri-dish)|Part|1200|
+|[Photodetector](/docs/definitions/part/photodetector)|Part|160|
+|[Photodiode](/docs/definitions/part/photodiode)|Part|160|
 |[Plasma cutter](/docs/definitions/part/plasma-cutter)|Part|24|
 |[Plastic bottle](/docs/definitions/part/plastic-bottle)|Part|2160|
 |[Plastic pipe](/docs/definitions/part/plastic-pipe)|Part|216|
@@ -299,6 +303,7 @@ Sector base 1 (216 + 16)
 |[Power transistor](/docs/definitions/part/power-transistor)|Part|840|
 |[Pressure suit](/docs/definitions/part/pressure-suit)|Part|192|
 |[Propeller](/docs/definitions/part/propeller)|Part|56|
+|[Radio](/docs/definitions/part/radio)|Part|70|
 |[Radio antenna](/docs/definitions/part/radio-antenna)|Part|112|
 |[Refrigerator](/docs/definitions/part/refrigerator)|Part|36|
 |[Rover control panel](/docs/definitions/part/rover-control-panel)|Part|24|
@@ -308,7 +313,7 @@ Sector base 1 (216 + 16)
 |[Satellite dish](/docs/definitions/part/satellite-dish)|Part|56|
 |[Seismoelectric Sensor](/docs/definitions/part/seismoelectric-sensor)|Part|110|
 |[Semiconductor wafer](/docs/definitions/part/semiconductor-wafer)|Part|60|
-|[Servo motor](/docs/definitions/part/servo-motor)|Part|32|
+|[Servo motor](/docs/definitions/part/servo-motor)|Part|112|
 |[Soil compactor](/docs/definitions/part/soil-compactor)|Part|24|
 |[Solar panel](/docs/definitions/part/solar-panel)|Part|24|
 |[Spark plug](/docs/definitions/part/spark-plug)|Part|216|
@@ -319,7 +324,8 @@ Sector base 1 (216 + 16)
 |[Surface Nuclear Magnetic Resonance Sounder](/docs/definitions/part/surface-nuclear-magnetic-resonance-sounder)|Part|12|
 |[Time Domain Electromagnetic Sounder](/docs/definitions/part/time-domain-electromagnetic-sounder)|Part|12|
 |[Timing belt](/docs/definitions/part/timing-belt)|Part|192|
-|[Transformer](/docs/definitions/part/transformer)|Part|70|
+|[Transformer large](/docs/definitions/part/transformer-large)|Part|16|
+|[Transformer small](/docs/definitions/part/transformer-small)|Part|70|
 |[Utility vehicle control panel](/docs/definitions/part/utility-vehicle-control-panel)|Part|24|
 |[Valve](/docs/definitions/part/valve)|Part|576|
 |[Vehicle chassis panel](/docs/definitions/part/vehicle-chassis-panel)|Part|48|
@@ -345,7 +351,7 @@ Sector base 1 (216 + 16)
 |barrel|320|
 |wheelbarrow|96|
 |specimen box|320|
-|eva suit|156|
+|eva suit|232|
 |data recorder|120|
 |bag|320|
 |large bag|320|
@@ -384,5 +390,5 @@ Sector base 1 (216 + 16)
 |Phase 1 Delivery|668|[Resupply for Phase 1](/docs/definitions/manifest/resupply-for-phase-1)|-1|
     
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

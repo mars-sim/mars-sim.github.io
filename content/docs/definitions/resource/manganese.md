@@ -26,13 +26,15 @@ An element.
 - [Make crop fertilizers with Manganese](/docs/definitions/process/make-crop-fertilizers-with-manganese)
 - [Make steel sheet](/docs/definitions/process/make-steel-sheet)
 - [Roll steel sheet](/docs/definitions/process/roll-steel-sheet)
+- [Make alloy gears](/docs/definitions/process/make-alloy-gears)
 - [Make ceramic electrolyte](/docs/definitions/process/make-ceramic-electrolyte)
-- [Make ceramic electrolyte with Aluminum oxide](/docs/definitions/process/make-ceramic-electrolyte-with-aluminum-oxide)
+- [Make metal oxide varistor](/docs/definitions/process/make-metal-oxide-varistor)
+- [Make metal oxide varistor with Epoxy resin](/docs/definitions/process/make-metal-oxide-varistor-with-epoxy-resin)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

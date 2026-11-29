@@ -1,6 +1,6 @@
 ---
-title: Manufacturing Process - Manufacture Servo Motor
-linkTitle: Manufacture Servo Motor
+title: Manufacturing Process - Manufacture servo motor
+linkTitle: Manufacture servo motor
 toc_hide: true
 hide_summary: true
 ---
@@ -14,31 +14,35 @@ hide_summary: true
 |Type:|Manufacture|
 |Skill Level:|3|
 |Tech Level:|4|
-|Process Time:|200.0 millisols|
+|Process Time:|30.0 millisols|
 |Tooling:|Soldering|
-|Work Level:|600.0 millisols|
+|Work Level:|200.0 millisols|
 |Power Required:|0.2 kW/hr|
 
 ## Inputs
 
 | Input      | Amount |
 |--------:|:------|
-|[copper wire](/docs/definitions/part/copper-wire)|Part|12|
-|[electrical wire](/docs/definitions/part/electrical-wire)|Part|12|
-|[iron ingot](/docs/definitions/part/iron-ingot)|Part|1|
-|[logic board](/docs/definitions/part/logic-board)|Part|12|
-|[wire connector](/docs/definitions/part/wire-connector)|Part|12|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|6|
+|[Iron ingot](/docs/definitions/part/iron-ingot)|Part|1|
+|[Logic board](/docs/definitions/part/logic-board)|Part|12|
+|[Optical encoder](/docs/definitions/part/optical-encoder)|Part|12|
+|[Servo Rotor](/docs/definitions/part/servo-rotor)|Part|12|
+|[Stator small](/docs/definitions/part/stator-small)|Part|12|
+|[Styrene](/docs/definitions/resource/styrene)|Resource|0.6 kg|
+|[Wire connector](/docs/definitions/part/wire-connector)|Part|12|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[Servo Motor](/docs/definitions/part/servo-motor)|12|
+|[Iron scrap](/docs/definitions/resource/iron-scrap)|3.688 kg|
+|[Servo motor](/docs/definitions/part/servo-motor)|12|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

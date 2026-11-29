@@ -22,25 +22,19 @@ No Description
 
 - [Cast aluminum ingot](/docs/definitions/process/cast-aluminum-ingot)
 - [Make aluminum sheet](/docs/definitions/process/make-aluminum-sheet)
-- [Roll aluminized mylar foil with Aluminum oxide](/docs/definitions/process/roll-aluminized-mylar-foil-with-aluminum-oxide)
+- [Make airleak patch](/docs/definitions/process/make-airleak-patch)
+- [Make airleak patch with Bisphenol-a](/docs/definitions/process/make-airleak-patch-with-bisphenol-a)
 - [Make spark plug](/docs/definitions/process/make-spark-plug)
-- [Make aluminum](/docs/definitions/process/make-aluminum)
-- [Make ceramic electrolyte with Aluminum oxide](/docs/definitions/process/make-ceramic-electrolyte-with-aluminum-oxide)
-- [Make methane solid oxide fuel cells with Aluminum oxide](/docs/definitions/process/make-methane-solid-oxide-fuel-cells-with-aluminum-oxide)
-- [Make methanol fuel cells with Aluminum oxide](/docs/definitions/process/make-methanol-fuel-cells-with-aluminum-oxide)
-- [Manufacture resistor with Aluminum oxide](/docs/definitions/process/manufacture-resistor-with-aluminum-oxide)
-- [Manufacture capacitor with Aluminum oxide](/docs/definitions/process/manufacture-capacitor-with-aluminum-oxide)
-- [Manufacture diode with Aluminum oxide](/docs/definitions/process/manufacture-diode-with-aluminum-oxide)
-- [Manufacture power transistor with Aluminum oxide](/docs/definitions/process/manufacture-power-transistor-with-aluminum-oxide)
-- [Manufacture logic board with Aluminum oxide](/docs/definitions/process/manufacture-logic-board-with-aluminum-oxide)
-- [Manufacture plasma cutter with Aluminum oxide](/docs/definitions/process/manufacture-plasma-cutter-with-aluminum-oxide)
-- [Manufacture insulation board with Aluminum oxide](/docs/definitions/process/manufacture-insulation-board-with-aluminum-oxide)
-- [Manufacture thermal bottle with Aluminum oxide](/docs/definitions/process/manufacture-thermal-bottle-with-aluminum-oxide)
+- [Reduce aluminum oxide by electrolysis](/docs/definitions/process/reduce-aluminum-oxide-by-electrolysis)
 
+
+## Made by Food Process
+
+- [Extract Minerals from Soybean Ash](/docs/definitions/food/extract-minerals-from-soybean-ash)
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

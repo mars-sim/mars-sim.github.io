@@ -24,22 +24,16 @@ hide_summary: true
 ## Used by Manufacturing Process
 
 - [Manufacture water tank](/docs/definitions/process/manufacture-water-tank)
-- [Manufacture food blender](/docs/definitions/process/manufacture-food-blender)
-- [Manufacture oven](/docs/definitions/process/manufacture-oven)
-- [Manufacture microwave](/docs/definitions/process/manufacture-microwave)
-- [Manufacture ventilation fan](/docs/definitions/process/manufacture-ventilation-fan)
-- [Manufacture kitchen stove](/docs/definitions/process/manufacture-kitchen-stove)
 - [Manufacture refrigerator](/docs/definitions/process/manufacture-refrigerator)
 - [Manufacture autoclave](/docs/definitions/process/manufacture-autoclave)
-- [Manufacture pathogen filter](/docs/definitions/process/manufacture-pathogen-filter)
-- [Make methane fuel cell stack](/docs/definitions/process/make-methane-fuel-cell-stack)
-- [Make large methanol fuel cell stack](/docs/definitions/process/make-large-methanol-fuel-cell-stack)
-- [Make medium methanol fuel cell stack](/docs/definitions/process/make-medium-methanol-fuel-cell-stack)
+- [Manufacture methane fuel cell stack](/docs/definitions/process/manufacture-methane-fuel-cell-stack)
+- [Manufacture large methanol fuel cell stack](/docs/definitions/process/manufacture-large-methanol-fuel-cell-stack)
+- [Manufacture medium methanol fuel cell stack](/docs/definitions/process/manufacture-medium-methanol-fuel-cell-stack)
 - [Make decontamination kit](/docs/definitions/process/make-decontamination-kit)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

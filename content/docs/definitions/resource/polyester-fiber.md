@@ -35,12 +35,12 @@ hide_summary: true
 - [Fabricate wind turbine blade with Polycarbonate resin](/docs/definitions/process/fabricate-wind-turbine-blade-with-polycarbonate-resin)
 - [Fabricate wind turbine blade with Glass](/docs/definitions/process/fabricate-wind-turbine-blade-with-glass)
 - [Fabricate wind turbine blade with Epoxy resin](/docs/definitions/process/fabricate-wind-turbine-blade-with-epoxy-resin)
-- [Make biosensor with Polyester fiber](/docs/definitions/process/make-biosensor-with-polyester-fiber)
+- [Fabricate biosensor with Polyester fiber](/docs/definitions/process/fabricate-biosensor-with-polyester-fiber)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

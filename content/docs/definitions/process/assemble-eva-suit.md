@@ -31,13 +31,15 @@ hide_summary: true
 |[EVA boot](/docs/definitions/part/eva-boot)|Part|1|
 |[EVA glove](/docs/definitions/part/eva-glove)|Part|1|
 |[EVA helmet](/docs/definitions/part/eva-helmet)|Part|1|
-|[EVA pad](/docs/definitions/part/eva-pad)|Part|1|
+|[EVA pad](/docs/definitions/part/eva-pad)|Part|2|
 |[EVA radio](/docs/definitions/part/eva-radio)|Part|1|
+|[Headset](/docs/definitions/part/headset)|Part|1|
 |[Liquid Cooling Garment](/docs/definitions/part/liquid-cooling-garment)|Part|1|
 |[biosensor](/docs/definitions/part/biosensor)|Part|6|
 |[coverall](/docs/definitions/part/coverall)|Part|1|
 |[electrical wire](/docs/definitions/part/electrical-wire)|Part|2|
 |[helmet visor](/docs/definitions/part/helmet-visor)|Part|1|
+|[power supply](/docs/definitions/part/power-supply)|Part|1|
 |[pressure suit](/docs/definitions/part/pressure-suit)|Part|1|
 |[suit heating unit](/docs/definitions/part/suit-heating-unit)|Part|1|
 |[wire connector](/docs/definitions/part/wire-connector)|Part|10|
@@ -51,7 +53,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

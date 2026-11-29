@@ -27,10 +27,10 @@ hide_summary: true
 |[CMOS sensor](/docs/definitions/part/cmos-sensor)|Part|8|
 |[Fuel pump](/docs/definitions/part/fuel-pump)|Part|2|
 |[Gas tubing](/docs/definitions/part/gas-tubing)|Part|5|
-|[Heat pump](/docs/definitions/part/heat-pump)|Part|1|
+|[Heat exchanger](/docs/definitions/part/heat-exchanger)|Part|1|
 |[Motor 30 kW](/docs/definitions/part/motor-30-kw)|Part|5|
 |[Oxygen pump](/docs/definitions/part/oxygen-pump)|Part|2|
-|[acetylene](/docs/definitions/resource/acetylene)|Resource|3.5 kg|
+|[acetylene](/docs/definitions/resource/acetylene)|Resource|2.0 kg|
 |[battery module](/docs/definitions/part/battery-module)|Part|5|
 |[electrical wire](/docs/definitions/part/electrical-wire)|Part|20|
 |[fuel tank large methanol](/docs/definitions/part/fuel-tank-large-methanol)|Part|4|
@@ -41,6 +41,7 @@ hide_summary: true
 |[plastic bottle](/docs/definitions/part/plastic-bottle)|Part|5|
 |[plastic pipe](/docs/definitions/part/plastic-pipe)|Part|5|
 |[polystyrene](/docs/definitions/resource/polystyrene)|Resource|30.0 kg|
+|[power supply](/docs/definitions/part/power-supply)|Part|3|
 |[radio antenna](/docs/definitions/part/radio-antenna)|Part|1|
 |[rover control panel](/docs/definitions/part/rover-control-panel)|Part|1|
 |[rover wheel](/docs/definitions/part/rover-wheel)|Part|18|
@@ -63,7 +64,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

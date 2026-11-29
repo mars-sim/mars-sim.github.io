@@ -81,7 +81,7 @@ Phase 1 base for Mars Society
 |[Bore drill pipe](/docs/definitions/part/bore-drill-pipe)|Part|20|
 |[Bulldozer blade](/docs/definitions/part/bulldozer-blade)|Part|2|
 |[Carbon dioxide laser](/docs/definitions/part/carbon-dioxide-laser)|Part|5|
-|[Carbon dioxide pump](/docs/definitions/part/carbon-dioxide-pump)|Part|3|
+|[Carbon dioxide small pump](/docs/definitions/part/carbon-dioxide-small-pump)|Part|3|
 |[Charcoal filter](/docs/definitions/part/charcoal-filter)|Part|5|
 |[Communications circuit board](/docs/definitions/part/communications-circuit-board)|Part|6|
 |[Condenser coil](/docs/definitions/part/condenser-coil)|Part|1|
@@ -114,9 +114,10 @@ Phase 1 base for Mars Society
 |[Gasket](/docs/definitions/part/gasket)|Part|94|
 |[Gravity Gradiometer](/docs/definitions/part/gravity-gradiometer)|Part|1|
 |[Ground Penetrating Radar](/docs/definitions/part/ground-penetrating-radar)|Part|1|
+|[Headset](/docs/definitions/part/headset)|Part|5|
+|[Heat Exchanger](/docs/definitions/part/heat-exchanger)|Part|2|
 |[Heat pipe](/docs/definitions/part/heat-pipe)|Part|26|
 |[Heat probe](/docs/definitions/part/heat-probe)|Part|10|
-|[Heat pump](/docs/definitions/part/heat-pump)|Part|2|
 |[Heating element](/docs/definitions/part/heating-element)|Part|26|
 |[Helium neon laser](/docs/definitions/part/helium-neon-laser)|Part|5|
 |[Helmet visor](/docs/definitions/part/helmet-visor)|Part|8|
@@ -133,18 +134,21 @@ Phase 1 base for Mars Society
 |[Methanol fuel cell stack medium](/docs/definitions/part/methanol-fuel-cell-stack-medium)|Part|4|
 |[Microcontroller](/docs/definitions/part/microcontroller)|Part|60|
 |[Microwave](/docs/definitions/part/microwave)|Part|3|
+|[Motor 1 kW](/docs/definitions/part/motor-1-kw)|Part|8|
 |[Motor 10 kW](/docs/definitions/part/motor-10-kw)|Part|4|
 |[Motor 30 kW](/docs/definitions/part/motor-30-kw)|Part|2|
 |[Motor 5 kW](/docs/definitions/part/motor-5-kw)|Part|6|
 |[Mushroom containment kit](/docs/definitions/part/mushroom-containment-kit)|Part|5|
 |[Navigation circuit board](/docs/definitions/part/navigation-circuit-board)|Part|4|
-|[Optical lens](/docs/definitions/part/optical-lens)|Part|20|
-|[Optical prism](/docs/definitions/part/optical-prism)|Part|20|
+|[Optical lens](/docs/definitions/part/optical-lens)|Part|10|
+|[Optical prism](/docs/definitions/part/optical-prism)|Part|10|
 |[Oven](/docs/definitions/part/oven)|Part|5|
 |[Oxygen](/docs/definitions/resource/oxygen)|Resource|1440.0 kg|
 |[Oxygen pump](/docs/definitions/part/oxygen-pump)|Part|2|
 |[Pathogen filter](/docs/definitions/part/pathogen-filter)|Part|3|
 |[Petri dish](/docs/definitions/part/petri-dish)|Part|100|
+|[Photodetector](/docs/definitions/part/photodetector)|Part|10|
+|[Photodiode](/docs/definitions/part/photodiode)|Part|10|
 |[Plasma cutter](/docs/definitions/part/plasma-cutter)|Part|2|
 |[Plastic bottle](/docs/definitions/part/plastic-bottle)|Part|180|
 |[Plastic pipe](/docs/definitions/part/plastic-pipe)|Part|18|
@@ -154,6 +158,7 @@ Phase 1 base for Mars Society
 |[Power transistor](/docs/definitions/part/power-transistor)|Part|60|
 |[Pressure suit](/docs/definitions/part/pressure-suit)|Part|16|
 |[Propeller](/docs/definitions/part/propeller)|Part|4|
+|[Radio](/docs/definitions/part/radio)|Part|5|
 |[Radio antenna](/docs/definitions/part/radio-antenna)|Part|8|
 |[Refrigerator](/docs/definitions/part/refrigerator)|Part|3|
 |[Rover control panel](/docs/definitions/part/rover-control-panel)|Part|2|
@@ -163,6 +168,7 @@ Phase 1 base for Mars Society
 |[Satellite dish](/docs/definitions/part/satellite-dish)|Part|4|
 |[Seismoelectric Sensor](/docs/definitions/part/seismoelectric-sensor)|Part|10|
 |[Semiconductor wafer](/docs/definitions/part/semiconductor-wafer)|Part|5|
+|[Servo motor](/docs/definitions/part/servo-motor)|Part|8|
 |[Soil compactor](/docs/definitions/part/soil-compactor)|Part|2|
 |[Solar panel](/docs/definitions/part/solar-panel)|Part|2|
 |[Spark plug](/docs/definitions/part/spark-plug)|Part|18|
@@ -173,7 +179,8 @@ Phase 1 base for Mars Society
 |[Surface Nuclear Magnetic Resonance Sounder](/docs/definitions/part/surface-nuclear-magnetic-resonance-sounder)|Part|1|
 |[Time Domain Electromagnetic Sounder](/docs/definitions/part/time-domain-electromagnetic-sounder)|Part|1|
 |[Timing belt](/docs/definitions/part/timing-belt)|Part|16|
-|[Transformer](/docs/definitions/part/transformer)|Part|5|
+|[Transformer large](/docs/definitions/part/transformer-large)|Part|1|
+|[Transformer small](/docs/definitions/part/transformer-small)|Part|5|
 |[Utility vehicle control panel](/docs/definitions/part/utility-vehicle-control-panel)|Part|2|
 |[Valve](/docs/definitions/part/valve)|Part|48|
 |[Vehicle chassis panel](/docs/definitions/part/vehicle-chassis-panel)|Part|4|
@@ -199,7 +206,7 @@ Phase 1 base for Mars Society
 |barrel|40|
 |wheelbarrow|12|
 |specimen box|40|
-|eva suit|8|
+|eva suit|12|
 |data recorder|4|
 |bag|40|
 |large bag|40|
@@ -232,5 +239,5 @@ Phase 1 base for Mars Society
 |Phase 1 Delivery|120|[Resupply for Phase 1](/docs/definitions/manifest/resupply-for-phase-1)|-1|
     
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

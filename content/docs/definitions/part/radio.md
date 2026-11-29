@@ -22,11 +22,13 @@ no description available.
 
 ## Used by Manufacturing Process
 
+- [Manufacture navigation circuit board](/docs/definitions/process/manufacture-navigation-circuit-board)
+- [Manufacture communications circuit board](/docs/definitions/process/manufacture-communications-circuit-board)
 - [Manufacture eva radio](/docs/definitions/process/manufacture-eva-radio)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -93,7 +93,7 @@ Phase 2 base for Japan
 |[Bore drill pipe](/docs/definitions/part/bore-drill-pipe)|Part|40|
 |[Bulldozer blade](/docs/definitions/part/bulldozer-blade)|Part|4|
 |[Carbon dioxide laser](/docs/definitions/part/carbon-dioxide-laser)|Part|10|
-|[Carbon dioxide pump](/docs/definitions/part/carbon-dioxide-pump)|Part|6|
+|[Carbon dioxide small pump](/docs/definitions/part/carbon-dioxide-small-pump)|Part|6|
 |[Charcoal filter](/docs/definitions/part/charcoal-filter)|Part|10|
 |[Communications circuit board](/docs/definitions/part/communications-circuit-board)|Part|12|
 |[Condenser coil](/docs/definitions/part/condenser-coil)|Part|2|
@@ -126,9 +126,10 @@ Phase 2 base for Japan
 |[Gasket](/docs/definitions/part/gasket)|Part|188|
 |[Gravity Gradiometer](/docs/definitions/part/gravity-gradiometer)|Part|2|
 |[Ground Penetrating Radar](/docs/definitions/part/ground-penetrating-radar)|Part|2|
+|[Headset](/docs/definitions/part/headset)|Part|10|
+|[Heat Exchanger](/docs/definitions/part/heat-exchanger)|Part|4|
 |[Heat pipe](/docs/definitions/part/heat-pipe)|Part|52|
 |[Heat probe](/docs/definitions/part/heat-probe)|Part|20|
-|[Heat pump](/docs/definitions/part/heat-pump)|Part|4|
 |[Heating element](/docs/definitions/part/heating-element)|Part|52|
 |[Helium neon laser](/docs/definitions/part/helium-neon-laser)|Part|10|
 |[Helmet visor](/docs/definitions/part/helmet-visor)|Part|16|
@@ -145,18 +146,21 @@ Phase 2 base for Japan
 |[Methanol fuel cell stack medium](/docs/definitions/part/methanol-fuel-cell-stack-medium)|Part|8|
 |[Microcontroller](/docs/definitions/part/microcontroller)|Part|120|
 |[Microwave](/docs/definitions/part/microwave)|Part|6|
+|[Motor 1 kW](/docs/definitions/part/motor-1-kw)|Part|16|
 |[Motor 10 kW](/docs/definitions/part/motor-10-kw)|Part|8|
 |[Motor 30 kW](/docs/definitions/part/motor-30-kw)|Part|4|
 |[Motor 5 kW](/docs/definitions/part/motor-5-kw)|Part|12|
 |[Mushroom containment kit](/docs/definitions/part/mushroom-containment-kit)|Part|10|
 |[Navigation circuit board](/docs/definitions/part/navigation-circuit-board)|Part|8|
-|[Optical lens](/docs/definitions/part/optical-lens)|Part|40|
-|[Optical prism](/docs/definitions/part/optical-prism)|Part|40|
+|[Optical lens](/docs/definitions/part/optical-lens)|Part|20|
+|[Optical prism](/docs/definitions/part/optical-prism)|Part|20|
 |[Oven](/docs/definitions/part/oven)|Part|10|
 |[Oxygen](/docs/definitions/resource/oxygen)|Resource|2880.0 kg|
 |[Oxygen pump](/docs/definitions/part/oxygen-pump)|Part|4|
 |[Pathogen filter](/docs/definitions/part/pathogen-filter)|Part|6|
 |[Petri dish](/docs/definitions/part/petri-dish)|Part|200|
+|[Photodetector](/docs/definitions/part/photodetector)|Part|20|
+|[Photodiode](/docs/definitions/part/photodiode)|Part|20|
 |[Plasma cutter](/docs/definitions/part/plasma-cutter)|Part|4|
 |[Plastic bottle](/docs/definitions/part/plastic-bottle)|Part|360|
 |[Plastic pipe](/docs/definitions/part/plastic-pipe)|Part|36|
@@ -166,6 +170,7 @@ Phase 2 base for Japan
 |[Power transistor](/docs/definitions/part/power-transistor)|Part|120|
 |[Pressure suit](/docs/definitions/part/pressure-suit)|Part|32|
 |[Propeller](/docs/definitions/part/propeller)|Part|8|
+|[Radio](/docs/definitions/part/radio)|Part|10|
 |[Radio antenna](/docs/definitions/part/radio-antenna)|Part|16|
 |[Refrigerator](/docs/definitions/part/refrigerator)|Part|6|
 |[Rover control panel](/docs/definitions/part/rover-control-panel)|Part|4|
@@ -175,6 +180,7 @@ Phase 2 base for Japan
 |[Satellite dish](/docs/definitions/part/satellite-dish)|Part|8|
 |[Seismoelectric Sensor](/docs/definitions/part/seismoelectric-sensor)|Part|20|
 |[Semiconductor wafer](/docs/definitions/part/semiconductor-wafer)|Part|10|
+|[Servo motor](/docs/definitions/part/servo-motor)|Part|16|
 |[Soil compactor](/docs/definitions/part/soil-compactor)|Part|4|
 |[Solar panel](/docs/definitions/part/solar-panel)|Part|4|
 |[Spark plug](/docs/definitions/part/spark-plug)|Part|36|
@@ -185,7 +191,8 @@ Phase 2 base for Japan
 |[Surface Nuclear Magnetic Resonance Sounder](/docs/definitions/part/surface-nuclear-magnetic-resonance-sounder)|Part|2|
 |[Time Domain Electromagnetic Sounder](/docs/definitions/part/time-domain-electromagnetic-sounder)|Part|2|
 |[Timing belt](/docs/definitions/part/timing-belt)|Part|32|
-|[Transformer](/docs/definitions/part/transformer)|Part|10|
+|[Transformer large](/docs/definitions/part/transformer-large)|Part|2|
+|[Transformer small](/docs/definitions/part/transformer-small)|Part|10|
 |[Utility vehicle control panel](/docs/definitions/part/utility-vehicle-control-panel)|Part|4|
 |[Valve](/docs/definitions/part/valve)|Part|96|
 |[Vehicle chassis panel](/docs/definitions/part/vehicle-chassis-panel)|Part|8|
@@ -208,7 +215,7 @@ Phase 2 base for Japan
 |barrel|40|
 |wheelbarrow|12|
 |specimen box|40|
-|eva suit|16|
+|eva suit|24|
 |data recorder|8|
 |bag|40|
 |large bag|40|
@@ -241,5 +248,5 @@ Phase 2 base for Japan
 |Annual Delivery|668|[Resupply for Phase 2](/docs/definitions/manifest/resupply-for-phase-2)|-1|
     
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

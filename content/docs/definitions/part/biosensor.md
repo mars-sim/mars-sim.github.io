@@ -18,9 +18,8 @@ A biopolymer sensor that can be printed on a wide range of materials &#10;&#9;&#
 
 ## Made by Manufacturing Process
 
-- [Make biosensor](/docs/definitions/process/make-biosensor)
-- [Make biosensor with Soy fiber](/docs/definitions/process/make-biosensor-with-soy-fiber)
-- [Make biosensor with Polyester fiber](/docs/definitions/process/make-biosensor-with-polyester-fiber)
+- [Fabricate biosensor](/docs/definitions/process/fabricate-biosensor)
+- [Fabricate biosensor with Polyester fiber](/docs/definitions/process/fabricate-biosensor-with-polyester-fiber)
 
 ## Used by Manufacturing Process
 
@@ -29,7 +28,7 @@ A biopolymer sensor that can be printed on a wide range of materials &#10;&#9;&#
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

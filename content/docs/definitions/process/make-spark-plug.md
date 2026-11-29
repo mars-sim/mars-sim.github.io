@@ -23,22 +23,23 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[aluminum oxide](/docs/definitions/resource/aluminum-oxide)|Resource|0.5 kg|
-|[copper](/docs/definitions/resource/copper)|Resource|1.0 kg|
-|[iron powder](/docs/definitions/resource/iron-powder)|Resource|1.0 kg|
-|[lime](/docs/definitions/resource/lime)|Resource|1.0 kg|
-|[steel ingot](/docs/definitions/part/steel-ingot)|Part|1|
+|[Aluminum oxide](/docs/definitions/resource/aluminum-oxide)|Resource|0.5 kg|
+|[Copper](/docs/definitions/resource/copper)|Resource|0.5 kg|
+|[Iron powder](/docs/definitions/resource/iron-powder)|Resource|0.5 kg|
+|[Lime](/docs/definitions/resource/lime)|Resource|0.5 kg|
+|[Steel ingot](/docs/definitions/part/steel-ingot)|Part|1|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
+|[Steel scrap](/docs/definitions/resource/steel-scrap)|2.0 kg|
 |[spark plug](/docs/definitions/part/spark-plug)|50|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

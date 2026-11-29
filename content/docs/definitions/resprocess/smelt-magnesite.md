@@ -26,14 +26,14 @@ Ambient inputs are consumed from the environment.
 ## Outputs
 | Name      | Output Rate (kg/sol) | Waste Output |
 |--------:|:------|-----:|:----|
-|[Silica](/docs/definitions/resource/silica)|5.0|false|
 |[Carbon dioxide](/docs/definitions/resource/carbon-dioxide)|52.2|false|
+|[Silica](/docs/definitions/resource/silica)|5.0|false|
 |[Magnesium](/docs/definitions/resource/magnesium)|14.4|false|
 
 Waste outputs are released into the environment and do not need to be stored.
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

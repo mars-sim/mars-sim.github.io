@@ -34,12 +34,14 @@ The parts list for assembling the hardware of a repair bot.
 |[EVA antenna](/docs/definitions/part/eva-antenna)|Part|1|
 |[EVA battery](/docs/definitions/part/eva-battery)|Part|2|
 |[EVA radio](/docs/definitions/part/eva-radio)|Part|1|
-|[Gearbox](/docs/definitions/part/gearbox)|Part|6|
+|[Gearbox](/docs/definitions/part/gearbox)|Part|8|
+|[Loudspeaker](/docs/definitions/part/loudspeaker)|Part|1|
 |[Servo Motor](/docs/definitions/part/servo-motor)|Part|8|
 |[aluminum wire](/docs/definitions/part/aluminum-wire)|Part|10|
 |[biosensor](/docs/definitions/part/biosensor)|Part|2|
 |[copper wire](/docs/definitions/part/copper-wire)|Part|8|
 |[electrical wire](/docs/definitions/part/electrical-wire)|Part|16|
+|[power supply](/docs/definitions/part/power-supply)|Part|1|
 |[wire connector](/docs/definitions/part/wire-connector)|Part|21|
 
 ## Products
@@ -51,7 +53,7 @@ The parts list for assembling the hardware of a repair bot.
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

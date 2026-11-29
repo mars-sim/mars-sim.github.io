@@ -29,8 +29,8 @@ An element.
 - [Make crop fertilizers with Oxygen](/docs/definitions/process/make-crop-fertilizers-with-oxygen)
 - [Make crop fertilizers with Iron powder](/docs/definitions/process/make-crop-fertilizers-with-iron-powder)
 - [Make crop fertilizers with Nitrospira SPP](/docs/definitions/process/make-crop-fertilizers-with-nitrospira-spp)
-- [Make crop fertilizers with Crop Waste](/docs/definitions/process/make-crop-fertilizers-with-crop-waste)
 - [Make crop fertilizers with Nitrite](/docs/definitions/process/make-crop-fertilizers-with-nitrite)
+- [Make crop fertilizers with Crop Waste](/docs/definitions/process/make-crop-fertilizers-with-crop-waste)
 - [Make crop fertilizers with Carbon](/docs/definitions/process/make-crop-fertilizers-with-carbon)
 - [Make crop fertilizers with Rock samples](/docs/definitions/process/make-crop-fertilizers-with-rock-samples)
 - [Make crop fertilizers with Ammonia](/docs/definitions/process/make-crop-fertilizers-with-ammonia)
@@ -38,29 +38,22 @@ An element.
 - [Make crop fertilizers with Chromium](/docs/definitions/process/make-crop-fertilizers-with-chromium)
 - [Make crop fertilizers with Copper](/docs/definitions/process/make-crop-fertilizers-with-copper)
 - [Make crop fertilizers with Sandstone](/docs/definitions/process/make-crop-fertilizers-with-sandstone)
-- [Make crop fertilizers with Food](/docs/definitions/process/make-crop-fertilizers-with-food)
 - [Make crop fertilizers with Manganese](/docs/definitions/process/make-crop-fertilizers-with-manganese)
+- [Make crop fertilizers with Food](/docs/definitions/process/make-crop-fertilizers-with-food)
 - [Make copper pipe](/docs/definitions/process/make-copper-pipe)
+- [Make power cable](/docs/definitions/process/make-power-cable)
 - [Make heating element](/docs/definitions/process/make-heating-element)
-- [Roll heat pipe from copper sheet](/docs/definitions/process/roll-heat-pipe-from-copper-sheet)
-- [Roll heat pipe from aluminum sheet](/docs/definitions/process/roll-heat-pipe-from-aluminum-sheet)
+- [Roll heat pipe from copper](/docs/definitions/process/roll-heat-pipe-from-copper)
+- [Roll heat pipe from aluminum](/docs/definitions/process/roll-heat-pipe-from-aluminum)
 - [Manufacture pneumatic drill](/docs/definitions/process/manufacture-pneumatic-drill)
 - [Manufacture bore drill bit](/docs/definitions/process/manufacture-bore-drill-bit)
 - [Manufacture bore drill pipe](/docs/definitions/process/manufacture-bore-drill-pipe)
 - [Assemble drilling rig](/docs/definitions/process/assemble-drilling-rig)
 - [Manufacture resistor](/docs/definitions/process/manufacture-resistor)
-- [Manufacture resistor with Aluminum oxide](/docs/definitions/process/manufacture-resistor-with-aluminum-oxide)
 - [Manufacture capacitor](/docs/definitions/process/manufacture-capacitor)
-- [Manufacture capacitor with Aluminum oxide](/docs/definitions/process/manufacture-capacitor-with-aluminum-oxide)
 - [Manufacture diode](/docs/definitions/process/manufacture-diode)
-- [Manufacture diode with Aluminum oxide](/docs/definitions/process/manufacture-diode-with-aluminum-oxide)
 - [Manufacture power transistor](/docs/definitions/process/manufacture-power-transistor)
-- [Manufacture power transistor with Aluminum oxide](/docs/definitions/process/manufacture-power-transistor-with-aluminum-oxide)
 
-
-## Made by Food Process
-
-- [Extract Minerals from Soybean Ash](/docs/definitions/food/extract-minerals-from-soybean-ash)
 
     
 ## Used by Food Process
@@ -69,6 +62,6 @@ An element.
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

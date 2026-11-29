@@ -24,7 +24,7 @@ hide_summary: true
 | Input      | Amount |
 |--------:|:------|
 |[Epoxy resin](/docs/definitions/resource/epoxy-resin)|Resource|0.1 kg|
-|[Fiberglass-epoxy composite](/docs/definitions/resource/fiberglass-epoxy-composite)|Resource|0.2 kg|
+|[Fiberglass-epoxy composite](/docs/definitions/resource/fiberglass-epoxy-composite)|Resource|0.147 kg|
 |[Memory module](/docs/definitions/part/memory-module)|Part|1|
 |[capacitor](/docs/definitions/part/capacitor)|Part|2|
 |[capacitor](/docs/definitions/part/capacitor)|Part|1|
@@ -43,7 +43,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

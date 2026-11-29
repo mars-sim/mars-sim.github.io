@@ -14,7 +14,7 @@ hide_summary: true
 | Attribute      | Value |
 |--------:|:------|
 |Edible:|false|
-|Type:|Compound|
+|Type:|Raw|
 |Form:|Solid|
  
 
@@ -26,28 +26,26 @@ hide_summary: true
 - [Make crop fertilizers with Oxygen](/docs/definitions/process/make-crop-fertilizers-with-oxygen)
 - [Make crop fertilizers with Iron powder](/docs/definitions/process/make-crop-fertilizers-with-iron-powder)
 - [Make crop fertilizers with Nitrospira SPP](/docs/definitions/process/make-crop-fertilizers-with-nitrospira-spp)
-- [Make crop fertilizers with Crop Waste](/docs/definitions/process/make-crop-fertilizers-with-crop-waste)
 - [Make crop fertilizers with Nitrite](/docs/definitions/process/make-crop-fertilizers-with-nitrite)
+- [Make crop fertilizers with Crop Waste](/docs/definitions/process/make-crop-fertilizers-with-crop-waste)
 - [Make crop fertilizers with Carbon](/docs/definitions/process/make-crop-fertilizers-with-carbon)
 - [Make crop fertilizers with Calcium sulfate](/docs/definitions/process/make-crop-fertilizers-with-calcium-sulfate)
-- [Make crop fertilizers with Ammonia](/docs/definitions/process/make-crop-fertilizers-with-ammonia)
 - [Make crop fertilizers with Lime](/docs/definitions/process/make-crop-fertilizers-with-lime)
+- [Make crop fertilizers with Ammonia](/docs/definitions/process/make-crop-fertilizers-with-ammonia)
 - [Make crop fertilizers with Rhizobia](/docs/definitions/process/make-crop-fertilizers-with-rhizobia)
 - [Make crop fertilizers with Chromium](/docs/definitions/process/make-crop-fertilizers-with-chromium)
 - [Make crop fertilizers with Copper](/docs/definitions/process/make-crop-fertilizers-with-copper)
-- [Make crop fertilizers with Food](/docs/definitions/process/make-crop-fertilizers-with-food)
 - [Make crop fertilizers with Manganese](/docs/definitions/process/make-crop-fertilizers-with-manganese)
+- [Make crop fertilizers with Food](/docs/definitions/process/make-crop-fertilizers-with-food)
 - [Draw optical fiberglass](/docs/definitions/process/draw-optical-fiberglass)
 - [Make heating element](/docs/definitions/process/make-heating-element)
 - [Fabricate glass tube](/docs/definitions/process/fabricate-glass-tube)
 - [Bake sand brick](/docs/definitions/process/bake-sand-brick)
-- [Make Metal Oxide Varistor](/docs/definitions/process/make-metal-oxide-varistor)
-- [Make Metal Oxide Varistor with Styrene](/docs/definitions/process/make-metal-oxide-varistor-with-styrene)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

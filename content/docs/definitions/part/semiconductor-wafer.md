@@ -18,23 +18,26 @@ no description available.
 
 ## Made by Manufacturing Process
 
-- [Fabricate semiconductor wafer](/docs/definitions/process/fabricate-semiconductor-wafer)
+- [Make semiconductor wafer](/docs/definitions/process/make-semiconductor-wafer)
 
 ## Used by Manufacturing Process
 
 - [Fabricate solar panel](/docs/definitions/process/fabricate-solar-panel)
-- [Make CMOS sensor](/docs/definitions/process/make-cmos-sensor)
-- [Manufacture memory module](/docs/definitions/process/manufacture-memory-module)
-- [Manufacture light emitting diode bulb](/docs/definitions/process/manufacture-light-emitting-diode-bulb)
-- [Manufacture microcontroller](/docs/definitions/process/manufacture-microcontroller)
-- [Manufacture carbon dioxide laser](/docs/definitions/process/manufacture-carbon-dioxide-laser)
-- [Manufacture helium neon laser](/docs/definitions/process/manufacture-helium-neon-laser)
-- [Manufacture logic board](/docs/definitions/process/manufacture-logic-board)
-- [Manufacture logic board with Aluminum oxide](/docs/definitions/process/manufacture-logic-board-with-aluminum-oxide)
+- [Fabricate biosensor](/docs/definitions/process/fabricate-biosensor)
+- [Fabricate biosensor with Polyester fiber](/docs/definitions/process/fabricate-biosensor-with-polyester-fiber)
+- [Fabricate CMOS sensor](/docs/definitions/process/fabricate-cmos-sensor)
+- [Fabricate memory module](/docs/definitions/process/fabricate-memory-module)
+- [Fabricate light emitting diode bulb](/docs/definitions/process/fabricate-light-emitting-diode-bulb)
+- [Fabricate microcontroller](/docs/definitions/process/fabricate-microcontroller)
+- [Fabricate carbon dioxide laser](/docs/definitions/process/fabricate-carbon-dioxide-laser)
+- [Fabricate photodiode](/docs/definitions/process/fabricate-photodiode)
+- [Fabricate photodetector](/docs/definitions/process/fabricate-photodetector)
+- [Fabricate signal processing chip](/docs/definitions/process/fabricate-signal-processing-chip)
+- [Fabricate helium neon laser](/docs/definitions/process/fabricate-helium-neon-laser)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -115,7 +115,7 @@ Phase 3 Settlement for RKA
 |[Bore drill pipe](/docs/definitions/part/bore-drill-pipe)|Part|60|
 |[Bulldozer blade](/docs/definitions/part/bulldozer-blade)|Part|6|
 |[Carbon dioxide laser](/docs/definitions/part/carbon-dioxide-laser)|Part|15|
-|[Carbon dioxide pump](/docs/definitions/part/carbon-dioxide-pump)|Part|9|
+|[Carbon dioxide small pump](/docs/definitions/part/carbon-dioxide-small-pump)|Part|9|
 |[Charcoal filter](/docs/definitions/part/charcoal-filter)|Part|15|
 |[Communications circuit board](/docs/definitions/part/communications-circuit-board)|Part|18|
 |[Condenser coil](/docs/definitions/part/condenser-coil)|Part|3|
@@ -148,9 +148,10 @@ Phase 3 Settlement for RKA
 |[Gasket](/docs/definitions/part/gasket)|Part|282|
 |[Gravity Gradiometer](/docs/definitions/part/gravity-gradiometer)|Part|3|
 |[Ground Penetrating Radar](/docs/definitions/part/ground-penetrating-radar)|Part|3|
+|[Headset](/docs/definitions/part/headset)|Part|15|
+|[Heat Exchanger](/docs/definitions/part/heat-exchanger)|Part|6|
 |[Heat pipe](/docs/definitions/part/heat-pipe)|Part|78|
 |[Heat probe](/docs/definitions/part/heat-probe)|Part|30|
-|[Heat pump](/docs/definitions/part/heat-pump)|Part|6|
 |[Heating element](/docs/definitions/part/heating-element)|Part|78|
 |[Helium neon laser](/docs/definitions/part/helium-neon-laser)|Part|15|
 |[Helmet visor](/docs/definitions/part/helmet-visor)|Part|24|
@@ -167,18 +168,21 @@ Phase 3 Settlement for RKA
 |[Methanol fuel cell stack medium](/docs/definitions/part/methanol-fuel-cell-stack-medium)|Part|12|
 |[Microcontroller](/docs/definitions/part/microcontroller)|Part|180|
 |[Microwave](/docs/definitions/part/microwave)|Part|9|
+|[Motor 1 kW](/docs/definitions/part/motor-1-kw)|Part|24|
 |[Motor 10 kW](/docs/definitions/part/motor-10-kw)|Part|12|
 |[Motor 30 kW](/docs/definitions/part/motor-30-kw)|Part|6|
 |[Motor 5 kW](/docs/definitions/part/motor-5-kw)|Part|18|
 |[Mushroom containment kit](/docs/definitions/part/mushroom-containment-kit)|Part|15|
 |[Navigation circuit board](/docs/definitions/part/navigation-circuit-board)|Part|12|
-|[Optical lens](/docs/definitions/part/optical-lens)|Part|60|
-|[Optical prism](/docs/definitions/part/optical-prism)|Part|60|
+|[Optical lens](/docs/definitions/part/optical-lens)|Part|30|
+|[Optical prism](/docs/definitions/part/optical-prism)|Part|30|
 |[Oven](/docs/definitions/part/oven)|Part|15|
 |[Oxygen](/docs/definitions/resource/oxygen)|Resource|4320.0 kg|
 |[Oxygen pump](/docs/definitions/part/oxygen-pump)|Part|6|
 |[Pathogen filter](/docs/definitions/part/pathogen-filter)|Part|9|
 |[Petri dish](/docs/definitions/part/petri-dish)|Part|300|
+|[Photodetector](/docs/definitions/part/photodetector)|Part|30|
+|[Photodiode](/docs/definitions/part/photodiode)|Part|30|
 |[Plasma cutter](/docs/definitions/part/plasma-cutter)|Part|6|
 |[Plastic bottle](/docs/definitions/part/plastic-bottle)|Part|540|
 |[Plastic pipe](/docs/definitions/part/plastic-pipe)|Part|54|
@@ -188,6 +192,7 @@ Phase 3 Settlement for RKA
 |[Power transistor](/docs/definitions/part/power-transistor)|Part|180|
 |[Pressure suit](/docs/definitions/part/pressure-suit)|Part|48|
 |[Propeller](/docs/definitions/part/propeller)|Part|12|
+|[Radio](/docs/definitions/part/radio)|Part|15|
 |[Radio antenna](/docs/definitions/part/radio-antenna)|Part|24|
 |[Refrigerator](/docs/definitions/part/refrigerator)|Part|9|
 |[Rover control panel](/docs/definitions/part/rover-control-panel)|Part|6|
@@ -197,6 +202,7 @@ Phase 3 Settlement for RKA
 |[Satellite dish](/docs/definitions/part/satellite-dish)|Part|12|
 |[Seismoelectric Sensor](/docs/definitions/part/seismoelectric-sensor)|Part|30|
 |[Semiconductor wafer](/docs/definitions/part/semiconductor-wafer)|Part|15|
+|[Servo motor](/docs/definitions/part/servo-motor)|Part|24|
 |[Soil compactor](/docs/definitions/part/soil-compactor)|Part|6|
 |[Solar panel](/docs/definitions/part/solar-panel)|Part|6|
 |[Spark plug](/docs/definitions/part/spark-plug)|Part|54|
@@ -207,7 +213,8 @@ Phase 3 Settlement for RKA
 |[Surface Nuclear Magnetic Resonance Sounder](/docs/definitions/part/surface-nuclear-magnetic-resonance-sounder)|Part|3|
 |[Time Domain Electromagnetic Sounder](/docs/definitions/part/time-domain-electromagnetic-sounder)|Part|3|
 |[Timing belt](/docs/definitions/part/timing-belt)|Part|48|
-|[Transformer](/docs/definitions/part/transformer)|Part|15|
+|[Transformer large](/docs/definitions/part/transformer-large)|Part|3|
+|[Transformer small](/docs/definitions/part/transformer-small)|Part|15|
 |[Utility vehicle control panel](/docs/definitions/part/utility-vehicle-control-panel)|Part|6|
 |[Valve](/docs/definitions/part/valve)|Part|144|
 |[Vehicle chassis panel](/docs/definitions/part/vehicle-chassis-panel)|Part|12|
@@ -267,5 +274,5 @@ Phase 3 Settlement for RKA
 |Annual Delivery|668|[Resupply for Phase 3](/docs/definitions/manifest/resupply-for-phase-3)|-1|
     
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

@@ -27,12 +27,11 @@ hide_summary: true
 - [Make pressure suit](/docs/definitions/process/make-pressure-suit)
 - [Make pressure suit with Polypropylene](/docs/definitions/process/make-pressure-suit-with-polypropylene)
 - [Manufacture thermal bottle](/docs/definitions/process/manufacture-thermal-bottle)
-- [Manufacture thermal bottle with Aluminum oxide](/docs/definitions/process/manufacture-thermal-bottle-with-aluminum-oxide)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

@@ -31,11 +31,11 @@ Cut potatoes and make French Fries.
 
 | Produce      | Amount |
 |--------:|:------|
-|[French Fries](/docs/definitions/resource/french-fries)|10.0 kg|
+|[French Fries](/docs/definitions/resource/french-fries)|10.5 kg|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

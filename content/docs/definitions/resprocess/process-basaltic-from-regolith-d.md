@@ -28,16 +28,17 @@ Ambient inputs are consumed from the environment.
 |[Sand](/docs/definitions/resource/sand)|25.0|false|
 |[Basaltic](/docs/definitions/resource/basaltic)|11.75|false|
 |[Smectite](/docs/definitions/resource/smectite)|1.5|false|
+|[Zeolite](/docs/definitions/resource/zeolite)|0.5|false|
 |[Allophane](/docs/definitions/resource/allophane)|1.5|false|
-|[Table salt](/docs/definitions/resource/table-salt)|0.4|false|
 |[Akaganeite](/docs/definitions/resource/akaganeite)|1.5|false|
+|[Table salt](/docs/definitions/resource/table-salt)|0.4|false|
 |[Bassanite](/docs/definitions/resource/bassanite)|1.5|false|
-|[Baking soda](/docs/definitions/resource/baking-soda)|4.0|false|
+|[Baking soda](/docs/definitions/resource/baking-soda)|3.5|false|
 
 Waste outputs are released into the environment and do not need to be stored.
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

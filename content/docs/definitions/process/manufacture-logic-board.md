@@ -23,17 +23,16 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Aluminum](/docs/definitions/resource/aluminum)|Resource|0.1 kg|
-|[Fiberglass-epoxy composite](/docs/definitions/resource/fiberglass-epoxy-composite)|Resource|1.0 kg|
+|[Aluminum](/docs/definitions/resource/aluminum)|Resource|0.01 kg|
+|[Fiberglass-epoxy composite](/docs/definitions/resource/fiberglass-epoxy-composite)|Resource|0.06 kg|
 |[Memory module](/docs/definitions/part/memory-module)|Part|4|
-|[capacitor](/docs/definitions/part/capacitor)|Part|20|
-|[copper](/docs/definitions/resource/copper)|Resource|0.1 kg|
-|[diode](/docs/definitions/part/diode)|Part|10|
-|[epoxy resin](/docs/definitions/resource/epoxy-resin)|Resource|0.1 kg|
-|[iron powder](/docs/definitions/resource/iron-powder)|Resource|0.1 kg|
-|[magnesium](/docs/definitions/resource/magnesium)|Resource|0.1 kg|
-|[resistor](/docs/definitions/part/resistor)|Part|40|
-|[semiconductor wafer](/docs/definitions/part/semiconductor-wafer)|Part|1|
+|[capacitor](/docs/definitions/part/capacitor)|Part|8|
+|[copper](/docs/definitions/resource/copper)|Resource|0.01 kg|
+|[diode](/docs/definitions/part/diode)|Part|4|
+|[epoxy resin](/docs/definitions/resource/epoxy-resin)|Resource|0.05 kg|
+|[iron powder](/docs/definitions/resource/iron-powder)|Resource|0.01 kg|
+|[magnesium](/docs/definitions/resource/magnesium)|Resource|0.01 kg|
+|[resistor](/docs/definitions/part/resistor)|Part|8|
 
 ## Products
 
@@ -44,7 +43,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -33,7 +33,7 @@ hide_summary: true
 |[Heating element](/docs/definitions/part/heating-element)|2|5.0|
 |[Logic board](/docs/definitions/part/logic-board)|3|1.0|
 |[Power cable](/docs/definitions/part/power-cable)|2|5.0|
-|[Transformer](/docs/definitions/part/transformer)|1|1.0|
+|[Transformer large](/docs/definitions/part/transformer-large)|1|1.0|
 |[Valve](/docs/definitions/part/valve)|4|5.0|
 |[Wire connector](/docs/definitions/part/wire-connector)|5|20.0|
 |[Work glove](/docs/definitions/part/work-glove)|1|10.0|
@@ -54,5 +54,5 @@ hide_summary: true
 |Temperature|0.02|
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

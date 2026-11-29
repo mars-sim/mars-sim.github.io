@@ -13,7 +13,7 @@ Attachment part for LUV. A long, telescopic or fixed arm for moving objects.
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|38.91 kg|
+|Mass:|36.11 kg|
 |Type:|Attachment|
 
 ## Made by Manufacturing Process
@@ -23,7 +23,7 @@ Attachment part for LUV. A long, telescopic or fixed arm for moving objects.
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

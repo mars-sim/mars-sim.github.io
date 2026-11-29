@@ -16,27 +16,27 @@ hide_summary: true
 |Type:|Manufacture|
 |Skill Level:|1|
 |Tech Level:|1|
-|Process Time:|100.0 millisols|
+|Process Time:|10.0 millisols|
 |Tooling:|Chemical|
-|Work Level:|10.0 millisols|
+|Work Level:|5.0 millisols|
 |Power Required:|0.1 kW/hr|
 
 ## Inputs
 
 | Input      | Amount |
 |--------:|:------|
-|[Polypropylene](/docs/definitions/resource/polypropylene)|Resource|7.8 kg|
+|[Polypropylene](/docs/definitions/resource/polypropylene)|Resource|3.0 kg|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[Paraffin Composites](/docs/definitions/resource/paraffin-composites)|6.0 kg|
+|[Paraffin Composites](/docs/definitions/resource/paraffin-composites)|3.0 kg|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

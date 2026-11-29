@@ -14,7 +14,7 @@ hide_summary: true
 |Type:|Manufacture|
 |Skill Level:|1|
 |Tech Level:|2|
-|Process Time:|200.0 millisols|
+|Process Time:|80.0 millisols|
 |Tooling:|Fabrication|
 |Work Level:|50.0 millisols|
 |Power Required:|0.3 kW/hr|
@@ -24,21 +24,21 @@ hide_summary: true
 | Input      | Amount |
 |--------:|:------|
 |[Gas tubing](/docs/definitions/part/gas-tubing)|Part|1|
-|[Polyethylene](/docs/definitions/resource/polyethylene)|Resource|0.4 kg|
+|[Gasket](/docs/definitions/part/gasket)|Part|1|
 |[Polyethylene HDPE sheet](/docs/definitions/part/polyethylene-hdpe-sheet)|Part|1|
-|[gasket](/docs/definitions/part/gasket)|Part|1|
-|[valve](/docs/definitions/part/valve)|Part|1|
+|[Valve](/docs/definitions/part/valve)|Part|1|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[water tank](/docs/definitions/part/water-tank)|2|
+|[Polyethylene](/docs/definitions/resource/polyethylene)|0.33 kg|
+|[Water tank](/docs/definitions/part/water-tank)|2|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

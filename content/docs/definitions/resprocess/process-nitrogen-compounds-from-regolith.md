@@ -25,19 +25,19 @@ Ambient inputs are consumed from the environment.
 ## Outputs
 | Name      | Output Rate (kg/sol) | Waste Output |
 |--------:|:------|-----:|:----|
+|[Iron oxide](/docs/definitions/resource/iron-oxide)|0.5|false|
+|[Nitrate](/docs/definitions/resource/nitrate)|0.5|false|
 |[Sand](/docs/definitions/resource/sand)|21.09|false|
+|[Nitrite](/docs/definitions/resource/nitrite)|0.5|false|
 |[Argon](/docs/definitions/resource/argon)|0.5|false|
 |[Nitrogen](/docs/definitions/resource/nitrogen)|0.01|false|
 |[Ammonia](/docs/definitions/resource/ammonia)|0.5|false|
 |[Iron powder](/docs/definitions/resource/iron-powder)|1.0|false|
-|[Nitrate](/docs/definitions/resource/nitrate)|0.5|false|
-|[Iron oxide](/docs/definitions/resource/iron-oxide)|0.5|false|
-|[Nitrite](/docs/definitions/resource/nitrite)|0.5|false|
 
 Waste outputs are released into the environment and do not need to be stored.
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

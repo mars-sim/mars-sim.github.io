@@ -37,12 +37,12 @@ hide_summary: true
 |[blender](/docs/definitions/part/blender)|1|
 |[grey water](/docs/definitions/resource/grey-water)|1.9 kg|
 |[okara](/docs/definitions/resource/okara)|1.045 kg|
-|[soymilk](/docs/definitions/resource/soymilk)|5.0 kg|
+|[soymilk](/docs/definitions/resource/soymilk)|8.0 kg|
 |[stove](/docs/definitions/part/stove)|1|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

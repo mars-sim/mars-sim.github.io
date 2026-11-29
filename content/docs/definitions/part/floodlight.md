@@ -13,7 +13,7 @@ a LED outdoor weather-proof, adjustable floodlight with tripod stand
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|3.0 kg|
+|Mass:|4.0 kg|
 |Type:|Electrical|
 
 ## Made by Manufacturing Process
@@ -23,7 +23,7 @@ a LED outdoor weather-proof, adjustable floodlight with tripod stand
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

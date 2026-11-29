@@ -27,13 +27,9 @@ A density of 2.72 g/cm3. 1m x 1m x 1mm sheet of aluminum
 - [Make satellite dish with Polycarbonate resin](/docs/definitions/process/make-satellite-dish-with-polycarbonate-resin)
 - [Make radio antenna](/docs/definitions/process/make-radio-antenna)
 - [Make radio antenna with Polycarbonate resin](/docs/definitions/process/make-radio-antenna-with-polycarbonate-resin)
-- [Make suit heating unit](/docs/definitions/process/make-suit-heating-unit)
-- [Make EVA antenna](/docs/definitions/process/make-eva-antenna)
-- [Make EVA antenna with Polycarbonate resin](/docs/definitions/process/make-eva-antenna-with-polycarbonate-resin)
 - [Draw aluminum wire](/docs/definitions/process/draw-aluminum-wire)
-- [Roll heat pipe from aluminum sheet](/docs/definitions/process/roll-heat-pipe-from-aluminum-sheet)
 - [Fabricate solar panel](/docs/definitions/process/fabricate-solar-panel)
-- [Fabricate solar parabolic mirror](/docs/definitions/process/fabricate-solar-parabolic-mirror)
+- [Manufacture solar parabolic mirror](/docs/definitions/process/manufacture-solar-parabolic-mirror)
 - [Make light emitting diode kit](/docs/definitions/process/make-light-emitting-diode-kit)
 - [Manufacture large air duct](/docs/definitions/process/manufacture-large-air-duct)
 - [Assemble Passenger Drone](/docs/definitions/process/assemble-passenger-drone)
@@ -43,7 +39,7 @@ A density of 2.72 g/cm3. 1m x 1m x 1mm sheet of aluminum
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

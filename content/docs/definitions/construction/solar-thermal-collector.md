@@ -22,7 +22,7 @@ hide_summary: true
 |[Aerogel tile](/docs/definitions/part/aerogel-tile)|Part|32|
 |[Electrical wire](/docs/definitions/part/electrical-wire)|Part|20|
 |[Glass tube](/docs/definitions/part/glass-tube)|Part|6|
-|[Heat pump](/docs/definitions/part/heat-pump)|Part|1|
+|[Heat Exchanger](/docs/definitions/part/heat-exchanger)|Part|1|
 |[Liquid tubing](/docs/definitions/part/liquid-tubing)|Part|3|
 |[Power cable](/docs/definitions/part/power-cable)|Part|2|
 |[Solar parabolic mirror](/docs/definitions/part/solar-parabolic-mirror)|Part|20|
@@ -36,5 +36,5 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

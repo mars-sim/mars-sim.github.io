@@ -26,7 +26,7 @@ For storing 20 kg / 100 L (200 bar) methane. &#10;&#9;&#9;&#9;Empty tank mass: 4
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

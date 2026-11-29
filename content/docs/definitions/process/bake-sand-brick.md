@@ -23,21 +23,21 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[calcium carbonate](/docs/definitions/resource/calcium-carbonate)|Resource|2.6 kg|
-|[sand](/docs/definitions/resource/sand)|Resource|30.0 kg|
-|[water](/docs/definitions/resource/water)|Resource|1.0 kg|
+|[Calcium carbonate](/docs/definitions/resource/calcium-carbonate)|Resource|2.6 kg|
+|[Sand](/docs/definitions/resource/sand)|Resource|26.0 kg|
+|[Water](/docs/definitions/resource/water)|Resource|1.0 kg|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[brick](/docs/definitions/part/brick)|10|
-|[grey water](/docs/definitions/resource/grey-water)|0.6 kg|
+|[Brick](/docs/definitions/part/brick)|10|
+|[Grey water](/docs/definitions/resource/grey-water)|1.0 kg|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

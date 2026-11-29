@@ -18,10 +18,10 @@ The Cargo Drone is an unmanned aerial vehicle used for transport of cargo betwee
 |Base Speed:|40.0 kmph|
 |Crew Size:|0|
 |Cargo Capacity:|1500.0 kg|
-|Empty Mass:|714.03 kg|
+|Empty Mass:|816.2579999999999 kg|
 |Width:|1.75|
 |Length:|1.75|
-|Base Range:|10048.3 km|
+|Base Range:|8382.34 km|
 |Fuel Efficiency:|0.95|
 |Attachment Slots:|0|
 
@@ -32,10 +32,10 @@ Total storage: 1500.0 kg
 
 | Resource      | Amount |
 |--------:|:------|
-|[Water](/docs/definitions/resource/water)|600.0|
-|[Oxygen](/docs/definitions/resource/oxygen)|300.0|
-|[Methane](/docs/definitions/resource/methane)|300.0|
+|[Water](/docs/definitions/resource/water)|250.0|
+|[Oxygen](/docs/definitions/resource/oxygen)|1000.0|
+|[Methane](/docs/definitions/resource/methane)|250.0|
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

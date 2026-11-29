@@ -23,11 +23,10 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Polyethylene HDPE sheet](/docs/definitions/part/polyethylene-hdpe-sheet)|Part|1|
-|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|2|
+|[Power supply](/docs/definitions/part/power-supply)|Part|1|
+|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|1|
 |[aluminum wire](/docs/definitions/part/aluminum-wire)|Part|1|
 |[electrical wire](/docs/definitions/part/electrical-wire)|Part|1|
-|[steel pipe](/docs/definitions/part/steel-pipe)|Part|3|
 |[valve](/docs/definitions/part/valve)|Part|4|
 |[wire connector](/docs/definitions/part/wire-connector)|Part|5|
 
@@ -36,11 +35,12 @@ hide_summary: true
 
 | Produce      | Amount |
 |--------:|:------|
+|[Steel scrap](/docs/definitions/resource/steel-scrap)|3.969 kg|
 |[oven](/docs/definitions/part/oven)|1|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

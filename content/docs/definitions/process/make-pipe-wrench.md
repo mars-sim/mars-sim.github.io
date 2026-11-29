@@ -23,10 +23,10 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Acetylene](/docs/definitions/resource/acetylene)|Resource|0.1 kg|
 |[Iron powder](/docs/definitions/resource/iron-powder)|Resource|1.0 kg|
 |[Magnesium](/docs/definitions/resource/magnesium)|Resource|0.3 kg|
 |[Steel ingot](/docs/definitions/part/steel-ingot)|Part|2|
+|[acetylene](/docs/definitions/resource/acetylene)|Resource|0.05 kg|
 
 ## Products
 
@@ -34,10 +34,11 @@ hide_summary: true
 | Produce      | Amount |
 |--------:|:------|
 |[Pipe wrench](/docs/definitions/part/pipe-wrench)|6|
+|[Steel scrap](/docs/definitions/resource/steel-scrap)|2.3 kg|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

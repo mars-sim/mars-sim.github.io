@@ -23,21 +23,22 @@ An element.
 
 ## Used by Manufacturing Process
 
-- [Manufacture memory module](/docs/definitions/process/manufacture-memory-module)
-- [Manufacture microcontroller](/docs/definitions/process/manufacture-microcontroller)
+- [Make brass alloy](/docs/definitions/process/make-brass-alloy)
+- [Fabricate memory module](/docs/definitions/process/fabricate-memory-module)
+- [Fabricate microcontroller](/docs/definitions/process/fabricate-microcontroller)
 - [Manufacture resistor](/docs/definitions/process/manufacture-resistor)
-- [Manufacture resistor with Aluminum oxide](/docs/definitions/process/manufacture-resistor-with-aluminum-oxide)
 - [Manufacture capacitor](/docs/definitions/process/manufacture-capacitor)
-- [Manufacture capacitor with Aluminum oxide](/docs/definitions/process/manufacture-capacitor-with-aluminum-oxide)
 - [Manufacture diode](/docs/definitions/process/manufacture-diode)
-- [Manufacture diode with Aluminum oxide](/docs/definitions/process/manufacture-diode-with-aluminum-oxide)
 - [Manufacture power transistor](/docs/definitions/process/manufacture-power-transistor)
-- [Manufacture power transistor with Aluminum oxide](/docs/definitions/process/manufacture-power-transistor-with-aluminum-oxide)
+- [Manufacture fuse](/docs/definitions/process/manufacture-fuse)
+- [Manufacture fuse with Brass](/docs/definitions/process/manufacture-fuse-with-brass)
+- [Manufacture fuse with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-fuse-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture fuse with Silica](/docs/definitions/process/manufacture-fuse-with-silica)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

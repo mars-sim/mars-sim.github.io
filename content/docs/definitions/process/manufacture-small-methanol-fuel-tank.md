@@ -26,14 +26,14 @@ hide_summary: true
 |[Aerogel tile](/docs/definitions/part/aerogel-tile)|Part|5|
 |[Epoxy resin](/docs/definitions/resource/epoxy-resin)|Resource|0.3 kg|
 |[Gas tubing](/docs/definitions/part/gas-tubing)|Part|1|
-|[Insulation board](/docs/definitions/part/insulation-board)|Part|1|
+|[Gasket](/docs/definitions/part/gasket)|Part|1|
 |[Kevlar](/docs/definitions/resource/kevlar)|Resource|0.25 kg|
+|[Plastic bottle](/docs/definitions/part/plastic-bottle)|Part|1|
 |[Polyethylene](/docs/definitions/resource/polyethylene)|Resource|0.75 kg|
-|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|1|
+|[Steel scrap](/docs/definitions/resource/steel-scrap)|Resource|1.5 kg|
+|[Styrene](/docs/definitions/resource/styrene)|Resource|1.05 kg|
+|[Valve](/docs/definitions/part/valve)|Part|1|
 |[acetylene](/docs/definitions/resource/acetylene)|Resource|0.1 kg|
-|[gasket](/docs/definitions/part/gasket)|Part|1|
-|[plastic bottle](/docs/definitions/part/plastic-bottle)|Part|1|
-|[valve](/docs/definitions/part/valve)|Part|1|
 
 ## Products
 
@@ -44,7 +44,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -23,18 +23,28 @@ hide_summary: true
 
 ## Used by Manufacturing Process
 
+- [Make airleak patch](/docs/definitions/process/make-airleak-patch)
+- [Make airleak patch with Bisphenol-a](/docs/definitions/process/make-airleak-patch-with-bisphenol-a)
+- [Fabricate biosensor](/docs/definitions/process/fabricate-biosensor)
+- [Fabricate biosensor with Polyester fiber](/docs/definitions/process/fabricate-biosensor-with-polyester-fiber)
 - [Convert to high purity silicon](/docs/definitions/process/convert-to-high-purity-silicon)
+- [Fabricate photodiode](/docs/definitions/process/fabricate-photodiode)
+- [Fabricate photodetector](/docs/definitions/process/fabricate-photodetector)
+- [Fabricate signal processing chip](/docs/definitions/process/fabricate-signal-processing-chip)
 - [Manufacture diode](/docs/definitions/process/manufacture-diode)
-- [Manufacture diode with Aluminum oxide](/docs/definitions/process/manufacture-diode-with-aluminum-oxide)
 - [Manufacture power transistor](/docs/definitions/process/manufacture-power-transistor)
-- [Manufacture power transistor with Aluminum oxide](/docs/definitions/process/manufacture-power-transistor-with-aluminum-oxide)
+- [Manufacture fuse with Silica](/docs/definitions/process/manufacture-fuse-with-silica)
 - [Make aerogel tile](/docs/definitions/process/make-aerogel-tile)
 - [Make Silicone Elastomer](/docs/definitions/process/make-silicone-elastomer)
 
 
+## Made by Food Process
+
+- [Extract Minerals from Soybean Ash](/docs/definitions/food/extract-minerals-from-soybean-ash)
+
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

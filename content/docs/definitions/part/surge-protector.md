@@ -13,22 +13,22 @@ no description available.
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|1.0 kg|
+|Mass:|0.6 kg|
 |Type:|Electrical|
 
 ## Made by Manufacturing Process
 
-- [Make Surge Protector](/docs/definitions/process/make-surge-protector)
-- [Make Surge Protector with Styrene](/docs/definitions/process/make-surge-protector-with-styrene)
+- [Make surge protector](/docs/definitions/process/make-surge-protector)
+- [Make surge protector with Styrene](/docs/definitions/process/make-surge-protector-with-styrene)
 
 ## Used by Manufacturing Process
 
-- [Make Power panel](/docs/definitions/process/make-power-panel)
-- [Make Power panel with Styrene](/docs/definitions/process/make-power-panel-with-styrene)
+- [Make power panel](/docs/definitions/process/make-power-panel)
+- [Make power panel with Styrene](/docs/definitions/process/make-power-panel-with-styrene)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

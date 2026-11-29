@@ -23,7 +23,7 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Motor 5 kW](/docs/definitions/part/motor-5-kw)|Part|1|
+|[Motor 1 kW](/docs/definitions/part/motor-1-kw)|Part|1|
 |[aluminum wire](/docs/definitions/part/aluminum-wire)|Part|1|
 |[electrical wire](/docs/definitions/part/electrical-wire)|Part|1|
 |[wire connector](/docs/definitions/part/wire-connector)|Part|3|
@@ -37,7 +37,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

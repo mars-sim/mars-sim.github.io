@@ -19,8 +19,8 @@ No Description
  
 ## Made by Manufacturing Process
 
-- [Do carbon monoxide iron reduction](/docs/definitions/process/do-carbon-monoxide-iron-reduction)
-- [Make aluminum](/docs/definitions/process/make-aluminum)
+- [Reduce iron oxide with carbon monoxide](/docs/definitions/process/reduce-iron-oxide-with-carbon-monoxide)
+- [Reduce aluminum oxide by electrolysis](/docs/definitions/process/reduce-aluminum-oxide-by-electrolysis)
 - [Produce ferrite with barium](/docs/definitions/process/produce-ferrite-with-barium)
 - [Produce ferrite with strontium](/docs/definitions/process/produce-ferrite-with-strontium)
 
@@ -37,6 +37,6 @@ No Description
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

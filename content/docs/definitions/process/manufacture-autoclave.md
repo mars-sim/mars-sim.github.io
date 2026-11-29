@@ -23,27 +23,28 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Polyethylene HDPE sheet](/docs/definitions/part/polyethylene-hdpe-sheet)|Part|2|
-|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|2|
-|[aluminum wire](/docs/definitions/part/aluminum-wire)|Part|2|
-|[electrical wire](/docs/definitions/part/electrical-wire)|Part|3|
-|[heating element](/docs/definitions/part/heating-element)|Part|6|
-|[logic board](/docs/definitions/part/logic-board)|Part|1|
-|[microcontroller](/docs/definitions/part/microcontroller)|Part|1|
-|[ventilation fan](/docs/definitions/part/ventilation-fan)|Part|1|
-|[water pump small](/docs/definitions/part/water-pump-small)|Part|2|
-|[wire connector](/docs/definitions/part/wire-connector)|Part|6|
+|[Aluminum wire](/docs/definitions/part/aluminum-wire)|Part|2|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|3|
+|[Heating element](/docs/definitions/part/heating-element)|Part|6|
+|[Logic board](/docs/definitions/part/logic-board)|Part|1|
+|[Microcontroller](/docs/definitions/part/microcontroller)|Part|1|
+|[Polyethylene HDPE sheet](/docs/definitions/part/polyethylene-hdpe-sheet)|Part|1|
+|[Power supply](/docs/definitions/part/power-supply)|Part|1|
+|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|1|
+|[Ventilation fan](/docs/definitions/part/ventilation-fan)|Part|1|
+|[Water pump small](/docs/definitions/part/water-pump-small)|Part|1|
+|[Wire connector](/docs/definitions/part/wire-connector)|Part|6|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[autoclave](/docs/definitions/part/autoclave)|1|
+|[Autoclave](/docs/definitions/part/autoclave)|1|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

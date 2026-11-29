@@ -24,7 +24,7 @@ hide_summary: true
 | Input      | Amount |
 |--------:|:------|
 |[Glass sheet](/docs/definitions/part/glass-sheet)|Part|1|
-|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|5|
+|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|2|
 |[Stepper Motor](/docs/definitions/part/stepper-motor)|Part|3|
 |[aluminum wire](/docs/definitions/part/aluminum-wire)|Part|10|
 |[carbon dioxide laser](/docs/definitions/part/carbon-dioxide-laser)|Part|2|
@@ -49,10 +49,11 @@ hide_summary: true
 | Produce      | Amount |
 |--------:|:------|
 |[SLS 3D Printer](/docs/definitions/part/sls-3d-printer)|1|
+|[Steel scrap](/docs/definitions/resource/steel-scrap)|2.761 kg|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

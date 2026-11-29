@@ -23,23 +23,24 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
+|[Capacitor](/docs/definitions/part/capacitor)|Part|2|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|1|
 |[Epoxy resin](/docs/definitions/resource/epoxy-resin)|Resource|0.1 kg|
-|[Ferrite magnet](/docs/definitions/resource/ferrite-magnet)|Resource|3.0 kg|
+|[Ferrite magnet](/docs/definitions/resource/ferrite-magnet)|Resource|1.726 kg|
 |[Fiberglass-epoxy composite](/docs/definitions/resource/fiberglass-epoxy-composite)|Resource|0.1 kg|
-|[capacitor](/docs/definitions/part/capacitor)|Part|2|
-|[power transistor](/docs/definitions/part/power-transistor)|Part|2|
-|[resistor](/docs/definitions/part/resistor)|Part|4|
+|[Power transistor](/docs/definitions/part/power-transistor)|Part|1|
+|[Resistor](/docs/definitions/part/resistor)|Part|4|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[loudspeaker](/docs/definitions/part/loudspeaker)|2|
+|[Loudspeaker](/docs/definitions/part/loudspeaker)|2|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

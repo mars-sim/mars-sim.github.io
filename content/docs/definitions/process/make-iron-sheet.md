@@ -14,27 +14,27 @@ hide_summary: true
 |Type:|Manufacture|
 |Skill Level:|2|
 |Tech Level:|1|
-|Process Time:|200.0 millisols|
-|Tooling:|Metalwork|
-|Work Level:|50.0 millisols|
+|Process Time:|50.0 millisols|
+|Tooling:|Furnace|
+|Work Level:|15.0 millisols|
 |Power Required:|0.5 kW/hr|
 
 ## Inputs
 
 | Input      | Amount |
 |--------:|:------|
-|[iron powder](/docs/definitions/resource/iron-powder)|Resource|15.7 kg|
+|[Iron powder](/docs/definitions/resource/iron-powder)|Resource|15.7 kg|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[iron sheet](/docs/definitions/part/iron-sheet)|2|
+|[Iron sheet](/docs/definitions/part/iron-sheet)|2|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

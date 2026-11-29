@@ -24,7 +24,7 @@ hide_summary: true
 | Input      | Amount |
 |--------:|:------|
 |[Gas tubing](/docs/definitions/part/gas-tubing)|Part|1|
-|[carbon dioxide](/docs/definitions/resource/carbon-dioxide)|Resource|3.0 kg|
+|[carbon dioxide](/docs/definitions/resource/carbon-dioxide)|Resource|1.0 kg|
 |[gasket](/docs/definitions/part/gasket)|Part|1|
 |[steel canister](/docs/definitions/part/steel-canister)|Part|1|
 |[valve](/docs/definitions/part/valve)|Part|1|
@@ -38,7 +38,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

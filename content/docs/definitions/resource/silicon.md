@@ -20,21 +20,21 @@ An element.
 ## Made by Manufacturing Process
 
 - [Convert to high purity silicon](/docs/definitions/process/convert-to-high-purity-silicon)
-- [Source high purity quartz](/docs/definitions/process/source-high-purity-quartz)
+- [Fabricate light emitting diode bulb](/docs/definitions/process/fabricate-light-emitting-diode-bulb)
+- [Fabricate microcontroller](/docs/definitions/process/fabricate-microcontroller)
 
 ## Used by Manufacturing Process
 
+- [Make alloy gears](/docs/definitions/process/make-alloy-gears)
 - [Fabricate solar panel](/docs/definitions/process/fabricate-solar-panel)
 - [Source high purity quartz](/docs/definitions/process/source-high-purity-quartz)
 - [Manufacture diode](/docs/definitions/process/manufacture-diode)
-- [Manufacture diode with Aluminum oxide](/docs/definitions/process/manufacture-diode-with-aluminum-oxide)
 - [Manufacture power transistor](/docs/definitions/process/manufacture-power-transistor)
-- [Manufacture power transistor with Aluminum oxide](/docs/definitions/process/manufacture-power-transistor-with-aluminum-oxide)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

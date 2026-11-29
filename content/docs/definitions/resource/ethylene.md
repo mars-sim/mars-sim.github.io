@@ -20,6 +20,7 @@ hide_summary: true
 
 ## Used by Manufacturing Process
 
+- [Produce polyvinyl chloride resin](/docs/definitions/process/produce-polyvinyl-chloride-resin)
 - [Do polyethylene HDPE sheet extrusion](/docs/definitions/process/do-polyethylene-hdpe-sheet-extrusion)
 - [Produce polycarbonate resin](/docs/definitions/process/produce-polycarbonate-resin)
 
@@ -27,6 +28,6 @@ hide_summary: true
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

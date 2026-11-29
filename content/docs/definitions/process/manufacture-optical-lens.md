@@ -15,7 +15,7 @@ hide_summary: true
 |Skill Level:|2|
 |Tech Level:|2|
 |Process Time:|300.0 millisols|
-|Tooling:|3D Printer|
+|Tooling:|Fabrication|
 |Work Level:|90.0 millisols|
 |Power Required:|0.5 kW/hr|
 
@@ -34,7 +34,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

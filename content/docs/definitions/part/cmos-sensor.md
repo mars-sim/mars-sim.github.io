@@ -18,14 +18,11 @@ Complementary Metal–Oxide–Semiconductor(CMOS) consists&#10;&#9;&#9;of millio
 
 ## Made by Manufacturing Process
 
-- [Make CMOS sensor](/docs/definitions/process/make-cmos-sensor)
+- [Fabricate CMOS sensor](/docs/definitions/process/fabricate-cmos-sensor)
 
 ## Used by Manufacturing Process
 
 - [Make Bot Head](/docs/definitions/process/make-bot-head)
-- [Make biosensor](/docs/definitions/process/make-biosensor)
-- [Make biosensor with Soy fiber](/docs/definitions/process/make-biosensor-with-soy-fiber)
-- [Make biosensor with Polyester fiber](/docs/definitions/process/make-biosensor-with-polyester-fiber)
 - [Assemble Passenger Drone](/docs/definitions/process/assemble-passenger-drone)
 - [Assemble Cargo Drone](/docs/definitions/process/assemble-cargo-drone)
 - [Assemble Delivery Drone](/docs/definitions/process/assemble-delivery-drone)
@@ -37,7 +34,7 @@ Complementary Metal–Oxide–Semiconductor(CMOS) consists&#10;&#9;&#9;of millio
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

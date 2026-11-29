@@ -19,6 +19,7 @@ hide_summary: true
 | Name      | Input Rate (kg/sol) | Minimum kg | Ambient |
 |--------:|:------|-----:|:----|
 |[Water](/docs/definitions/resource/water)|360.0|0.018|false|
+|[Zeolite](/docs/definitions/resource/zeolite)|0.25|0.0|false|
 |[Methane](/docs/definitions/resource/methane)|160.0|0.008|false|
 
 Ambient inputs are consumed from the environment.
@@ -27,12 +28,13 @@ Ambient inputs are consumed from the environment.
 | Name      | Output Rate (kg/sol) | Waste Output |
 |--------:|:------|-----:|:----|
 |[Carbon dioxide](/docs/definitions/resource/carbon-dioxide)|440.0|false|
+|[Zeolite](/docs/definitions/resource/zeolite)|0.24|false|
 |[Hydrogen](/docs/definitions/resource/hydrogen)|60.0|false|
 
 Waste outputs are released into the environment and do not need to be stored.
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

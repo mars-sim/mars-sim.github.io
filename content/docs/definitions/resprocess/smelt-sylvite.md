@@ -25,13 +25,14 @@ Ambient inputs are consumed from the environment.
 ## Outputs
 | Name      | Output Rate (kg/sol) | Waste Output |
 |--------:|:------|-----:|:----|
-|[Chlorine](/docs/definitions/resource/chlorine)|23.8|false|
+|[Iodine](/docs/definitions/resource/iodine)|3.8|false|
 |[Potassium](/docs/definitions/resource/potassium)|26.2|false|
+|[Chlorine](/docs/definitions/resource/chlorine)|20.0|false|
 
 Waste outputs are released into the environment and do not need to be stored.
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

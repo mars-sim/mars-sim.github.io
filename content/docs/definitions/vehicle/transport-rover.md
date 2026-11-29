@@ -18,7 +18,7 @@ The Transport Rover is for transporting people from one settlement to another&#1
 |Base Speed:|30.0 kmph|
 |Crew Size:|8|
 |Cargo Capacity:|4000.0 kg|
-|Empty Mass:|1612.63 kg|
+|Empty Mass:|1982.04 kg|
 |Width:|3.5|
 |Length:|9.5|
 |Base Range:|2188.75 km|
@@ -34,11 +34,11 @@ Total storage: 4000.0 kg
 
 | Resource      | Amount |
 |--------:|:------|
-|[Water](/docs/definitions/resource/water)|600.0|
+|[Water](/docs/definitions/resource/water)|400.0|
 |[Food](/docs/definitions/resource/food)|200.0|
-|[Oxygen](/docs/definitions/resource/oxygen)|480.0|
-|[Black water](/docs/definitions/resource/black-water)|50.0|
+|[Oxygen](/docs/definitions/resource/oxygen)|640.0|
 |[Carbon dioxide](/docs/definitions/resource/carbon-dioxide)|80.0|
+|[Black water](/docs/definitions/resource/black-water)|50.0|
 |[Grey water](/docs/definitions/resource/grey-water)|200.0|
 |[Nitrogen](/docs/definitions/resource/nitrogen)|16.0|
 |[Methanol](/docs/definitions/resource/methanol)|320.0|
@@ -47,5 +47,5 @@ Total storage: 4000.0 kg
 |[Solid waste](/docs/definitions/resource/solid-waste)|80.0|
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

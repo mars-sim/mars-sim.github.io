@@ -13,12 +13,12 @@ A 15 kW Solid Oxide Fuel Cell (SOFC) stack comprises &#10;&#9;&#9;    75 fuel ce
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|7.5 kg|
+|Mass:|15.0 kg|
 |Type:|Electrical|
 
 ## Made by Manufacturing Process
 
-- [Make methane fuel cell stack](/docs/definitions/process/make-methane-fuel-cell-stack)
+- [Manufacture methane fuel cell stack](/docs/definitions/process/manufacture-methane-fuel-cell-stack)
 
 ## Used by Manufacturing Process
 
@@ -29,7 +29,7 @@ A 15 kW Solid Oxide Fuel Cell (SOFC) stack comprises &#10;&#9;&#9;    75 fuel ce
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

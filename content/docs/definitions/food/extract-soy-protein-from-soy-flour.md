@@ -23,19 +23,20 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[soy flour](/docs/definitions/resource/soy-flour)|Resource|1.0 kg|
-|[water](/docs/definitions/resource/water)|Resource|3.0 kg|
+|[Soy flour](/docs/definitions/resource/soy-flour)|Resource|1.0 kg|
+|[Water](/docs/definitions/resource/water)|Resource|3.0 kg|
 
 ## Outcomes
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[soy Protein](/docs/definitions/resource/soy-protein)|1.0 kg|
+|[Grey water](/docs/definitions/resource/grey-water)|3.0 kg|
+|[Soy Protein](/docs/definitions/resource/soy-protein)|1.0 kg|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

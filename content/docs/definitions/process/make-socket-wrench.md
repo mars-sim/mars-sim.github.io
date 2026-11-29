@@ -23,9 +23,9 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Acetylene](/docs/definitions/resource/acetylene)|Resource|0.1 kg|
 |[Magnesium](/docs/definitions/resource/magnesium)|Resource|0.5 kg|
 |[Steel ingot](/docs/definitions/part/steel-ingot)|Part|1|
+|[acetylene](/docs/definitions/resource/acetylene)|Resource|0.05 kg|
 
 ## Products
 
@@ -33,10 +33,11 @@ hide_summary: true
 | Produce      | Amount |
 |--------:|:------|
 |[Socket wrench](/docs/definitions/part/socket-wrench)|5|
+|[Steel scrap](/docs/definitions/resource/steel-scrap)|0.5 kg|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

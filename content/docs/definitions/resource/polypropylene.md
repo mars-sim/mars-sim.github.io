@@ -20,11 +20,13 @@ hide_summary: true
 
 ## Used by Manufacturing Process
 
-- [Make Polypropylene rope](/docs/definitions/process/make-polypropylene-rope)
+- [Make polypropylene rope](/docs/definitions/process/make-polypropylene-rope)
 - [Make plastic pipe with Polypropylene](/docs/definitions/process/make-plastic-pipe-with-polypropylene)
 - [Make gasket with Polypropylene](/docs/definitions/process/make-gasket-with-polypropylene)
 - [Make plastic bottle with Polypropylene](/docs/definitions/process/make-plastic-bottle-with-polypropylene)
 - [Make coolant bottle](/docs/definitions/process/make-coolant-bottle)
+- [Make airleak patch](/docs/definitions/process/make-airleak-patch)
+- [Make airleak patch with Bisphenol-a](/docs/definitions/process/make-airleak-patch-with-bisphenol-a)
 - [Make Liquid Cooling Garment](/docs/definitions/process/make-liquid-cooling-garment)
 - [Make Liquid Cooling Garment with Kevlar](/docs/definitions/process/make-liquid-cooling-garment-with-kevlar)
 - [Make Liquid Cooling Garment with Polyurethane](/docs/definitions/process/make-liquid-cooling-garment-with-polyurethane)
@@ -44,7 +46,6 @@ hide_summary: true
 - [Make crate with Polypropylene](/docs/definitions/process/make-crate-with-polypropylene)
 - [Manufacture thermal bottle](/docs/definitions/process/manufacture-thermal-bottle)
 - [Manufacture thermal bottle with Thermoplastic elastomer](/docs/definitions/process/manufacture-thermal-bottle-with-thermoplastic-elastomer)
-- [Manufacture thermal bottle with Aluminum oxide](/docs/definitions/process/manufacture-thermal-bottle-with-aluminum-oxide)
 - [Manufacture barrel with Polypropylene](/docs/definitions/process/manufacture-barrel-with-polypropylene)
 - [Manufacture specimen box with Polypropylene](/docs/definitions/process/manufacture-specimen-box-with-polypropylene)
 
@@ -52,6 +53,6 @@ hide_summary: true
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

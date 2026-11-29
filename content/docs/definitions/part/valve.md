@@ -37,6 +37,7 @@ no description available.
 - [Manufacture water tank](/docs/definitions/process/manufacture-water-tank)
 - [Manufacture pneumatic drill](/docs/definitions/process/manufacture-pneumatic-drill)
 - [Assemble drilling rig](/docs/definitions/process/assemble-drilling-rig)
+- [Make pressure washer](/docs/definitions/process/make-pressure-washer)
 - [Manufacture oven](/docs/definitions/process/manufacture-oven)
 - [Make mushroom containment kit](/docs/definitions/process/make-mushroom-containment-kit)
 - [Manufacture pathogen filter](/docs/definitions/process/manufacture-pathogen-filter)
@@ -44,7 +45,7 @@ no description available.
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

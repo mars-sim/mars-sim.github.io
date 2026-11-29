@@ -25,25 +25,26 @@ Ambient inputs are consumed from the environment.
 ## Outputs
 | Name      | Output Rate (kg/sol) | Waste Output |
 |--------:|:------|-----:|:----|
-|[Barium](/docs/definitions/resource/barium)|0.5|false|
+|[Iron oxide](/docs/definitions/resource/iron-oxide)|3.0|false|
+|[Titanium](/docs/definitions/resource/titanium)|2.5|false|
+|[Zeolite](/docs/definitions/resource/zeolite)|0.5|false|
 |[Aluminum oxide](/docs/definitions/resource/aluminum-oxide)|6.0|false|
 |[Barium carbonate](/docs/definitions/resource/barium-carbonate)|0.5|false|
-|[Magnesium](/docs/definitions/resource/magnesium)|6.0|false|
+|[Barium](/docs/definitions/resource/barium)|0.5|false|
+|[Sand](/docs/definitions/resource/sand)|4.3|false|
+|[Sodium oxide](/docs/definitions/resource/sodium-oxide)|5.0|false|
+|[Magnesium](/docs/definitions/resource/magnesium)|5.5|false|
+|[Strontium carbonate](/docs/definitions/resource/strontium-carbonate)|0.2|false|
+|[Brine Water](/docs/definitions/resource/brine-water)|10.0|false|
 |[Manganese](/docs/definitions/resource/manganese)|2.0|false|
 |[Nickel](/docs/definitions/resource/nickel)|2.0|false|
 |[Potassium](/docs/definitions/resource/potassium)|2.8|false|
-|[Sand](/docs/definitions/resource/sand)|4.3|false|
-|[Sodium oxide](/docs/definitions/resource/sodium-oxide)|5.0|false|
 |[Strontium](/docs/definitions/resource/strontium)|0.2|false|
-|[Strontium carbonate](/docs/definitions/resource/strontium-carbonate)|0.2|false|
-|[Titanium](/docs/definitions/resource/titanium)|2.5|false|
-|[Brine Water](/docs/definitions/resource/brine-water)|10.0|false|
-|[Iron oxide](/docs/definitions/resource/iron-oxide)|3.0|false|
 
 Waste outputs are released into the environment and do not need to be stored.
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

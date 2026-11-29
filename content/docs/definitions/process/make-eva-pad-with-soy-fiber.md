@@ -23,21 +23,22 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
+|[Aluminum ingot](/docs/definitions/part/aluminum-ingot)|Part|1|
 |[Fiberglass](/docs/definitions/part/fiberglass)|Part|1|
 |[Polyurethane](/docs/definitions/resource/polyurethane)|Resource|0.05 kg|
 |[Soy fiber](/docs/definitions/resource/soy-fiber)|Resource|0.1 kg|
-|[Steel ingot](/docs/definitions/part/steel-ingot)|Part|1|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[EVA pad](/docs/definitions/part/eva-pad)|3|
+|[Aluminum scrap](/docs/definitions/resource/aluminum-scrap)|4.15 kg|
+|[EVA pad](/docs/definitions/part/eva-pad)|4|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

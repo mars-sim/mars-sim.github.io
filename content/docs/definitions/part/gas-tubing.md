@@ -47,8 +47,6 @@ no description available.
 - [Manufacture pneumatic drill](/docs/definitions/process/manufacture-pneumatic-drill)
 - [Make mushroom containment kit](/docs/definitions/process/make-mushroom-containment-kit)
 - [Manufacture pathogen filter](/docs/definitions/process/manufacture-pathogen-filter)
-- [Make Power panel](/docs/definitions/process/make-power-panel)
-- [Make Power panel with Styrene](/docs/definitions/process/make-power-panel-with-styrene)
 - [Assemble Passenger Drone](/docs/definitions/process/assemble-passenger-drone)
 - [Assemble Cargo Drone](/docs/definitions/process/assemble-cargo-drone)
 - [Assemble Delivery Drone](/docs/definitions/process/assemble-delivery-drone)
@@ -60,7 +58,7 @@ no description available.
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

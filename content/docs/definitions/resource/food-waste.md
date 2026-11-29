@@ -23,8 +23,8 @@ Organic waste from leftover or expired food.
 - [Make triglyceride with Garlic oil](/docs/definitions/process/make-triglyceride-with-garlic-oil)
 - [Make triglyceride with Sesame oil](/docs/definitions/process/make-triglyceride-with-sesame-oil)
 - [Make triglyceride with Olive oil](/docs/definitions/process/make-triglyceride-with-olive-oil)
-- [Make triglyceride with Rice bran oil](/docs/definitions/process/make-triglyceride-with-rice-bran-oil)
 - [Make triglyceride with Fish oil](/docs/definitions/process/make-triglyceride-with-fish-oil)
+- [Make triglyceride with Rice bran oil](/docs/definitions/process/make-triglyceride-with-rice-bran-oil)
 - [Make triglyceride with Peanut oil](/docs/definitions/process/make-triglyceride-with-peanut-oil)
 
 ## Used by Manufacturing Process
@@ -38,8 +38,8 @@ Organic waste from leftover or expired food.
 - [Make crop fertilizers with Carbon](/docs/definitions/process/make-crop-fertilizers-with-carbon)
 - [Make crop fertilizers with Calcium sulfate](/docs/definitions/process/make-crop-fertilizers-with-calcium-sulfate)
 - [Make crop fertilizers with Rock samples](/docs/definitions/process/make-crop-fertilizers-with-rock-samples)
-- [Make crop fertilizers with Ammonia](/docs/definitions/process/make-crop-fertilizers-with-ammonia)
 - [Make crop fertilizers with Lime](/docs/definitions/process/make-crop-fertilizers-with-lime)
+- [Make crop fertilizers with Ammonia](/docs/definitions/process/make-crop-fertilizers-with-ammonia)
 - [Make crop fertilizers with Rhizobia](/docs/definitions/process/make-crop-fertilizers-with-rhizobia)
 - [Make crop fertilizers with Chromium](/docs/definitions/process/make-crop-fertilizers-with-chromium)
 - [Make crop fertilizers with Copper](/docs/definitions/process/make-crop-fertilizers-with-copper)
@@ -58,6 +58,6 @@ Organic waste from leftover or expired food.
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

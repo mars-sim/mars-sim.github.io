@@ -25,17 +25,18 @@ hide_summary: true
 |--------:|:------|
 |[Acetic acid](/docs/definitions/resource/acetic-acid)|Resource|4.5 kg|
 |[Sodium hypochlorite](/docs/definitions/resource/sodium-hypochlorite)|Resource|0.5 kg|
+|[Zeolite](/docs/definitions/resource/zeolite)|Resource|0.5 kg|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[Cleaning agent](/docs/definitions/resource/cleaning-agent)|5.0 kg|
+|[Cleaning agent](/docs/definitions/resource/cleaning-agent)|5.5 kg|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

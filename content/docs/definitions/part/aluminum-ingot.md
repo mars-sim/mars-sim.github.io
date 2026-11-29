@@ -18,16 +18,35 @@ no description available.
 
 ## Made by Manufacturing Process
 
-- [Cast aluminum ingot](/docs/definitions/process/cast-aluminum-ingot)
 - [Recycle aluminum scrap](/docs/definitions/process/recycle-aluminum-scrap)
+- [Cast aluminum ingot](/docs/definitions/process/cast-aluminum-ingot)
 
 ## Used by Manufacturing Process
 
 - [Roll aluminum sheet](/docs/definitions/process/roll-aluminum-sheet)
+- [Make EVA boot](/docs/definitions/process/make-eva-boot)
+- [Make EVA boot with Soy fiber](/docs/definitions/process/make-eva-boot-with-soy-fiber)
+- [Make EVA boot with Polyester fiber](/docs/definitions/process/make-eva-boot-with-polyester-fiber)
+- [Make EVA pad](/docs/definitions/process/make-eva-pad)
+- [Make EVA pad with Soy fiber](/docs/definitions/process/make-eva-pad-with-soy-fiber)
+- [Make EVA pad with Polyester fiber](/docs/definitions/process/make-eva-pad-with-polyester-fiber)
+- [Make EVA backpack](/docs/definitions/process/make-eva-backpack)
+- [Make EVA backpack with Polypropylene](/docs/definitions/process/make-eva-backpack-with-polypropylene)
+- [Make EVA backpack with Soy fiber](/docs/definitions/process/make-eva-backpack-with-soy-fiber)
+- [Make EVA backpack with Polyester fiber](/docs/definitions/process/make-eva-backpack-with-polyester-fiber)
+- [Make EVA antenna](/docs/definitions/process/make-eva-antenna)
+- [Make EVA antenna with Polycarbonate resin](/docs/definitions/process/make-eva-antenna-with-polycarbonate-resin)
+- [Manufacture 10 kW Motor](/docs/definitions/process/manufacture-10-kw-motor)
+- [Manufacture 10 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-10-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 10 kW Motor with Polyester resin](/docs/definitions/process/manufacture-10-kw-motor-with-polyester-resin)
+- [Make carbon dioxide small pump](/docs/definitions/process/make-carbon-dioxide-small-pump)
+- [Make carbon dioxide small pump with Polyethylene](/docs/definitions/process/make-carbon-dioxide-small-pump-with-polyethylene)
+- [Make carbon dioxide large pump](/docs/definitions/process/make-carbon-dioxide-large-pump)
+- [Make carbon dioxide large pump with Polyethylene](/docs/definitions/process/make-carbon-dioxide-large-pump-with-polyethylene)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

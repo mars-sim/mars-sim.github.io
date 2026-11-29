@@ -24,27 +24,28 @@ no description available.
 
 - [Make fuel pump](/docs/definitions/process/make-fuel-pump)
 - [Make oxygen pump](/docs/definitions/process/make-oxygen-pump)
-- [Make carbon dioxide pump](/docs/definitions/process/make-carbon-dioxide-pump)
-- [Make electrical wire](/docs/definitions/process/make-electrical-wire)
-- [Make aluminum power cable](/docs/definitions/process/make-aluminum-power-cable)
-- [Make wire connector](/docs/definitions/process/make-wire-connector)
+- [Make carbon dioxide small pump](/docs/definitions/process/make-carbon-dioxide-small-pump)
+- [Make carbon dioxide small pump with Polyethylene](/docs/definitions/process/make-carbon-dioxide-small-pump-with-polyethylene)
+- [Make carbon dioxide large pump](/docs/definitions/process/make-carbon-dioxide-large-pump)
+- [Make carbon dioxide large pump with Polyethylene](/docs/definitions/process/make-carbon-dioxide-large-pump-with-polyethylene)
 - [Make large water pump](/docs/definitions/process/make-large-water-pump)
 - [Make small water pump](/docs/definitions/process/make-small-water-pump)
-- [Make heat pump](/docs/definitions/process/make-heat-pump)
+- [Make heat exchanger](/docs/definitions/process/make-heat-exchanger)
 - [Make air compressor](/docs/definitions/process/make-air-compressor)
 - [Manufacture food blender](/docs/definitions/process/manufacture-food-blender)
+- [Manufacture food blender with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-food-blender-with-acrylonitrile-butadiene-styrene--abs-)
 - [Manufacture oven](/docs/definitions/process/manufacture-oven)
-- [Manufacture ventilation fan](/docs/definitions/process/manufacture-ventilation-fan)
 - [Manufacture kitchen stove](/docs/definitions/process/manufacture-kitchen-stove)
 - [Manufacture refrigerator](/docs/definitions/process/manufacture-refrigerator)
 - [Manufacture autoclave](/docs/definitions/process/manufacture-autoclave)
 - [Manufacture SLS 3D Printer](/docs/definitions/process/manufacture-sls-3d-printer)
-- [Manufacture transformer](/docs/definitions/process/manufacture-transformer)
+- [Manufacture transformer large](/docs/definitions/process/manufacture-transformer-large)
+- [Manufacture transformer small](/docs/definitions/process/manufacture-transformer-small)
 - [Assemble repairBot](/docs/definitions/process/assemble-repairbot)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

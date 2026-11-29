@@ -19,22 +19,21 @@ a basic electrical component.
 ## Made by Manufacturing Process
 
 - [Manufacture diode](/docs/definitions/process/manufacture-diode)
-- [Manufacture diode with Aluminum oxide](/docs/definitions/process/manufacture-diode-with-aluminum-oxide)
 
 ## Used by Manufacturing Process
 
-- [Manufacture carbon dioxide laser](/docs/definitions/process/manufacture-carbon-dioxide-laser)
-- [Manufacture helium neon laser](/docs/definitions/process/manufacture-helium-neon-laser)
+- [Make Power supply](/docs/definitions/process/make-power-supply)
+- [Make Power supply with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/make-power-supply-with-acrylonitrile-butadiene-styrene--abs-)
+- [Fabricate carbon dioxide laser](/docs/definitions/process/fabricate-carbon-dioxide-laser)
+- [Fabricate helium neon laser](/docs/definitions/process/fabricate-helium-neon-laser)
 - [Manufacture SLS 3D Printer](/docs/definitions/process/manufacture-sls-3d-printer)
 - [Manufacture logic board](/docs/definitions/process/manufacture-logic-board)
-- [Manufacture logic board with Aluminum oxide](/docs/definitions/process/manufacture-logic-board-with-aluminum-oxide)
 - [Manufacture plasma cutter](/docs/definitions/process/manufacture-plasma-cutter)
-- [Manufacture plasma cutter with Aluminum oxide](/docs/definitions/process/manufacture-plasma-cutter-with-aluminum-oxide)
 - [Manufacture data recorder](/docs/definitions/process/manufacture-data-recorder)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

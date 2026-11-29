@@ -16,7 +16,7 @@ hide_summary: true
 |Tech Level:|1|
 |Process Time:|30.0 millisols|
 |Tooling:|Furnace|
-|Work Level:|10.0 millisols|
+|Work Level:|15.0 millisols|
 |Power Required:|2.0 kW/hr|
 
 ## Inputs
@@ -35,7 +35,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

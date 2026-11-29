@@ -26,17 +26,17 @@ Ambient inputs are consumed from the environment.
 ## Outputs
 | Name      | Output Rate (kg/sol) | Waste Output |
 |--------:|:------|-----:|:----|
-|[Sulfur](/docs/definitions/resource/sulfur)|1.0|false|
 |[Carbon dioxide](/docs/definitions/resource/carbon-dioxide)|38.1|false|
 |[Brine Water](/docs/definitions/resource/brine-water)|5.2|false|
 |[Lime](/docs/definitions/resource/lime)|2.0|false|
 |[Calcium carbonate](/docs/definitions/resource/calcium-carbonate)|24.0|false|
 |[Calcium sulfate](/docs/definitions/resource/calcium-sulfate)|2.0|false|
+|[Sulfur](/docs/definitions/resource/sulfur)|1.0|false|
 
 Waste outputs are released into the environment and do not need to be stored.
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

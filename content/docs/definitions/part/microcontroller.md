@@ -18,7 +18,7 @@ no description available.
 
 ## Made by Manufacturing Process
 
-- [Manufacture microcontroller](/docs/definitions/process/manufacture-microcontroller)
+- [Fabricate microcontroller](/docs/definitions/process/fabricate-microcontroller)
 
 ## Used by Manufacturing Process
 
@@ -33,7 +33,7 @@ no description available.
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

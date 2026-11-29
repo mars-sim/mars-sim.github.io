@@ -14,11 +14,11 @@ hide_summary: true
 | Attribute      | Value |
 |--------:|:------|
 |Type:|Manufacture|
-|Skill Level:|2|
+|Skill Level:|1|
 |Tech Level:|1|
-|Process Time:|10.0 millisols|
+|Process Time:|5.0 millisols|
 |Tooling:|Chemical|
-|Work Level:|10.0 millisols|
+|Work Level:|5.0 millisols|
 |Power Required:|0.1 kW/hr|
 
 ## Inputs
@@ -37,7 +37,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

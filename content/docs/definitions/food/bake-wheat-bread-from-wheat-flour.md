@@ -23,7 +23,7 @@ Bake Wheat Bread from Wheat Flour
 
 | Input      | Amount |
 |--------:|:------|
-|[Wheat flour](/docs/definitions/resource/wheat-flour)|Resource|1.0 kg|
+|[Wheat flour](/docs/definitions/resource/wheat-flour)|Resource|0.66 kg|
 |[oven](/docs/definitions/part/oven)|Part|1|
 |[water](/docs/definitions/resource/water)|Resource|0.33 kg|
 |[yeast](/docs/definitions/resource/yeast)|Resource|0.01 kg|
@@ -38,7 +38,7 @@ Bake Wheat Bread from Wheat Flour
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -23,13 +23,12 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Polyethylene HDPE sheet](/docs/definitions/part/polyethylene-hdpe-sheet)|Part|1|
-|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|2|
+|[Power supply](/docs/definitions/part/power-supply)|Part|1|
+|[Steel scrap](/docs/definitions/resource/steel-scrap)|Resource|1.061 kg|
 |[electrical wire](/docs/definitions/part/electrical-wire)|Part|1|
 |[logic board](/docs/definitions/part/logic-board)|Part|1|
 |[microcontroller](/docs/definitions/part/microcontroller)|Part|1|
-|[power transistor](/docs/definitions/part/power-transistor)|Part|1|
-|[transformer](/docs/definitions/part/transformer)|Part|1|
+|[transformer small](/docs/definitions/part/transformer-small)|Part|1|
 |[wire connector](/docs/definitions/part/wire-connector)|Part|5|
 
 ## Products
@@ -41,7 +40,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

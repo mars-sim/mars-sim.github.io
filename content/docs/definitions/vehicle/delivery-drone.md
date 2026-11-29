@@ -18,7 +18,7 @@ The Delivery Drone is an unmanned aerial vehicle used for dropping off light car
 |Base Speed:|40.0 kmph|
 |Crew Size:|0|
 |Cargo Capacity:|800.0 kg|
-|Empty Mass:|311.81 kg|
+|Empty Mass:|346.33799999999997 kg|
 |Width:|1.75|
 |Length:|1.75|
 |Base Range:|6768.87 km|
@@ -32,10 +32,10 @@ Total storage: 800.0 kg
 
 | Resource      | Amount |
 |--------:|:------|
-|[Water](/docs/definitions/resource/water)|200.0|
-|[Oxygen](/docs/definitions/resource/oxygen)|100.0|
+|[Water](/docs/definitions/resource/water)|100.0|
+|[Oxygen](/docs/definitions/resource/oxygen)|400.0|
 |[Methane](/docs/definitions/resource/methane)|100.0|
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

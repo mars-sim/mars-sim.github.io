@@ -41,5 +41,5 @@ A robot that functions as a pilot and loads and unloads cargoes.
 |Teaching|10|
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

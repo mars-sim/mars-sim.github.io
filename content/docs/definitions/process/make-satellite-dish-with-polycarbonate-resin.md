@@ -23,24 +23,25 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
+|[Aluminum sheet](/docs/definitions/part/aluminum-sheet)|Part|1|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|3|
+|[Fiberglass](/docs/definitions/part/fiberglass)|Part|1|
+|[Optical cable](/docs/definitions/part/optical-cable)|Part|2|
 |[Polycarbonate resin](/docs/definitions/resource/polycarbonate-resin)|Resource|0.5 kg|
-|[aluminum sheet](/docs/definitions/part/aluminum-sheet)|Part|1|
-|[electrical wire](/docs/definitions/part/electrical-wire)|Part|3|
-|[fiberglass](/docs/definitions/part/fiberglass)|Part|1|
-|[optical cable](/docs/definitions/part/optical-cable)|Part|2|
-|[styrene](/docs/definitions/resource/styrene)|Resource|0.5 kg|
-|[wire connector](/docs/definitions/part/wire-connector)|Part|4|
+|[Styrene](/docs/definitions/resource/styrene)|Resource|0.2 kg|
+|[Wire connector](/docs/definitions/part/wire-connector)|Part|4|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
+|[Aluminum scrap](/docs/definitions/resource/aluminum-scrap)|0.6 kg|
 |[satellite dish](/docs/definitions/part/satellite-dish)|1|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

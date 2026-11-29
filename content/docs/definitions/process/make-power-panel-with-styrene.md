@@ -1,6 +1,6 @@
 ---
-title: Manufacturing Process - Make Power panel with Styrene
-linkTitle: Make Power panel with Styrene
+title: Manufacturing Process - Make power panel with Styrene
+linkTitle: Make power panel with Styrene
 toc_hide: true
 hide_summary: true
 ---
@@ -25,12 +25,12 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Electrical Wire](/docs/definitions/part/electrical-wire)|Part|6|
-|[Gas tubing](/docs/definitions/part/gas-tubing)|Part|6|
-|[Power Cable](/docs/definitions/part/power-cable)|Part|2|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|6|
+|[Power cable](/docs/definitions/part/power-cable)|Part|1|
+|[Power supply](/docs/definitions/part/power-supply)|Part|3|
 |[Steel sheet](/docs/definitions/part/steel-sheet)|Part|1|
-|[Styrene](/docs/definitions/resource/styrene)|Resource|1.0 kg|
-|[Surge Protector](/docs/definitions/part/surge-protector)|Part|3|
+|[Styrene](/docs/definitions/resource/styrene)|Resource|0.3 kg|
+|[Surge protector](/docs/definitions/part/surge-protector)|Part|3|
 
 ## Products
 
@@ -38,10 +38,11 @@ hide_summary: true
 | Produce      | Amount |
 |--------:|:------|
 |[Power panel](/docs/definitions/part/power-panel)|3|
+|[Steel scrap](/docs/definitions/resource/steel-scrap)|3.05 kg|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -27,17 +27,17 @@ Ambient inputs are consumed from the environment.
 ## Outputs
 | Name      | Output Rate (kg/sol) | Waste Output |
 |--------:|:------|-----:|:----|
-|[Silica](/docs/definitions/resource/silica)|70.0|false|
-|[Sulfur](/docs/definitions/resource/sulfur)|10.0|false|
+|[Iron oxide](/docs/definitions/resource/iron-oxide)|3.0|false|
 |[Carbon dioxide](/docs/definitions/resource/carbon-dioxide)|1.5|false|
+|[Silica](/docs/definitions/resource/silica)|70.0|false|
 |[Aluminum oxide](/docs/definitions/resource/aluminum-oxide)|3.5|false|
 |[Iron powder](/docs/definitions/resource/iron-powder)|2.0|false|
-|[Iron oxide](/docs/definitions/resource/iron-oxide)|3.0|false|
+|[Sulfur](/docs/definitions/resource/sulfur)|10.0|false|
 
 Waste outputs are released into the environment and do not need to be stored.
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

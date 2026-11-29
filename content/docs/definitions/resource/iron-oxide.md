@@ -23,17 +23,20 @@ Fe₂O₃ is literally the dominant surface mineral (hematite) — no processing
 
 ## Used by Manufacturing Process
 
-- [Do carbon monoxide iron reduction](/docs/definitions/process/do-carbon-monoxide-iron-reduction)
-- [Do hydrogen iron reduction](/docs/definitions/process/do-hydrogen-iron-reduction)
+- [Reduce iron oxide with carbon monoxide](/docs/definitions/process/reduce-iron-oxide-with-carbon-monoxide)
+- [Reduce iron oxide with hydrogen](/docs/definitions/process/reduce-iron-oxide-with-hydrogen)
 - [Make steel ingot from iron oxide](/docs/definitions/process/make-steel-ingot-from-iron-oxide)
-- [Make iron ingot with iron oxide](/docs/definitions/process/make-iron-ingot-with-iron-oxide)
 - [Produce ferrite with barium](/docs/definitions/process/produce-ferrite-with-barium)
 - [Produce ferrite with strontium](/docs/definitions/process/produce-ferrite-with-strontium)
 
 
+## Made by Food Process
+
+- [Extract Minerals from Soybean Ash](/docs/definitions/food/extract-minerals-from-soybean-ash)
+
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

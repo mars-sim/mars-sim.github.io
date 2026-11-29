@@ -108,6 +108,7 @@ hide_summary: true
 |[White onion Tissue](/docs/definitions/resource/white-onion-tissue)|Resource|1.0 kg|
 |[Yam Tissue](/docs/definitions/resource/yam-tissue)|Resource|1.0 kg|
 |[Yeast](/docs/definitions/resource/yeast)|Resource|1.0 kg|
+|[Zeolite](/docs/definitions/resource/zeolite)|Resource|10.0 kg|
 
 ## Equipment
 
@@ -132,5 +133,5 @@ hide_summary: true
 
     
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

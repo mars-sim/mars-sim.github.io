@@ -168,7 +168,7 @@ MS Hub Base 1
 |[Bore drill pipe](/docs/definitions/part/bore-drill-pipe)|Part|160|
 |[Bulldozer blade](/docs/definitions/part/bulldozer-blade)|Part|16|
 |[Carbon dioxide laser](/docs/definitions/part/carbon-dioxide-laser)|Part|45|
-|[Carbon dioxide pump](/docs/definitions/part/carbon-dioxide-pump)|Part|24|
+|[Carbon dioxide small pump](/docs/definitions/part/carbon-dioxide-small-pump)|Part|24|
 |[Charcoal filter](/docs/definitions/part/charcoal-filter)|Part|40|
 |[Communications circuit board](/docs/definitions/part/communications-circuit-board)|Part|54|
 |[Condenser coil](/docs/definitions/part/condenser-coil)|Part|8|
@@ -179,7 +179,7 @@ MS Hub Base 1
 |[Decontamination kit](/docs/definitions/part/decontamination-kit)|Part|16|
 |[Drilling rig](/docs/definitions/part/drilling-rig)|Part|8|
 |[Dynamic Albedo of Neutrons Meter](/docs/definitions/part/dynamic-albedo-of-neutrons-meter)|Part|8|
-|[EVA antenna](/docs/definitions/part/eva-antenna)|Part|256|
+|[EVA antenna](/docs/definitions/part/eva-antenna)|Part|261|
 |[EVA backpack](/docs/definitions/part/eva-backpack)|Part|64|
 |[EVA battery](/docs/definitions/part/eva-battery)|Part|128|
 |[EVA boot](/docs/definitions/part/eva-boot)|Part|128|
@@ -202,9 +202,10 @@ MS Hub Base 1
 |[Gearbox](/docs/definitions/part/gearbox)|Part|12|
 |[Gravity Gradiometer](/docs/definitions/part/gravity-gradiometer)|Part|8|
 |[Ground Penetrating Radar](/docs/definitions/part/ground-penetrating-radar)|Part|8|
+|[Headset](/docs/definitions/part/headset)|Part|40|
+|[Heat Exchanger](/docs/definitions/part/heat-exchanger)|Part|16|
 |[Heat pipe](/docs/definitions/part/heat-pipe)|Part|208|
 |[Heat probe](/docs/definitions/part/heat-probe)|Part|75|
-|[Heat pump](/docs/definitions/part/heat-pump)|Part|16|
 |[Heating element](/docs/definitions/part/heating-element)|Part|208|
 |[Helium neon laser](/docs/definitions/part/helium-neon-laser)|Part|45|
 |[Helmet visor](/docs/definitions/part/helmet-visor)|Part|64|
@@ -221,18 +222,21 @@ MS Hub Base 1
 |[Methanol fuel cell stack medium](/docs/definitions/part/methanol-fuel-cell-stack-medium)|Part|36|
 |[Microcontroller](/docs/definitions/part/microcontroller)|Part|540|
 |[Microwave](/docs/definitions/part/microwave)|Part|24|
+|[Motor 1 kW](/docs/definitions/part/motor-1-kw)|Part|70|
 |[Motor 10 kW](/docs/definitions/part/motor-10-kw)|Part|36|
 |[Motor 30 kW](/docs/definitions/part/motor-30-kw)|Part|18|
 |[Motor 5 kW](/docs/definitions/part/motor-5-kw)|Part|54|
 |[Mushroom containment kit](/docs/definitions/part/mushroom-containment-kit)|Part|40|
 |[Navigation circuit board](/docs/definitions/part/navigation-circuit-board)|Part|36|
-|[Optical lens](/docs/definitions/part/optical-lens)|Part|180|
-|[Optical prism](/docs/definitions/part/optical-prism)|Part|180|
+|[Optical lens](/docs/definitions/part/optical-lens)|Part|100|
+|[Optical prism](/docs/definitions/part/optical-prism)|Part|100|
 |[Oven](/docs/definitions/part/oven)|Part|40|
 |[Oxygen](/docs/definitions/resource/oxygen)|Resource|5760.0 kg|
 |[Oxygen pump](/docs/definitions/part/oxygen-pump)|Part|16|
 |[Pathogen filter](/docs/definitions/part/pathogen-filter)|Part|24|
 |[Petri dish](/docs/definitions/part/petri-dish)|Part|800|
+|[Photodetector](/docs/definitions/part/photodetector)|Part|100|
+|[Photodiode](/docs/definitions/part/photodiode)|Part|100|
 |[Plasma cutter](/docs/definitions/part/plasma-cutter)|Part|16|
 |[Plastic bottle](/docs/definitions/part/plastic-bottle)|Part|1440|
 |[Plastic pipe](/docs/definitions/part/plastic-pipe)|Part|144|
@@ -242,6 +246,7 @@ MS Hub Base 1
 |[Power transistor](/docs/definitions/part/power-transistor)|Part|540|
 |[Pressure suit](/docs/definitions/part/pressure-suit)|Part|128|
 |[Propeller](/docs/definitions/part/propeller)|Part|36|
+|[Radio](/docs/definitions/part/radio)|Part|45|
 |[Radio antenna](/docs/definitions/part/radio-antenna)|Part|72|
 |[Refrigerator](/docs/definitions/part/refrigerator)|Part|24|
 |[Rover control panel](/docs/definitions/part/rover-control-panel)|Part|16|
@@ -251,7 +256,7 @@ MS Hub Base 1
 |[Satellite dish](/docs/definitions/part/satellite-dish)|Part|36|
 |[Seismoelectric Sensor](/docs/definitions/part/seismoelectric-sensor)|Part|75|
 |[Semiconductor wafer](/docs/definitions/part/semiconductor-wafer)|Part|40|
-|[Servo motor](/docs/definitions/part/servo-motor)|Part|16|
+|[Servo motor](/docs/definitions/part/servo-motor)|Part|72|
 |[Soil compactor](/docs/definitions/part/soil-compactor)|Part|16|
 |[Solar panel](/docs/definitions/part/solar-panel)|Part|16|
 |[Spark plug](/docs/definitions/part/spark-plug)|Part|144|
@@ -262,7 +267,8 @@ MS Hub Base 1
 |[Surface Nuclear Magnetic Resonance Sounder](/docs/definitions/part/surface-nuclear-magnetic-resonance-sounder)|Part|8|
 |[Time Domain Electromagnetic Sounder](/docs/definitions/part/time-domain-electromagnetic-sounder)|Part|8|
 |[Timing belt](/docs/definitions/part/timing-belt)|Part|128|
-|[Transformer](/docs/definitions/part/transformer)|Part|45|
+|[Transformer large](/docs/definitions/part/transformer-large)|Part|10|
+|[Transformer small](/docs/definitions/part/transformer-small)|Part|45|
 |[Utility vehicle control panel](/docs/definitions/part/utility-vehicle-control-panel)|Part|16|
 |[Valve](/docs/definitions/part/valve)|Part|384|
 |[Vehicle chassis panel](/docs/definitions/part/vehicle-chassis-panel)|Part|32|
@@ -288,7 +294,7 @@ MS Hub Base 1
 |barrel|240|
 |wheelbarrow|48|
 |specimen box|240|
-|eva suit|60|
+|eva suit|64|
 |data recorder|40|
 |bag|240|
 |large bag|240|
@@ -327,5 +333,5 @@ MS Hub Base 1
 |Food Delivery|30|[Food Resupply 1](/docs/definitions/manifest/food-resupply-1)|62|
     
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

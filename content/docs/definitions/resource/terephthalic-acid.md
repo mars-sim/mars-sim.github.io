@@ -23,6 +23,7 @@ hide_summary: true
 
 ## Used by Manufacturing Process
 
+- [Produce Polyethylene terephthalate (PET)](/docs/definitions/process/produce-polyethylene-terephthalate--pet-)
 - [Produce Dimethyl Terephthalate](/docs/definitions/process/produce-dimethyl-terephthalate)
 - [Roll mylar film](/docs/definitions/process/roll-mylar-film)
 
@@ -30,6 +31,6 @@ hide_summary: true
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

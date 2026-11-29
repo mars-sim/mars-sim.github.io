@@ -20,8 +20,11 @@ Potable water
 ## Made by Manufacturing Process
 
 - [Produce polyester fiber](/docs/definitions/process/produce-polyester-fiber)
+- [Produce Polyethylene terephthalate (PET)](/docs/definitions/process/produce-polyethylene-terephthalate--pet-)
 - [Produce Dimethyl Terephthalate](/docs/definitions/process/produce-dimethyl-terephthalate)
 - [Produce Terephthalic Acid](/docs/definitions/process/produce-terephthalic-acid)
+- [Produce polyvinyl chloride resin](/docs/definitions/process/produce-polyvinyl-chloride-resin)
+- [Roll mylar film](/docs/definitions/process/roll-mylar-film)
 - [Dry potash into potassium crystal](/docs/definitions/process/dry-potash-into-potassium-crystal)
 
 ## Used by Manufacturing Process
@@ -31,7 +34,6 @@ Potable water
 - [Make sodium hypochlorite for bleaching and sanitation](/docs/definitions/process/make-sodium-hypochlorite-for-bleaching-and-sanitation)
 - [Make sodium hypochlorite for bleaching and sanitation (large batch)](/docs/definitions/process/make-sodium-hypochlorite-for-bleaching-and-sanitation--large-batch-)
 - [Produce Polyester Resin](/docs/definitions/process/produce-polyester-resin)
-- [Roll mylar film](/docs/definitions/process/roll-mylar-film)
 - [Bake regolith brick](/docs/definitions/process/bake-regolith-brick)
 - [Bake sand brick](/docs/definitions/process/bake-sand-brick)
 - [Do potassium chloride electrolysis](/docs/definitions/process/do-potassium-chloride-electrolysis)
@@ -92,6 +94,6 @@ Potable water
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

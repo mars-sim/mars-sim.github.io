@@ -25,12 +25,12 @@ hide_summary: true
 |--------:|:------|
 |[Aluminized mylar](/docs/definitions/resource/aluminized-mylar)|Resource|0.08 kg|
 |[Electrical wire](/docs/definitions/part/electrical-wire)|Part|2|
-|[Fiber cloth](/docs/definitions/resource/fiber-cloth)|Resource|0.5 kg|
+|[Fiber cloth](/docs/definitions/resource/fiber-cloth)|Resource|0.3 kg|
 |[Gas tubing](/docs/definitions/part/gas-tubing)|Part|2|
 |[Gasket](/docs/definitions/part/gasket)|Part|2|
-|[Nylon](/docs/definitions/resource/nylon)|Resource|0.3 kg|
-|[Polycarbonate resin](/docs/definitions/resource/polycarbonate-resin)|Resource|0.5 kg|
-|[Polypropylene](/docs/definitions/resource/polypropylene)|Resource|0.5 kg|
+|[Nylon](/docs/definitions/resource/nylon)|Resource|0.32 kg|
+|[Polycarbonate resin](/docs/definitions/resource/polycarbonate-resin)|Resource|0.3 kg|
+|[Polypropylene](/docs/definitions/resource/polypropylene)|Resource|0.19 kg|
 |[Wire connector](/docs/definitions/part/wire-connector)|Part|2|
 
 ## Products
@@ -42,7 +42,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

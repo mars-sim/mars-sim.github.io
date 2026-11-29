@@ -18,10 +18,10 @@ The Light Utility Vehicle (LUV) is a small, unpressurized, one crew utility vehi
 |Base Speed:|30.0 kmph|
 |Crew Size:|1|
 |Cargo Capacity:|300.0 kg|
-|Empty Mass:|270.04 kg|
+|Empty Mass:|335.19 kg|
 |Width:|1.7|
 |Length:|2.55|
-|Base Range:|4640.17 km|
+|Base Range:|2498.21 km|
 |Fuel Efficiency:|0.9|
 |Attachment Slots:|3|
 
@@ -40,9 +40,9 @@ Total storage: 300.0 kg
 
 | Resource      | Amount |
 |--------:|:------|
-|[Oxygen](/docs/definitions/resource/oxygen)|20.0|
-|[Methane](/docs/definitions/resource/methane)|20.0|
+|[Oxygen](/docs/definitions/resource/oxygen)|40.0|
+|[Methane](/docs/definitions/resource/methane)|10.0|
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

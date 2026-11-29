@@ -27,12 +27,17 @@ No Description
 ## Used by Manufacturing Process
 
 - [Make hydrogen peroxide](/docs/definitions/process/make-hydrogen-peroxide)
-- [Do hydrogen iron reduction](/docs/definitions/process/do-hydrogen-iron-reduction)
+- [Make Sulphuric acid](/docs/definitions/process/make-sulphuric-acid)
+- [Reduce iron oxide with hydrogen](/docs/definitions/process/reduce-iron-oxide-with-hydrogen)
 - [Produce Terephthalic Acid](/docs/definitions/process/produce-terephthalic-acid)
+- [Make Kapton tape](/docs/definitions/process/make-kapton-tape)
+- [Make Polyamide](/docs/definitions/process/make-polyamide)
 - [Make Nylon](/docs/definitions/process/make-nylon)
 - [Make Kevlar](/docs/definitions/process/make-kevlar)
+- [Make power cable](/docs/definitions/process/make-power-cable)
 - [Make polarizer film](/docs/definitions/process/make-polarizer-film)
 - [Make liquid crystal](/docs/definitions/process/make-liquid-crystal)
+- [Produce Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/produce-acrylonitrile-butadiene-styrene--abs-)
 - [Produce bisphenol-a](/docs/definitions/process/produce-bisphenol-a)
 - [Make Silicone Elastomer](/docs/definitions/process/make-silicone-elastomer)
 
@@ -40,6 +45,6 @@ No Description
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

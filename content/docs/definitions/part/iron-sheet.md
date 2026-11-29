@@ -18,27 +18,28 @@ A density of 7.85 g/cm3. 1m x 1m x 1mm sheet of iron
 
 ## Made by Manufacturing Process
 
-- [Make iron sheet](/docs/definitions/process/make-iron-sheet)
 - [Roll iron sheet](/docs/definitions/process/roll-iron-sheet)
+- [Make iron sheet](/docs/definitions/process/make-iron-sheet)
 
 ## Used by Manufacturing Process
 
 - [Make iron pipe](/docs/definitions/process/make-iron-pipe)
-- [Manufacture turbine generator](/docs/definitions/process/manufacture-turbine-generator)
-- [Make Bot Head](/docs/definitions/process/make-bot-head)
-- [Make Bot Torso](/docs/definitions/process/make-bot-torso)
-- [Make Bot Arm](/docs/definitions/process/make-bot-arm)
-- [Make Bot Leg](/docs/definitions/process/make-bot-leg)
 - [Manufacture 5 kW Motor](/docs/definitions/process/manufacture-5-kw-motor)
+- [Manufacture 5 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-5-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 5 kW Motor with Polyester resin](/docs/definitions/process/manufacture-5-kw-motor-with-polyester-resin)
 - [Manufacture 10 kW Motor](/docs/definitions/process/manufacture-10-kw-motor)
+- [Manufacture 10 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-10-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 10 kW Motor with Polyester resin](/docs/definitions/process/manufacture-10-kw-motor-with-polyester-resin)
 - [Manufacture 30 kW Motor](/docs/definitions/process/manufacture-30-kw-motor)
+- [Manufacture 30 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-30-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 30 kW Motor with Polyester resin](/docs/definitions/process/manufacture-30-kw-motor-with-polyester-resin)
 - [Manufacture battery module](/docs/definitions/process/manufacture-battery-module)
 - [Manufacture battery module with Polypropylene](/docs/definitions/process/manufacture-battery-module-with-polypropylene)
 - [Manufacture wheelbarrow](/docs/definitions/process/manufacture-wheelbarrow)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -18,8 +18,8 @@ hide_summary: true
 ## Inputs
 | Name      | Input Rate (kg/sol) | Minimum kg | Ambient |
 |--------:|:------|-----:|:----|
-|[Rock salt](/docs/definitions/resource/rock-salt)|32.0|0.0016|false|
 |[Hydraulic fluid](/docs/definitions/resource/hydraulic-fluid)|0.32|0.0|false|
+|[Rock salt](/docs/definitions/resource/rock-salt)|32.0|0.0016|false|
 
 Ambient inputs are consumed from the environment.
 
@@ -31,7 +31,7 @@ Ambient inputs are consumed from the environment.
 Waste outputs are released into the environment and do not need to be stored.
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

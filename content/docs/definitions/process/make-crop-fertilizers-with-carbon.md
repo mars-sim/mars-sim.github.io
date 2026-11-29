@@ -26,15 +26,15 @@ hide_summary: true
 | Input      | Amount |
 |--------:|:------|
 |[Calcium](/docs/definitions/resource/calcium)|Resource|0.02 kg|
-|[Carbon](/docs/definitions/resource/carbon)|Resource|0.05 kg|
+|[Carbon](/docs/definitions/resource/carbon)|Resource|0.59 kg|
 |[Food Waste](/docs/definitions/resource/food-waste)|Resource|1.0 kg|
 |[Magnesium](/docs/definitions/resource/magnesium)|Resource|0.02 kg|
 |[Nitrate](/docs/definitions/resource/nitrate)|Resource|0.5 kg|
 |[Nitrosomonas SPP](/docs/definitions/resource/nitrosomonas-spp)|Resource|0.05 kg|
 |[Phosphoric acid](/docs/definitions/resource/phosphoric-acid)|Resource|10.0 kg|
+|[Phosphorus](/docs/definitions/resource/phosphorus)|Resource|0.05 kg|
 |[Potassium](/docs/definitions/resource/potassium)|Resource|0.5 kg|
 |[Sand](/docs/definitions/resource/sand)|Resource|0.5 kg|
-|[Soil](/docs/definitions/resource/soil)|Resource|0.59 kg|
 |[Sulfur](/docs/definitions/resource/sulfur)|Resource|0.02 kg|
 |[Zinc](/docs/definitions/resource/zinc)|Resource|0.02 kg|
 
@@ -47,7 +47,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -25,26 +25,26 @@ Ambient inputs are consumed from the environment.
 ## Outputs
 | Name      | Output Rate (kg/sol) | Waste Output |
 |--------:|:------|-----:|:----|
+|[Titanium](/docs/definitions/resource/titanium)|2.0|false|
+|[Vanadium](/docs/definitions/resource/vanadium)|2.0|false|
+|[Zinc](/docs/definitions/resource/zinc)|2.0|false|
+|[Oxygen](/docs/definitions/resource/oxygen)|18.0|false|
 |[Aluminum](/docs/definitions/resource/aluminum)|2.0|false|
 |[Calcium](/docs/definitions/resource/calcium)|2.0|false|
-|[Oxygen](/docs/definitions/resource/oxygen)|18.0|false|
 |[Chromium](/docs/definitions/resource/chromium)|2.0|false|
 |[Cobalt](/docs/definitions/resource/cobalt)|2.0|false|
+|[Silica](/docs/definitions/resource/silica)|4.0|false|
+|[Sodium oxide](/docs/definitions/resource/sodium-oxide)|2.0|false|
 |[Lithium](/docs/definitions/resource/lithium)|2.0|false|
 |[Magnesium](/docs/definitions/resource/magnesium)|2.0|false|
 |[Manganese](/docs/definitions/resource/manganese)|2.0|false|
 |[Scandium](/docs/definitions/resource/scandium)|2.0|false|
-|[Silica](/docs/definitions/resource/silica)|4.0|false|
-|[Sodium oxide](/docs/definitions/resource/sodium-oxide)|2.0|false|
 |[Sulfur](/docs/definitions/resource/sulfur)|4.0|false|
-|[Titanium](/docs/definitions/resource/titanium)|2.0|false|
-|[Vanadium](/docs/definitions/resource/vanadium)|2.0|false|
-|[Zinc](/docs/definitions/resource/zinc)|2.0|false|
 
 Waste outputs are released into the environment and do not need to be stored.
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

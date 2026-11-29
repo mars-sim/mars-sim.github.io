@@ -17,25 +17,25 @@ The Passenger Drone is an unmanned aerial vehicle for transporting up to 3 passe
 |Model:|A|
 |Base Speed:|40.0 kmph|
 |Crew Size:|0|
-|Cargo Capacity:|500.0 kg|
-|Empty Mass:|730.03 kg|
+|Cargo Capacity:|1500.0 kg|
+|Empty Mass:|851.3580000000001 kg|
 |Width:|1.75|
 |Length:|1.75|
-|Base Range:|23568.54 km|
+|Base Range:|19681.28 km|
 |Fuel Efficiency:|0.95|
 |Attachment Slots:|0|
 
 
 ## Storage Capacity
 
-Total storage: 500.0 kg
+Total storage: 1500.0 kg
 
 | Resource      | Amount |
 |--------:|:------|
-|[Water](/docs/definitions/resource/water)|600.0|
-|[Oxygen](/docs/definitions/resource/oxygen)|300.0|
-|[Methane](/docs/definitions/resource/methane)|300.0|
+|[Water](/docs/definitions/resource/water)|250.0|
+|[Oxygen](/docs/definitions/resource/oxygen)|1000.0|
+|[Methane](/docs/definitions/resource/methane)|250.0|
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

@@ -17,6 +17,9 @@ hide_summary: true
 |Type:|Chemical|
 |Form:|Solid|
  
+## Made by Manufacturing Process
+
+- [Manufacture water tank](/docs/definitions/process/manufacture-water-tank)
 
 ## Used by Manufacturing Process
 
@@ -41,7 +44,8 @@ hide_summary: true
 - [Manufacture large methanol fuel tank](/docs/definitions/process/manufacture-large-methanol-fuel-tank)
 - [Manufacture medium methanol fuel tank](/docs/definitions/process/manufacture-medium-methanol-fuel-tank)
 - [Manufacture small methanol fuel tank](/docs/definitions/process/manufacture-small-methanol-fuel-tank)
-- [Manufacture water tank](/docs/definitions/process/manufacture-water-tank)
+- [Make carbon dioxide small pump with Polyethylene](/docs/definitions/process/make-carbon-dioxide-small-pump-with-polyethylene)
+- [Make carbon dioxide large pump with Polyethylene](/docs/definitions/process/make-carbon-dioxide-large-pump-with-polyethylene)
 - [Manufacture battery module](/docs/definitions/process/manufacture-battery-module)
 - [Manufacture EVA battery](/docs/definitions/process/manufacture-eva-battery)
 - [Make Paraffin Composites](/docs/definitions/process/make-paraffin-composites)
@@ -57,6 +61,6 @@ hide_summary: true
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

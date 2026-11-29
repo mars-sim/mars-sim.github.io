@@ -25,7 +25,8 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Polypropylene](/docs/definitions/resource/polypropylene)|Resource|5.63 kg|
+|[Polypropylene](/docs/definitions/resource/polypropylene)|Resource|5.0 kg|
+|[Zeolite](/docs/definitions/resource/zeolite)|Resource|0.63 kg|
 |[electrical wire](/docs/definitions/part/electrical-wire)|Part|12|
 |[iron sheet](/docs/definitions/part/iron-sheet)|Part|1|
 |[lithium](/docs/definitions/resource/lithium)|Resource|0.05 kg|
@@ -43,7 +44,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

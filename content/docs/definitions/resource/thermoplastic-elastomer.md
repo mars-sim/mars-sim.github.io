@@ -32,12 +32,26 @@ hide_summary: true
 - [Make EVA boot](/docs/definitions/process/make-eva-boot)
 - [Make EVA boot with Soy fiber](/docs/definitions/process/make-eva-boot-with-soy-fiber)
 - [Make EVA boot with Polyester fiber](/docs/definitions/process/make-eva-boot-with-polyester-fiber)
+- [Manufacture 1 kW Motor](/docs/definitions/process/manufacture-1-kw-motor)
+- [Manufacture 1 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-1-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 1 kW Motor with Polyester resin](/docs/definitions/process/manufacture-1-kw-motor-with-polyester-resin)
+- [Manufacture 5 kW Motor](/docs/definitions/process/manufacture-5-kw-motor)
+- [Manufacture 5 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-5-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 5 kW Motor with Polyester resin](/docs/definitions/process/manufacture-5-kw-motor-with-polyester-resin)
+- [Manufacture 10 kW Motor](/docs/definitions/process/manufacture-10-kw-motor)
+- [Manufacture 10 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-10-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 10 kW Motor with Polyester resin](/docs/definitions/process/manufacture-10-kw-motor-with-polyester-resin)
+- [Manufacture 30 kW Motor](/docs/definitions/process/manufacture-30-kw-motor)
+- [Manufacture 30 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-30-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 30 kW Motor with Polyester resin](/docs/definitions/process/manufacture-30-kw-motor-with-polyester-resin)
+- [Manufacture food blender](/docs/definitions/process/manufacture-food-blender)
+- [Manufacture food blender with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-food-blender-with-acrylonitrile-butadiene-styrene--abs-)
 - [Manufacture thermal bottle with Thermoplastic elastomer](/docs/definitions/process/manufacture-thermal-bottle-with-thermoplastic-elastomer)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

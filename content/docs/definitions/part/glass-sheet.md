@@ -24,14 +24,12 @@ no description available.
 
 - [Manufacture rover windshield](/docs/definitions/process/manufacture-rover-windshield)
 - [Manufacture window](/docs/definitions/process/manufacture-window)
-- [Fabricate solar parabolic mirror](/docs/definitions/process/fabricate-solar-parabolic-mirror)
-- [Make light emitting diode kit](/docs/definitions/process/make-light-emitting-diode-kit)
-- [Manufacture carbon dioxide laser](/docs/definitions/process/manufacture-carbon-dioxide-laser)
+- [Manufacture solar parabolic mirror](/docs/definitions/process/manufacture-solar-parabolic-mirror)
 - [Manufacture SLS 3D Printer](/docs/definitions/process/manufacture-sls-3d-printer)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

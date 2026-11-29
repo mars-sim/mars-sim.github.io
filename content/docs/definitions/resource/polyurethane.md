@@ -44,11 +44,12 @@ hide_summary: true
 - [Make EVA pad with Soy fiber](/docs/definitions/process/make-eva-pad-with-soy-fiber)
 - [Make EVA pad with Polyester fiber](/docs/definitions/process/make-eva-pad-with-polyester-fiber)
 - [Make steering wheel](/docs/definitions/process/make-steering-wheel)
+- [Manufacture headset](/docs/definitions/process/manufacture-headset)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

@@ -24,6 +24,8 @@ For a 1 m long pipe with 5 cm outer diameter and 2 mm wall thickness. &#10;&#9;&
 ## Used by Manufacturing Process
 
 - [Assemble drilling rig](/docs/definitions/process/assemble-drilling-rig)
+- [Manufacture Methanol reformer medium](/docs/definitions/process/manufacture-methanol-reformer-medium)
+- [Manufacture Methanol reformer large](/docs/definitions/process/manufacture-methanol-reformer-large)
 - [Manufacture turbopump](/docs/definitions/process/manufacture-turbopump)
 - [Manufacture mud pump](/docs/definitions/process/manufacture-mud-pump)
 - [Assemble Passenger Drone](/docs/definitions/process/assemble-passenger-drone)
@@ -37,7 +39,7 @@ For a 1 m long pipe with 5 cm outer diameter and 2 mm wall thickness. &#10;&#9;&
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

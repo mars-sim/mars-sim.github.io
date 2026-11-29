@@ -74,17 +74,23 @@ Grouped by Good Type.
 - [Methanol fuel cell stack medium](../part/methanol-fuel-cell-stack-medium)
 - [Methanol reformer large](../part/methanol-reformer-large)
 - [Methanol reformer medium](../part/methanol-reformer-medium)
+- [Motor 1 kW](../part/motor-1-kw)
 - [Motor 5 kW](../part/motor-5-kw)
 - [Power cable](../part/power-cable)
 - [Power panel](../part/power-panel)
+- [Power supply](../part/power-supply)
 - [Radiator](../part/radiator)
+- [Servo rotor](../part/servo-rotor)
 - [Solar panel](../part/solar-panel)
 - [Solar parabolic mirror](../part/solar-parabolic-mirror)
 - [Spark plug](../part/spark-plug)
+- [Stator small](../part/stator-small)
 - [Steel wire](../part/steel-wire)
 - [Stepper motor](../part/stepper-motor)
+- [Stepper rotor](../part/stepper-rotor)
 - [Surge protector](../part/surge-protector)
-- [Transformer](../part/transformer)
+- [Transformer large](../part/transformer-large)
+- [Transformer small](../part/transformer-small)
 - [Turbine blade](../part/turbine-blade)
 - [Turbine generator](../part/turbine-generator)
 - [Ventilation fan](../part/ventilation-fan)
@@ -96,8 +102,12 @@ Grouped by Good Type.
 - [CMOS sensor](../part/cmos-sensor)
 - [Capacitor](../part/capacitor)
 - [Carbon dioxide laser](../part/carbon-dioxide-laser)
+- [Code wheel](../part/code-wheel)
 - [Communications circuit board](../part/communications-circuit-board)
 - [Diode](../part/diode)
+- [Fuse](../part/fuse)
+- [Headset](../part/headset)
+- [Heat sink](../part/heat-sink)
 - [Helium neon laser](../part/helium-neon-laser)
 - [Light emitting diode bulb](../part/light-emitting-diode-bulb)
 - [Light emitting diode kit](../part/light-emitting-diode-kit)
@@ -108,8 +118,11 @@ Grouped by Good Type.
 - [Microcontroller](../part/microcontroller)
 - [Navigation circuit board](../part/navigation-circuit-board)
 - [Optical cable](../part/optical-cable)
+- [Optical encoder](../part/optical-encoder)
 - [Optical lens](../part/optical-lens)
 - [Optical prism](../part/optical-prism)
+- [Photodetector](../part/photodetector)
+- [Photodiode](../part/photodiode)
 - [Polarizer film](../part/polarizer-film)
 - [Power transistor](../part/power-transistor)
 - [Radio](../part/radio)
@@ -119,6 +132,7 @@ Grouped by Good Type.
 - [Satellite dish](../part/satellite-dish)
 - [Screen](../part/screen)
 - [Semiconductor wafer](../part/semiconductor-wafer)
+- [Signal processing chip](../part/signal-processing-chip)
 - [Silicon ingot](../part/silicon-ingot)
 
 ### Instrument {#A-instrument}
@@ -148,16 +162,13 @@ Grouped by Good Type.
 ### Metallic {#A-metallic}
 
 - [Aluminum ingot](../part/aluminum-ingot)
-- [Aluminum scrap](../part/aluminum-scrap)
 - [Aluminum sheet](../part/aluminum-sheet)
 - [Copper pipe](../part/copper-pipe)
 - [Copper sheet](../part/copper-sheet)
 - [Iron ingot](../part/iron-ingot)
 - [Iron pipe](../part/iron-pipe)
-- [Iron scrap](../part/iron-scrap)
 - [Iron sheet](../part/iron-sheet)
 - [Steel ingot](../part/steel-ingot)
-- [Steel scrap](../part/steel-scrap)
 
 ### Robot {#A-robot}
 
@@ -183,7 +194,8 @@ Grouped by Good Type.
 
 - [Air duct](../part/air-duct)
 - [Airleak patch](../part/airleak-patch)
-- [Carbon dioxide pump](../part/carbon-dioxide-pump)
+- [Carbon dioxide large pump](../part/carbon-dioxide-large-pump)
+- [Carbon dioxide small pump](../part/carbon-dioxide-small-pump)
 - [Charcoal filter](../part/charcoal-filter)
 - [Coolant bottle](../part/coolant-bottle)
 - [Decontamination kit](../part/decontamination-kit)
@@ -207,8 +219,8 @@ Grouped by Good Type.
 - [Glass sheet](../part/glass-sheet)
 - [Hand brush](../part/hand-brush)
 - [Hand towel](../part/hand-towel)
+- [Heat Exchanger](../part/heat-exchanger)
 - [Heat pipe](../part/heat-pipe)
-- [Heat pump](../part/heat-pump)
 - [Liquid tubing](../part/liquid-tubing)
 - [Lubricant bottle](../part/lubricant-bottle)
 - [Mud pump](../part/mud-pump)
@@ -219,6 +231,7 @@ Grouped by Good Type.
 - [Plastic pipe](../part/plastic-pipe)
 - [Polyethylene HDPE sheet](../part/polyethylene-hdpe-sheet)
 - [Pressure washer](../part/pressure-washer)
+- [Pressure washer nozzle](../part/pressure-washer-nozzle)
 - [Pry bar](../part/pry-bar)
 - [Rope](../part/rope)
 - [Steel canister](../part/steel-canister)
@@ -253,5 +266,5 @@ Grouped by Good Type.
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

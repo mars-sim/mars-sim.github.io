@@ -23,22 +23,22 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|2|
 |[Motor 5 kW](/docs/definitions/part/motor-5-kw)|Part|1|
-|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|4|
-|[electrical wire](/docs/definitions/part/electrical-wire)|Part|2|
-|[steel wire](/docs/definitions/part/steel-wire)|Part|5|
-|[wire connector](/docs/definitions/part/wire-connector)|Part|2|
+|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|3|
+|[Steel wire](/docs/definitions/part/steel-wire)|Part|5|
+|[Wire connector](/docs/definitions/part/wire-connector)|Part|2|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[crane boom](/docs/definitions/part/crane-boom)|1|
+|[Crane boom](/docs/definitions/part/crane-boom)|1|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

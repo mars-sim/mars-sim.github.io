@@ -17,6 +17,9 @@ hide_summary: true
 |Type:|Chemical|
 |Form:|Solid|
  
+## Made by Manufacturing Process
+
+- [Make Sulphuric acid](/docs/definitions/process/make-sulphuric-acid)
 
 ## Used by Manufacturing Process
 
@@ -27,6 +30,6 @@ hide_summary: true
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

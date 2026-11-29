@@ -24,12 +24,15 @@ hide_summary: true
 
 ## Used by Manufacturing Process
 
+- [Manufacture servo rotor](/docs/definitions/process/manufacture-servo-rotor)
+- [Manufacture stepper rotor](/docs/definitions/process/manufacture-stepper-rotor)
 - [Manufacture loudspeaker](/docs/definitions/process/manufacture-loudspeaker)
+- [Manufacture headset](/docs/definitions/process/manufacture-headset)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

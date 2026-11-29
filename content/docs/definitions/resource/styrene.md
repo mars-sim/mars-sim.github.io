@@ -22,12 +22,11 @@ hide_summary: true
 
 - [Make satellite dish](/docs/definitions/process/make-satellite-dish)
 - [Make satellite dish with Polycarbonate resin](/docs/definitions/process/make-satellite-dish-with-polycarbonate-resin)
-- [Make radio antenna](/docs/definitions/process/make-radio-antenna)
-- [Make radio antenna with Polycarbonate resin](/docs/definitions/process/make-radio-antenna-with-polycarbonate-resin)
 - [Make gasket](/docs/definitions/process/make-gasket)
 - [Make timing belt](/docs/definitions/process/make-timing-belt)
 - [Make gas tubing](/docs/definitions/process/make-gas-tubing)
-- [Make airleak patch](/docs/definitions/process/make-airleak-patch)
+- [Make radio antenna](/docs/definitions/process/make-radio-antenna)
+- [Make radio antenna with Polycarbonate resin](/docs/definitions/process/make-radio-antenna-with-polycarbonate-resin)
 - [Make EVA antenna](/docs/definitions/process/make-eva-antenna)
 - [Make EVA antenna with Polycarbonate resin](/docs/definitions/process/make-eva-antenna-with-polycarbonate-resin)
 - [Make steering wheel with Styrene](/docs/definitions/process/make-steering-wheel-with-styrene)
@@ -35,32 +34,35 @@ hide_summary: true
 - [Manufacture vehicle chassis panel with Polycarbonate resin](/docs/definitions/process/manufacture-vehicle-chassis-panel-with-polycarbonate-resin)
 - [Manufacture drone chassis panel](/docs/definitions/process/manufacture-drone-chassis-panel)
 - [Manufacture drone chassis panel with Polycarbonate resin](/docs/definitions/process/manufacture-drone-chassis-panel-with-polycarbonate-resin)
+- [Manufacture servo rotor](/docs/definitions/process/manufacture-servo-rotor)
+- [Manufacture servo motor](/docs/definitions/process/manufacture-servo-motor)
+- [Manufacture stepper motor](/docs/definitions/process/manufacture-stepper-motor)
 - [Manufacture rover control panel](/docs/definitions/process/manufacture-rover-control-panel)
 - [Manufacture rover control panel with Polycarbonate resin](/docs/definitions/process/manufacture-rover-control-panel-with-polycarbonate-resin)
 - [Manufacture rover control panel with Polypropylene](/docs/definitions/process/manufacture-rover-control-panel-with-polypropylene)
 - [Manufacture utility vehicle control panel](/docs/definitions/process/manufacture-utility-vehicle-control-panel)
 - [Manufacture utility vehicle control panel with Polycarbonate resin](/docs/definitions/process/manufacture-utility-vehicle-control-panel-with-polycarbonate-resin)
 - [Manufacture utility vehicle control panel with Polypropylene](/docs/definitions/process/manufacture-utility-vehicle-control-panel-with-polypropylene)
+- [Manufacture small methanol fuel tank](/docs/definitions/process/manufacture-small-methanol-fuel-tank)
 - [Make electrical wire](/docs/definitions/process/make-electrical-wire)
-- [Make aluminum power cable](/docs/definitions/process/make-aluminum-power-cable)
+- [Make electrical wire with Aluminum](/docs/definitions/process/make-electrical-wire-with-aluminum)
+- [Make power cable](/docs/definitions/process/make-power-cable)
 - [Make wire connector](/docs/definitions/process/make-wire-connector)
-- [Make copper electrical wire](/docs/definitions/process/make-copper-electrical-wire)
-- [Make copper power cable](/docs/definitions/process/make-copper-power-cable)
-- [Make copper wire connector](/docs/definitions/process/make-copper-wire-connector)
 - [Fabricate wind turbine blade](/docs/definitions/process/fabricate-wind-turbine-blade)
 - [Fabricate wind turbine blade with Polycarbonate resin](/docs/definitions/process/fabricate-wind-turbine-blade-with-polycarbonate-resin)
 - [Fabricate wind turbine blade with Fiber Cloth](/docs/definitions/process/fabricate-wind-turbine-blade-with-fiber-cloth)
 - [Fabricate wind turbine blade with Glass](/docs/definitions/process/fabricate-wind-turbine-blade-with-glass)
 - [Fabricate wind turbine blade with Epoxy resin](/docs/definitions/process/fabricate-wind-turbine-blade-with-epoxy-resin)
+- [Make code wheel](/docs/definitions/process/make-code-wheel)
+- [Manufacture optical encoder](/docs/definitions/process/manufacture-optical-encoder)
 - [Manufacture insulation board with Styrene](/docs/definitions/process/manufacture-insulation-board-with-styrene)
-- [Make Power panel with Styrene](/docs/definitions/process/make-power-panel-with-styrene)
-- [Make Surge Protector with Styrene](/docs/definitions/process/make-surge-protector-with-styrene)
-- [Make Metal Oxide Varistor with Styrene](/docs/definitions/process/make-metal-oxide-varistor-with-styrene)
+- [Make power panel with Styrene](/docs/definitions/process/make-power-panel-with-styrene)
+- [Make surge protector with Styrene](/docs/definitions/process/make-surge-protector-with-styrene)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

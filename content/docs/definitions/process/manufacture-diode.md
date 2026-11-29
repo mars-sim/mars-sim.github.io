@@ -23,15 +23,15 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Aluminum](/docs/definitions/resource/aluminum)|Resource|0.1 kg|
-|[Calcium](/docs/definitions/resource/calcium)|Resource|0.05 kg|
+|[Aluminum](/docs/definitions/resource/aluminum)|Resource|0.05 kg|
+|[Calcium](/docs/definitions/resource/calcium)|Resource|0.03 kg|
 |[Carbon](/docs/definitions/resource/carbon)|Resource|0.05 kg|
-|[Copper](/docs/definitions/resource/copper)|Resource|0.2 kg|
-|[Epoxy resin](/docs/definitions/resource/epoxy-resin)|Resource|0.3 kg|
+|[Copper](/docs/definitions/resource/copper)|Resource|0.1 kg|
+|[Epoxy resin](/docs/definitions/resource/epoxy-resin)|Resource|0.2 kg|
 |[Iron powder](/docs/definitions/resource/iron-powder)|Resource|0.01 kg|
 |[Nickel](/docs/definitions/resource/nickel)|Resource|0.08 kg|
-|[Silica](/docs/definitions/resource/silica)|Resource|0.7 kg|
-|[Silicon](/docs/definitions/resource/silicon)|Resource|0.1 kg|
+|[Silica](/docs/definitions/resource/silica)|Resource|0.4 kg|
+|[Silicon](/docs/definitions/resource/silicon)|Resource|0.05 kg|
 |[Tin](/docs/definitions/resource/tin)|Resource|0.01 kg|
 |[Titanium](/docs/definitions/resource/titanium)|Resource|0.01 kg|
 |[Zinc](/docs/definitions/resource/zinc)|Resource|0.01 kg|
@@ -45,7 +45,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

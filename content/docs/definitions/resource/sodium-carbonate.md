@@ -24,15 +24,13 @@ Na2CO3, also called washing soda,&#10;&#9;&#9;soda ash and soda crystals, is the
 ## Used by Manufacturing Process
 
 - [Make cleaning agent with Sodium carbonate](/docs/definitions/process/make-cleaning-agent-with-sodium-carbonate)
-- [Make methane solid oxide fuel cells](/docs/definitions/process/make-methane-solid-oxide-fuel-cells)
-- [Make methane solid oxide fuel cells with Aluminum oxide](/docs/definitions/process/make-methane-solid-oxide-fuel-cells-with-aluminum-oxide)
-- [Make methanol fuel cells](/docs/definitions/process/make-methanol-fuel-cells)
-- [Make methanol fuel cells with Aluminum oxide](/docs/definitions/process/make-methanol-fuel-cells-with-aluminum-oxide)
+- [Manufacture methane solid oxide fuel cells](/docs/definitions/process/manufacture-methane-solid-oxide-fuel-cells)
+- [Manufacture methanol fuel cells](/docs/definitions/process/manufacture-methanol-fuel-cells)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

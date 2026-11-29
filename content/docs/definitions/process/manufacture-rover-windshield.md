@@ -26,7 +26,8 @@ hide_summary: true
 | Input      | Amount |
 |--------:|:------|
 |[Aerogel tile](/docs/definitions/part/aerogel-tile)|Part|8|
-|[Glass sheet](/docs/definitions/part/glass-sheet)|Part|2|
+|[Glass](/docs/definitions/resource/glass)|Resource|5.1 kg|
+|[Glass sheet](/docs/definitions/part/glass-sheet)|Part|1|
 
 ## Products
 
@@ -37,7 +38,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

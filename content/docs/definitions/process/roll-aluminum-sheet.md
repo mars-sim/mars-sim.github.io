@@ -14,9 +14,9 @@ hide_summary: true
 |Type:|Manufacture|
 |Skill Level:|1|
 |Tech Level:|1|
-|Process Time:|20.0 millisols|
+|Process Time:|50.0 millisols|
 |Tooling:|Metalwork|
-|Work Level:|50.0 millisols|
+|Work Level:|15.0 millisols|
 |Power Required:|0.4 kW/hr|
 
 ## Inputs
@@ -35,7 +35,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -13,7 +13,7 @@ The backpack is the most crucial part of the Portable Life-Support System (PLSS)
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|5.0 kg|
+|Mass:|6.0 kg|
 |Type:|EVA|
 
 ## Made by Manufacturing Process
@@ -29,7 +29,7 @@ The backpack is the most crucial part of the Portable Life-Support System (PLSS)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -22,8 +22,11 @@ N2 is an odorless gas
 
 - [Make Nitrites](/docs/definitions/process/make-nitrites)
 - [Make Nitrates](/docs/definitions/process/make-nitrates)
+- [Make Kapton tape](/docs/definitions/process/make-kapton-tape)
+- [Make Polyamide](/docs/definitions/process/make-polyamide)
 - [Make Nylon](/docs/definitions/process/make-nylon)
 - [Make Kevlar](/docs/definitions/process/make-kevlar)
+- [Produce Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/produce-acrylonitrile-butadiene-styrene--abs-)
 - [Produce polyurethane](/docs/definitions/process/produce-polyurethane)
 - [Produce polyurethane with Ethylene glycol](/docs/definitions/process/produce-polyurethane-with-ethylene-glycol)
 
@@ -31,6 +34,6 @@ N2 is an odorless gas
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

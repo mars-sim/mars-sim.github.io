@@ -38,13 +38,13 @@ Cook tomatoes. Then grind them with garlic, onions, vinegar, and spice.
 
 | Produce      | Amount |
 |--------:|:------|
-|[Ketchup](/docs/definitions/resource/ketchup)|5.0 kg|
+|[Ketchup](/docs/definitions/resource/ketchup)|5.619 kg|
 |[plastic bottle](/docs/definitions/part/plastic-bottle)|2|
 |[stove](/docs/definitions/part/stove)|1|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

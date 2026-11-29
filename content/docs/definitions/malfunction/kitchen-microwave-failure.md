@@ -32,7 +32,7 @@ hide_summary: true
 |[Microwave](/docs/definitions/part/microwave)|1|1.0|
 |[Power transistor](/docs/definitions/part/power-transistor)|1|3.0|
 |[Steel sheet](/docs/definitions/part/steel-sheet)|2|5.0|
-|[Transformer](/docs/definitions/part/transformer)|1|1.0|
+|[Transformer small](/docs/definitions/part/transformer-small)|1|1.0|
 |[Wire connector](/docs/definitions/part/wire-connector)|5|30.0|
 
 ## Impacts
@@ -46,5 +46,5 @@ hide_summary: true
 |---|---|
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

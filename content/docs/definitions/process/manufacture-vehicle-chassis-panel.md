@@ -23,7 +23,7 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Polyester resin](/docs/definitions/resource/polyester-resin)|Resource|5.0 kg|
+|[Polyester resin](/docs/definitions/resource/polyester-resin)|Resource|4.5 kg|
 |[fiberglass](/docs/definitions/part/fiberglass)|Part|5|
 |[polystyrene](/docs/definitions/resource/polystyrene)|Resource|5.0 kg|
 |[styrene](/docs/definitions/resource/styrene)|Resource|5.0 kg|
@@ -38,7 +38,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

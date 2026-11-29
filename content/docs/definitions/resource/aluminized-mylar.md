@@ -20,7 +20,6 @@ hide_summary: true
 ## Made by Manufacturing Process
 
 - [Roll aluminized mylar foil](/docs/definitions/process/roll-aluminized-mylar-foil)
-- [Roll aluminized mylar foil with Aluminum oxide](/docs/definitions/process/roll-aluminized-mylar-foil-with-aluminum-oxide)
 
 ## Used by Manufacturing Process
 
@@ -30,12 +29,12 @@ hide_summary: true
 - [Make EVA helmet](/docs/definitions/process/make-eva-helmet)
 - [Make EVA helmet with Kevlar](/docs/definitions/process/make-eva-helmet-with-kevlar)
 - [Make EVA helmet with Polypropylene](/docs/definitions/process/make-eva-helmet-with-polypropylene)
-- [Fabricate solar parabolic mirror](/docs/definitions/process/fabricate-solar-parabolic-mirror)
+- [Manufacture solar parabolic mirror](/docs/definitions/process/manufacture-solar-parabolic-mirror)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

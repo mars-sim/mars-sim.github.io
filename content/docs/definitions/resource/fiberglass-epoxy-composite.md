@@ -23,16 +23,16 @@ FR-4 is the standard substrate for virtually all rigid PCBs.
 
 ## Used by Manufacturing Process
 
-- [Manufacture microcontroller](/docs/definitions/process/manufacture-microcontroller)
+- [Fabricate microcontroller](/docs/definitions/process/fabricate-microcontroller)
 - [Manufacture radio](/docs/definitions/process/manufacture-radio)
 - [Manufacture loudspeaker](/docs/definitions/process/manufacture-loudspeaker)
+- [Manufacture headset](/docs/definitions/process/manufacture-headset)
 - [Manufacture logic board](/docs/definitions/process/manufacture-logic-board)
-- [Manufacture logic board with Aluminum oxide](/docs/definitions/process/manufacture-logic-board-with-aluminum-oxide)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

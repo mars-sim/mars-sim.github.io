@@ -18,11 +18,11 @@ hide_summary: true
 ## Inputs
 | Name      | Input Rate (kg/sol) | Minimum kg | Ambient |
 |--------:|:------|-----:|:----|
-|[Silica](/docs/definitions/resource/silica)|5.0|3.0E-4|false|
+|[Iron oxide](/docs/definitions/resource/iron-oxide)|2.5|1.0E-4|false|
 |[Gypsum](/docs/definitions/resource/gypsum)|5.0|3.0E-4|false|
+|[Silica](/docs/definitions/resource/silica)|5.0|3.0E-4|false|
 |[Aluminum oxide](/docs/definitions/resource/aluminum-oxide)|2.5|1.0E-4|false|
 |[Calcium carbonate](/docs/definitions/resource/calcium-carbonate)|5.0|3.0E-4|false|
-|[Iron oxide](/docs/definitions/resource/iron-oxide)|2.5|1.0E-4|false|
 |[Regolith](/docs/definitions/resource/regolith)|30.0|0.0015|false|
 
 Ambient inputs are consumed from the environment.
@@ -35,7 +35,7 @@ Ambient inputs are consumed from the environment.
 Waste outputs are released into the environment and do not need to be stored.
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

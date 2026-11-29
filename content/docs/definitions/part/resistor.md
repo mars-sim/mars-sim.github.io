@@ -19,21 +19,21 @@ a basic electrical component.
 ## Made by Manufacturing Process
 
 - [Manufacture resistor](/docs/definitions/process/manufacture-resistor)
-- [Manufacture resistor with Aluminum oxide](/docs/definitions/process/manufacture-resistor-with-aluminum-oxide)
 
 ## Used by Manufacturing Process
 
+- [Make Power supply](/docs/definitions/process/make-power-supply)
+- [Make Power supply with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/make-power-supply-with-acrylonitrile-butadiene-styrene--abs-)
 - [Manufacture radio](/docs/definitions/process/manufacture-radio)
 - [Manufacture loudspeaker](/docs/definitions/process/manufacture-loudspeaker)
+- [Manufacture headset](/docs/definitions/process/manufacture-headset)
 - [Manufacture logic board](/docs/definitions/process/manufacture-logic-board)
-- [Manufacture logic board with Aluminum oxide](/docs/definitions/process/manufacture-logic-board-with-aluminum-oxide)
 - [Manufacture plasma cutter](/docs/definitions/process/manufacture-plasma-cutter)
-- [Manufacture plasma cutter with Aluminum oxide](/docs/definitions/process/manufacture-plasma-cutter-with-aluminum-oxide)
 - [Manufacture data recorder](/docs/definitions/process/manufacture-data-recorder)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

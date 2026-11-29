@@ -28,7 +28,6 @@ Light yellow, silky protein Soybean fiber .
 - [Make EVA backpack with Soy fiber](/docs/definitions/process/make-eva-backpack-with-soy-fiber)
 - [Make work glove with Soy fiber](/docs/definitions/process/make-work-glove-with-soy-fiber)
 - [Make fiber cloth with Soy fiber](/docs/definitions/process/make-fiber-cloth-with-soy-fiber)
-- [Make biosensor with Soy fiber](/docs/definitions/process/make-biosensor-with-soy-fiber)
 
 
     
@@ -38,6 +37,6 @@ Light yellow, silky protein Soybean fiber .
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

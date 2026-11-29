@@ -24,7 +24,7 @@ hide_summary: true
 | Input      | Amount |
 |--------:|:------|
 |[Polyester fiber](/docs/definitions/resource/polyester-fiber)|Resource|0.4 kg|
-|[Polyester resin](/docs/definitions/resource/polyester-resin)|Resource|0.5 kg|
+|[Polyester resin](/docs/definitions/resource/polyester-resin)|Resource|0.3 kg|
 |[Polyurethane](/docs/definitions/resource/polyurethane)|Resource|0.3 kg|
 
 ## Products
@@ -32,11 +32,11 @@ hide_summary: true
 
 | Produce      | Amount |
 |--------:|:------|
-|[Garment](/docs/definitions/part/garment)|2|
+|[Garment](/docs/definitions/part/garment)|4|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

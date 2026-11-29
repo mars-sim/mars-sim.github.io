@@ -23,13 +23,13 @@ No Description
 
 ## Used by Manufacturing Process
 
-- [Do carbon monoxide iron reduction](/docs/definitions/process/do-carbon-monoxide-iron-reduction)
+- [Reduce iron oxide with carbon monoxide](/docs/definitions/process/reduce-iron-oxide-with-carbon-monoxide)
 - [Make steel ingot from iron oxide](/docs/definitions/process/make-steel-ingot-from-iron-oxide)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

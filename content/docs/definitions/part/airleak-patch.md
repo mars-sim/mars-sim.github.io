@@ -13,17 +13,18 @@ Plastic and adhesive patch for airleak.
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|0.2 kg|
+|Mass:|1.0 kg|
 |Type:|Utility|
 
 ## Made by Manufacturing Process
 
 - [Make airleak patch](/docs/definitions/process/make-airleak-patch)
+- [Make airleak patch with Bisphenol-a](/docs/definitions/process/make-airleak-patch-with-bisphenol-a)
 
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

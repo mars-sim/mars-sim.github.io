@@ -23,9 +23,9 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
+|[Iron ingot](/docs/definitions/part/iron-ingot)|Part|1|
 |[cmos sensor](/docs/definitions/part/cmos-sensor)|Part|2|
 |[electrical wire](/docs/definitions/part/electrical-wire)|Part|6|
-|[iron sheet](/docs/definitions/part/iron-sheet)|Part|1|
 |[microcontroller](/docs/definitions/part/microcontroller)|Part|1|
 
 ## Products
@@ -34,11 +34,11 @@ hide_summary: true
 | Produce      | Amount |
 |--------:|:------|
 |[Bot Head](/docs/definitions/part/bot-head)|1|
-|[iron scrap](/docs/definitions/part/iron-scrap)|6|
+|[Iron scrap](/docs/definitions/resource/iron-scrap)|6.41 kg|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

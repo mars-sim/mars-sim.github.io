@@ -23,18 +23,18 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[copper](/docs/definitions/resource/copper)|Resource|8.94 kg|
+|[Copper](/docs/definitions/resource/copper)|Resource|8.94 kg|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[copper sheet](/docs/definitions/part/copper-sheet)|1|
+|[Copper sheet](/docs/definitions/part/copper-sheet)|1|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

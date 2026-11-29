@@ -23,12 +23,12 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
+|[Copper wire](/docs/definitions/part/copper-wire)|Part|3|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|3|
 |[Polycarbonate resin](/docs/definitions/resource/polycarbonate-resin)|Resource|0.6 kg|
 |[Polypropylene](/docs/definitions/resource/polypropylene)|Resource|0.6 kg|
-|[Steel ingot](/docs/definitions/part/steel-ingot)|Part|2|
-|[copper wire](/docs/definitions/part/copper-wire)|Part|3|
+|[Steel ingot](/docs/definitions/part/steel-ingot)|Part|1|
 |[light emitting diode kit](/docs/definitions/part/light-emitting-diode-kit)|Part|6|
-|[power cable](/docs/definitions/part/power-cable)|Part|1|
 |[wire connector](/docs/definitions/part/wire-connector)|Part|3|
 
 ## Products
@@ -36,11 +36,12 @@ hide_summary: true
 
 | Produce      | Amount |
 |--------:|:------|
+|[Steel scrap](/docs/definitions/resource/steel-scrap)|1.855 kg|
 |[floodlight](/docs/definitions/part/floodlight)|3|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

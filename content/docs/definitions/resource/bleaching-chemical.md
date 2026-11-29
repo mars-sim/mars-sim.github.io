@@ -27,8 +27,8 @@ hide_summary: true
 - [Make paper, napkin and toilet tissue from pulp](/docs/definitions/process/make-paper--napkin-and-toilet-tissue-from-pulp)
 - [Make paper, napkin and toilet tissue from pulp (large batch)](/docs/definitions/process/make-paper--napkin-and-toilet-tissue-from-pulp--large-batch-)
 - [Make cleaning agent](/docs/definitions/process/make-cleaning-agent)
-- [Make cleaning agent with Perchlorate](/docs/definitions/process/make-cleaning-agent-with-perchlorate)
 - [Make cleaning agent with Ammonia](/docs/definitions/process/make-cleaning-agent-with-ammonia)
+- [Make cleaning agent with Perchlorate](/docs/definitions/process/make-cleaning-agent-with-perchlorate)
 - [Make cleaning agent with Potash lye](/docs/definitions/process/make-cleaning-agent-with-potash-lye)
 - [Make cleaning agent with Chlorine](/docs/definitions/process/make-cleaning-agent-with-chlorine)
 - [Make cleaning agent with Sodium carbonate](/docs/definitions/process/make-cleaning-agent-with-sodium-carbonate)
@@ -39,6 +39,6 @@ hide_summary: true
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

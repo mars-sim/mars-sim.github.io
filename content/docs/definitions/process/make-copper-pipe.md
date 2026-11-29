@@ -14,29 +14,29 @@ hide_summary: true
 |Type:|Manufacture|
 |Skill Level:|1|
 |Tech Level:|1|
-|Process Time:|20.0 millisols|
+|Process Time:|10.0 millisols|
 |Tooling:|Metalwork|
 |Work Level:|20.0 millisols|
-|Power Required:|0.5 kW/hr|
+|Power Required:|0.1 kW/hr|
 
 ## Inputs
 
 | Input      | Amount |
 |--------:|:------|
-|[calcium](/docs/definitions/resource/calcium)|Resource|0.6 kg|
-|[copper sheet](/docs/definitions/part/copper-sheet)|Part|1|
+|[Calcium](/docs/definitions/resource/calcium)|Resource|0.6 kg|
+|[Copper sheet](/docs/definitions/part/copper-sheet)|Part|1|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[copper](/docs/definitions/resource/copper)|0.9 kg|
-|[copper pipe](/docs/definitions/part/copper-pipe)|8|
+|[Copper](/docs/definitions/resource/copper)|1.438 kg|
+|[Copper pipe](/docs/definitions/part/copper-pipe)|8|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

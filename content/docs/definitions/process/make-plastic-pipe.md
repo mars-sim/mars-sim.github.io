@@ -23,7 +23,7 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Polyethylene](/docs/definitions/resource/polyethylene)|Resource|5.0 kg|
+|[Polyethylene](/docs/definitions/resource/polyethylene)|Resource|4.0 kg|
 
 ## Products
 
@@ -34,7 +34,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -29,7 +29,7 @@ hide_summary: true
 |[Motor 10 kW](/docs/definitions/part/motor-10-kw)|Part|2|
 |[Motor 5 kW](/docs/definitions/part/motor-5-kw)|Part|2|
 |[Oxygen pump](/docs/definitions/part/oxygen-pump)|Part|1|
-|[acetylene](/docs/definitions/resource/acetylene)|Resource|1.1 kg|
+|[acetylene](/docs/definitions/resource/acetylene)|Resource|0.5 kg|
 |[aluminum sheet](/docs/definitions/part/aluminum-sheet)|Part|5|
 |[battery module](/docs/definitions/part/battery-module)|Part|1|
 |[electrical wire](/docs/definitions/part/electrical-wire)|Part|10|
@@ -42,6 +42,7 @@ hide_summary: true
 |[plastic bottle](/docs/definitions/part/plastic-bottle)|Part|1|
 |[plastic pipe](/docs/definitions/part/plastic-pipe)|Part|2|
 |[polystyrene](/docs/definitions/resource/polystyrene)|Resource|5.0 kg|
+|[power supply](/docs/definitions/part/power-supply)|Part|1|
 |[radio antenna](/docs/definitions/part/radio-antenna)|Part|1|
 |[utility vehicle control panel](/docs/definitions/part/utility-vehicle-control-panel)|Part|1|
 |[vehicle chassis panel](/docs/definitions/part/vehicle-chassis-panel)|Part|3|
@@ -59,7 +60,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

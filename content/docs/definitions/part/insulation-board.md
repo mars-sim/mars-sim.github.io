@@ -20,7 +20,6 @@ Assume each tile is about 1m x 1m. 150 mm (6 inch) with density of 35 kg/m3. &#1
 
 - [Manufacture insulation board](/docs/definitions/process/manufacture-insulation-board)
 - [Manufacture insulation board with Styrene](/docs/definitions/process/manufacture-insulation-board-with-styrene)
-- [Manufacture insulation board with Aluminum oxide](/docs/definitions/process/manufacture-insulation-board-with-aluminum-oxide)
 
 ## Used by Manufacturing Process
 
@@ -29,11 +28,10 @@ Assume each tile is about 1m x 1m. 150 mm (6 inch) with density of 35 kg/m3. &#1
 - [Manufacture small methane fuel tank](/docs/definitions/process/manufacture-small-methane-fuel-tank)
 - [Manufacture large methanol fuel tank](/docs/definitions/process/manufacture-large-methanol-fuel-tank)
 - [Manufacture medium methanol fuel tank](/docs/definitions/process/manufacture-medium-methanol-fuel-tank)
-- [Manufacture small methanol fuel tank](/docs/definitions/process/manufacture-small-methanol-fuel-tank)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

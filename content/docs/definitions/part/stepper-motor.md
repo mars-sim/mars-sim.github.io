@@ -13,22 +13,24 @@ A 24 V precision motor provides precise positioning, &#10;&#9;&#9;such as 3D pri
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|1.0 kg|
+|Mass:|1.5 kg|
 |Type:|Electrical|
 
 ## Made by Manufacturing Process
 
-- [Manufacture Stepper Motor](/docs/definitions/process/manufacture-stepper-motor)
+- [Manufacture stepper motor](/docs/definitions/process/manufacture-stepper-motor)
 
 ## Used by Manufacturing Process
 
 - [Manufacture food blender](/docs/definitions/process/manufacture-food-blender)
+- [Manufacture food blender with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-food-blender-with-acrylonitrile-butadiene-styrene--abs-)
 - [Manufacture ventilation fan](/docs/definitions/process/manufacture-ventilation-fan)
+- [Manufacture ventilation fan with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-ventilation-fan-with-acrylonitrile-butadiene-styrene--abs-)
 - [Manufacture SLS 3D Printer](/docs/definitions/process/manufacture-sls-3d-printer)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

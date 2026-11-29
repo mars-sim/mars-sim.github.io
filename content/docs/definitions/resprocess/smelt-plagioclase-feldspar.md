@@ -26,17 +26,17 @@ Ambient inputs are consumed from the environment.
 | Name      | Output Rate (kg/sol) | Waste Output |
 |--------:|:------|-----:|:----|
 |[Silica](/docs/definitions/resource/silica)|22.4|false|
-|[Strontium](/docs/definitions/resource/strontium)|0.3|false|
+|[Sylvite](/docs/definitions/resource/sylvite)|1.0|false|
 |[Sodium oxide](/docs/definitions/resource/sodium-oxide)|4.2|false|
 |[Strontium carbonate](/docs/definitions/resource/strontium-carbonate)|0.3|false|
-|[Calcium](/docs/definitions/resource/calcium)|4.5|false|
-|[Sylvite](/docs/definitions/resource/sylvite)|1.0|false|
 |[Aluminum oxide](/docs/definitions/resource/aluminum-oxide)|17.3|false|
+|[Strontium](/docs/definitions/resource/strontium)|0.3|false|
+|[Calcium](/docs/definitions/resource/calcium)|4.5|false|
 
 Waste outputs are released into the environment and do not need to be stored.
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

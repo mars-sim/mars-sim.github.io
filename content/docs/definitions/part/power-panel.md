@@ -18,13 +18,13 @@ no description available.
 
 ## Made by Manufacturing Process
 
-- [Make Power panel](/docs/definitions/process/make-power-panel)
-- [Make Power panel with Styrene](/docs/definitions/process/make-power-panel-with-styrene)
+- [Make power panel](/docs/definitions/process/make-power-panel)
+- [Make power panel with Styrene](/docs/definitions/process/make-power-panel-with-styrene)
 
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -25,19 +25,19 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
+|[Potassium](/docs/definitions/resource/potassium)|Resource|1.955 kg|
 |[chlorine](/docs/definitions/resource/chlorine)|Resource|1.7725 kg|
-|[potassium](/docs/definitions/resource/potassium)|Resource|1.955 kg|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[sylvite](/docs/definitions/resource/sylvite)|3.7275 kg|
+|[Sylvite](/docs/definitions/resource/sylvite)|3.7275 kg|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

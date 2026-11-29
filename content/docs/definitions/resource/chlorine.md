@@ -24,12 +24,18 @@ No Description
 ## Used by Manufacturing Process
 
 - [Make cleaning agent with Chlorine](/docs/definitions/process/make-cleaning-agent-with-chlorine)
+- [Produce polyvinyl chloride resin](/docs/definitions/process/produce-polyvinyl-chloride-resin)
+- [Make power cable](/docs/definitions/process/make-power-cable)
 - [Prepare potassium chloride](/docs/definitions/process/prepare-potassium-chloride)
 
+
+## Made by Food Process
+
+- [Extract Minerals from Soybean Ash](/docs/definitions/food/extract-minerals-from-soybean-ash)
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

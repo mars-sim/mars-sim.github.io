@@ -44,7 +44,7 @@ Soybeans are first soaked in water for an extended period, and then steamed at h
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

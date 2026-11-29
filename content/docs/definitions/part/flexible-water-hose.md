@@ -20,10 +20,13 @@ Flexible water hose for channeling water to clean parts, vehicles, buildings, et
 
 - [Manufacture flexible water hose](/docs/definitions/process/manufacture-flexible-water-hose)
 
+## Used by Manufacturing Process
+
+- [Make pressure washer](/docs/definitions/process/make-pressure-washer)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

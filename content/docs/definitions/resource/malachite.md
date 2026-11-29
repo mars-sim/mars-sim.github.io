@@ -23,6 +23,6 @@ A copper carbonate hydroxide mineral Cu2CO3(OH)2.&#10;&#9; This opaque, green ba
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

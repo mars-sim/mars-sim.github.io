@@ -26,17 +26,17 @@ Ambient inputs are consumed from the environment.
 ## Outputs
 | Name      | Output Rate (kg/sol) | Waste Output |
 |--------:|:------|-----:|:----|
+|[Iron oxide](/docs/definitions/resource/iron-oxide)|18.0|false|
+|[Titanium](/docs/definitions/resource/titanium)|2.0|false|
 |[Oxygen](/docs/definitions/resource/oxygen)|2.0|false|
 |[Carbon dioxide](/docs/definitions/resource/carbon-dioxide)|0.5|false|
-|[Titanium](/docs/definitions/resource/titanium)|2.0|false|
 |[Nickel](/docs/definitions/resource/nickel)|2.0|false|
 |[Iron powder](/docs/definitions/resource/iron-powder)|1.0|false|
-|[Iron oxide](/docs/definitions/resource/iron-oxide)|18.0|false|
 
 Waste outputs are released into the environment and do not need to be stored.
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

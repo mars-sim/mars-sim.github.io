@@ -24,17 +24,12 @@ no description available.
 
 - [Make satellite dish](/docs/definitions/process/make-satellite-dish)
 - [Make satellite dish with Polycarbonate resin](/docs/definitions/process/make-satellite-dish-with-polycarbonate-resin)
-- [Make radio antenna](/docs/definitions/process/make-radio-antenna)
-- [Make radio antenna with Polycarbonate resin](/docs/definitions/process/make-radio-antenna-with-polycarbonate-resin)
 - [Weave fiberglass cloth](/docs/definitions/process/weave-fiberglass-cloth)
 - [Make EVA pad](/docs/definitions/process/make-eva-pad)
 - [Make EVA pad with Soy fiber](/docs/definitions/process/make-eva-pad-with-soy-fiber)
 - [Make EVA pad with Polyester fiber](/docs/definitions/process/make-eva-pad-with-polyester-fiber)
-- [Make EVA antenna](/docs/definitions/process/make-eva-antenna)
-- [Make EVA antenna with Polycarbonate resin](/docs/definitions/process/make-eva-antenna-with-polycarbonate-resin)
-- [Make work glove](/docs/definitions/process/make-work-glove)
-- [Make work glove with Polyester Fiber](/docs/definitions/process/make-work-glove-with-polyester-fiber)
-- [Make work glove with Soy fiber](/docs/definitions/process/make-work-glove-with-soy-fiber)
+- [Make radio antenna](/docs/definitions/process/make-radio-antenna)
+- [Make radio antenna with Polycarbonate resin](/docs/definitions/process/make-radio-antenna-with-polycarbonate-resin)
 - [Manufacture vehicle chassis panel](/docs/definitions/process/manufacture-vehicle-chassis-panel)
 - [Manufacture vehicle chassis panel with Polycarbonate resin](/docs/definitions/process/manufacture-vehicle-chassis-panel-with-polycarbonate-resin)
 - [Manufacture drone chassis panel](/docs/definitions/process/manufacture-drone-chassis-panel)
@@ -52,10 +47,11 @@ no description available.
 - [Fabricate wind turbine blade with Epoxy resin](/docs/definitions/process/fabricate-wind-turbine-blade-with-epoxy-resin)
 - [Fabricate solar panel](/docs/definitions/process/fabricate-solar-panel)
 - [Manufacture SLS 3D Printer](/docs/definitions/process/manufacture-sls-3d-printer)
+- [Manufacture pathogen filter](/docs/definitions/process/manufacture-pathogen-filter)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

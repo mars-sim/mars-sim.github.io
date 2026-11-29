@@ -30,7 +30,7 @@ hide_summary: true
 |[Kevlar](/docs/definitions/resource/kevlar)|Resource|5.0 kg|
 |[Polyethylene](/docs/definitions/resource/polyethylene)|Resource|15.0 kg|
 |[Steel sheet](/docs/definitions/part/steel-sheet)|Part|6|
-|[acetylene](/docs/definitions/resource/acetylene)|Resource|0.1 kg|
+|[acetylene](/docs/definitions/resource/acetylene)|Resource|0.15 kg|
 |[gasket](/docs/definitions/part/gasket)|Part|1|
 |[plastic bottle](/docs/definitions/part/plastic-bottle)|Part|1|
 |[valve](/docs/definitions/part/valve)|Part|1|
@@ -40,11 +40,12 @@ hide_summary: true
 
 | Produce      | Amount |
 |--------:|:------|
+|[Steel scrap](/docs/definitions/resource/steel-scrap)|1.0 kg|
 |[fuel tank medium methane](/docs/definitions/part/fuel-tank-medium-methane)|1|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

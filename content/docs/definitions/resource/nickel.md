@@ -25,31 +25,25 @@ hide_summary: true
 
 - [Manufacture pry bar](/docs/definitions/process/manufacture-pry-bar)
 - [Do steel ingot nickel alloying](/docs/definitions/process/do-steel-ingot-nickel-alloying)
+- [Make brass alloy](/docs/definitions/process/make-brass-alloy)
 - [Manufacture battery module](/docs/definitions/process/manufacture-battery-module)
 - [Manufacture battery module with Polypropylene](/docs/definitions/process/manufacture-battery-module-with-polypropylene)
 - [Manufacture EVA battery](/docs/definitions/process/manufacture-eva-battery)
 - [Manufacture EVA battery with Polypropylene](/docs/definitions/process/manufacture-eva-battery-with-polypropylene)
-- [Manufacture memory module](/docs/definitions/process/manufacture-memory-module)
-- [Manufacture microcontroller](/docs/definitions/process/manufacture-microcontroller)
+- [Fabricate memory module](/docs/definitions/process/fabricate-memory-module)
+- [Fabricate microcontroller](/docs/definitions/process/fabricate-microcontroller)
 - [Make ceramic electrolyte](/docs/definitions/process/make-ceramic-electrolyte)
-- [Make ceramic electrolyte with Aluminum oxide](/docs/definitions/process/make-ceramic-electrolyte-with-aluminum-oxide)
-- [Make methane solid oxide fuel cells](/docs/definitions/process/make-methane-solid-oxide-fuel-cells)
-- [Make methane solid oxide fuel cells with Aluminum oxide](/docs/definitions/process/make-methane-solid-oxide-fuel-cells-with-aluminum-oxide)
-- [Make methanol fuel cells](/docs/definitions/process/make-methanol-fuel-cells)
-- [Make methanol fuel cells with Aluminum oxide](/docs/definitions/process/make-methanol-fuel-cells-with-aluminum-oxide)
+- [Manufacture methane solid oxide fuel cells](/docs/definitions/process/manufacture-methane-solid-oxide-fuel-cells)
+- [Manufacture methanol fuel cells](/docs/definitions/process/manufacture-methanol-fuel-cells)
 - [Manufacture resistor](/docs/definitions/process/manufacture-resistor)
-- [Manufacture resistor with Aluminum oxide](/docs/definitions/process/manufacture-resistor-with-aluminum-oxide)
 - [Manufacture capacitor](/docs/definitions/process/manufacture-capacitor)
-- [Manufacture capacitor with Aluminum oxide](/docs/definitions/process/manufacture-capacitor-with-aluminum-oxide)
 - [Manufacture diode](/docs/definitions/process/manufacture-diode)
-- [Manufacture diode with Aluminum oxide](/docs/definitions/process/manufacture-diode-with-aluminum-oxide)
 - [Manufacture power transistor](/docs/definitions/process/manufacture-power-transistor)
-- [Manufacture power transistor with Aluminum oxide](/docs/definitions/process/manufacture-power-transistor-with-aluminum-oxide)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

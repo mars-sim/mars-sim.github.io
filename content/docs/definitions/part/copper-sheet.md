@@ -22,14 +22,13 @@ A density of 8.94 g/cm3. 1m x 1m x 1mm sheet of copper
 
 ## Used by Manufacturing Process
 
-- [Draw copper wire](/docs/definitions/process/draw-copper-wire)
 - [Make copper pipe](/docs/definitions/process/make-copper-pipe)
-- [Roll heat pipe from copper sheet](/docs/definitions/process/roll-heat-pipe-from-copper-sheet)
-- [Make heat pump](/docs/definitions/process/make-heat-pump)
+- [Draw copper wire](/docs/definitions/process/draw-copper-wire)
+- [Make heat exchanger](/docs/definitions/process/make-heat-exchanger)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

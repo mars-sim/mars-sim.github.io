@@ -13,17 +13,20 @@ The medium methanol reformer with heat exchanger is the dominant mass contributo
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|60.0 kg|
+|Mass:|47.976 kg|
 |Type:|Electrical|
 
+## Made by Manufacturing Process
+
+- [Manufacture Methanol reformer medium](/docs/definitions/process/manufacture-methanol-reformer-medium)
 
 ## Used by Manufacturing Process
 
-- [Make medium methanol fuel cell stack](/docs/definitions/process/make-medium-methanol-fuel-cell-stack)
+- [Manufacture medium methanol fuel cell stack](/docs/definitions/process/manufacture-medium-methanol-fuel-cell-stack)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -14,16 +14,16 @@ hide_summary: true
 |Type:|Manufacture|
 |Skill Level:|2|
 |Tech Level:|3|
-|Process Time:|1000.0 millisols|
-|Tooling:|3D Printer|
+|Process Time:|600.0 millisols|
+|Tooling:|Chemical|
 |Work Level:|50.0 millisols|
-|Power Required:|0.5 kW/hr|
+|Power Required:|1.5 kW/hr|
 
 ## Inputs
 
 | Input      | Amount |
 |--------:|:------|
-|[Silicon](/docs/definitions/resource/silicon)|Resource|20.0 kg|
+|[Silicon](/docs/definitions/resource/silicon)|Resource|4.0 kg|
 
 ## Products
 
@@ -31,11 +31,10 @@ hide_summary: true
 | Produce      | Amount |
 |--------:|:------|
 |[Quartz](/docs/definitions/resource/quartz)|4.0 kg|
-|[Silicon](/docs/definitions/resource/silicon)|16.0 kg|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

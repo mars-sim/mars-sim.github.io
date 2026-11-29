@@ -33,7 +33,6 @@ hide_summary: true
 |[CMOS sensor](/docs/definitions/part/cmos-sensor)|6|
 |[Gas tubing](/docs/definitions/part/gas-tubing)|5|
 |[Motor 30 kW](/docs/definitions/part/motor-30-kw)|3|
-|[aluminum scrap](/docs/definitions/part/aluminum-scrap)|7|
 |[battery module](/docs/definitions/part/battery-module)|2|
 |[electrical wire](/docs/definitions/part/electrical-wire)|20|
 |[fuel pump](/docs/definitions/part/fuel-pump)|2|
@@ -53,7 +52,6 @@ hide_summary: true
 |[rover windshield](/docs/definitions/part/rover-windshield)|1|
 |[satellite dish](/docs/definitions/part/satellite-dish)|1|
 |[steel pipe](/docs/definitions/part/steel-pipe)|2|
-|[steel scrap](/docs/definitions/part/steel-scrap)|4|
 |[vehicle chassis panel](/docs/definitions/part/vehicle-chassis-panel)|10|
 |[vehicle frame large](/docs/definitions/part/vehicle-frame-large)|1|
 |[water tank](/docs/definitions/part/water-tank)|2|
@@ -63,7 +61,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

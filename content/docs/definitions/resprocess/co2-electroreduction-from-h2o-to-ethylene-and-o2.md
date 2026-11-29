@@ -18,10 +18,10 @@ hide_summary: true
 ## Inputs
 | Name      | Input Rate (kg/sol) | Minimum kg | Ambient |
 |--------:|:------|-----:|:----|
-|[Potash lye](/docs/definitions/resource/potash-lye)|0.04|0.0|false|
 |[Water](/docs/definitions/resource/water)|144.0|0.0072|false|
-|[Carbon dioxide](/docs/definitions/resource/carbon-dioxide)|352.0|0.0|true|
 |[Copper](/docs/definitions/resource/copper)|0.04|0.0|false|
+|[Potash lye](/docs/definitions/resource/potash-lye)|0.04|0.0|false|
+|[Carbon dioxide](/docs/definitions/resource/carbon-dioxide)|352.0|0.0|true|
 
 Ambient inputs are consumed from the environment.
 
@@ -34,7 +34,7 @@ Ambient inputs are consumed from the environment.
 Waste outputs are released into the environment and do not need to be stored.
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

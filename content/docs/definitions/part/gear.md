@@ -18,16 +18,16 @@ A gear represents a myriad of industrial grade gears &#10;&#9;&#9;&#9;for use in
 
 ## Made by Manufacturing Process
 
-- [Make Gears](/docs/definitions/process/make-gears)
+- [Make alloy gears](/docs/definitions/process/make-alloy-gears)
 
 ## Used by Manufacturing Process
 
 - [Manufacture Gearbox](/docs/definitions/process/manufacture-gearbox)
-- [Manufacture Actuator](/docs/definitions/process/manufacture-actuator)
+- [Manufacture actuator](/docs/definitions/process/manufacture-actuator)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

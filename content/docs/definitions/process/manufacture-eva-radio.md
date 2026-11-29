@@ -23,19 +23,18 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[loudspeaker](/docs/definitions/part/loudspeaker)|Part|1|
-|[radio](/docs/definitions/part/radio)|Part|1|
+|[radio](/docs/definitions/part/radio)|Part|2|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[Eva radio](/docs/definitions/part/eva-radio)|2|
+|[EVA radio](/docs/definitions/part/eva-radio)|2|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

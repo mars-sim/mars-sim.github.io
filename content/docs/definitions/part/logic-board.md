@@ -13,43 +13,45 @@ a printed circuit board (PCB) that&#10;&#9;&#9;mechanically supports and electri
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|0.1 kg|
+|Mass:|0.104 kg|
 |Type:|Electronic|
 
 ## Made by Manufacturing Process
 
 - [Manufacture logic board](/docs/definitions/process/manufacture-logic-board)
-- [Manufacture logic board with Aluminum oxide](/docs/definitions/process/manufacture-logic-board-with-aluminum-oxide)
 
 ## Used by Manufacturing Process
 
+- [Make EVA backpack](/docs/definitions/process/make-eva-backpack)
+- [Make EVA backpack with Polypropylene](/docs/definitions/process/make-eva-backpack-with-polypropylene)
+- [Make EVA backpack with Soy fiber](/docs/definitions/process/make-eva-backpack-with-soy-fiber)
+- [Make EVA backpack with Polyester fiber](/docs/definitions/process/make-eva-backpack-with-polyester-fiber)
 - [Manufacture Gearbox](/docs/definitions/process/manufacture-gearbox)
-- [Manufacture Actuator](/docs/definitions/process/manufacture-actuator)
-- [Manufacture Servo Motor](/docs/definitions/process/manufacture-servo-motor)
-- [Manufacture Stepper Motor](/docs/definitions/process/manufacture-stepper-motor)
+- [Manufacture actuator](/docs/definitions/process/manufacture-actuator)
+- [Manufacture servo motor](/docs/definitions/process/manufacture-servo-motor)
+- [Manufacture stepper motor](/docs/definitions/process/manufacture-stepper-motor)
 - [Fabricate solar panel](/docs/definitions/process/fabricate-solar-panel)
 - [Manufacture battery module](/docs/definitions/process/manufacture-battery-module)
 - [Manufacture battery module with Polypropylene](/docs/definitions/process/manufacture-battery-module-with-polypropylene)
 - [Manufacture EVA battery](/docs/definitions/process/manufacture-eva-battery)
 - [Manufacture EVA battery with Polypropylene](/docs/definitions/process/manufacture-eva-battery-with-polypropylene)
+- [Make Power supply](/docs/definitions/process/make-power-supply)
+- [Make Power supply with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/make-power-supply-with-acrylonitrile-butadiene-styrene--abs-)
 - [Manufacture microwave](/docs/definitions/process/manufacture-microwave)
 - [Manufacture autoclave](/docs/definitions/process/manufacture-autoclave)
 - [Manufacture navigation circuit board](/docs/definitions/process/manufacture-navigation-circuit-board)
 - [Manufacture communications circuit board](/docs/definitions/process/manufacture-communications-circuit-board)
-- [Make biosensor](/docs/definitions/process/make-biosensor)
-- [Make biosensor with Soy fiber](/docs/definitions/process/make-biosensor-with-soy-fiber)
-- [Make biosensor with Polyester fiber](/docs/definitions/process/make-biosensor-with-polyester-fiber)
 - [Manufacture radio](/docs/definitions/process/manufacture-radio)
 - [Make light emitting diode kit](/docs/definitions/process/make-light-emitting-diode-kit)
 - [Manufacture SLS 3D Printer](/docs/definitions/process/manufacture-sls-3d-printer)
-- [Make methane fuel cell stack](/docs/definitions/process/make-methane-fuel-cell-stack)
-- [Make large methanol fuel cell stack](/docs/definitions/process/make-large-methanol-fuel-cell-stack)
-- [Make medium methanol fuel cell stack](/docs/definitions/process/make-medium-methanol-fuel-cell-stack)
+- [Manufacture methane fuel cell stack](/docs/definitions/process/manufacture-methane-fuel-cell-stack)
+- [Manufacture large methanol fuel cell stack](/docs/definitions/process/manufacture-large-methanol-fuel-cell-stack)
+- [Manufacture medium methanol fuel cell stack](/docs/definitions/process/manufacture-medium-methanol-fuel-cell-stack)
 - [Manufacture data recorder](/docs/definitions/process/manufacture-data-recorder)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

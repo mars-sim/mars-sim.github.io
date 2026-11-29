@@ -18,8 +18,8 @@ hide_summary: true
 ## Inputs
 | Name      | Input Rate (kg/sol) | Minimum kg | Ambient |
 |--------:|:------|-----:|:----|
-|[Silica](/docs/definitions/resource/silica)|45.0|0.0023|false|
 |[Sodium carbonate](/docs/definitions/resource/sodium-carbonate)|1.0|1.0E-4|false|
+|[Silica](/docs/definitions/resource/silica)|45.0|0.0023|false|
 |[Calcium carbonate](/docs/definitions/resource/calcium-carbonate)|1.0|1.0E-4|false|
 
 Ambient inputs are consumed from the environment.
@@ -32,7 +32,7 @@ Ambient inputs are consumed from the environment.
 Waste outputs are released into the environment and do not need to be stored.
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

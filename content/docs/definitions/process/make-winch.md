@@ -24,7 +24,7 @@ hide_summary: true
 | Input      | Amount |
 |--------:|:------|
 |[Steel sheet](/docs/definitions/part/steel-sheet)|Part|3|
-|[acetylene](/docs/definitions/resource/acetylene)|Resource|0.5 kg|
+|[acetylene](/docs/definitions/resource/acetylene)|Resource|0.05 kg|
 |[magnesium](/docs/definitions/resource/magnesium)|Resource|0.5 kg|
 |[rover wheel](/docs/definitions/part/rover-wheel)|Part|2|
 |[steel cable](/docs/definitions/part/steel-cable)|Part|4|
@@ -39,7 +39,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

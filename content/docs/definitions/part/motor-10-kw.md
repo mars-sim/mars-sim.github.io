@@ -13,22 +13,25 @@ An induction motor with 10 kW power output for LUV and drones.
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|10.0 kg|
+|Mass:|30.0 kg|
 |Type:|Vehicle|
 
 ## Made by Manufacturing Process
 
 - [Manufacture 10 kW Motor](/docs/definitions/process/manufacture-10-kw-motor)
+- [Manufacture 10 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-10-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 10 kW Motor with Polyester resin](/docs/definitions/process/manufacture-10-kw-motor-with-polyester-resin)
 
 ## Used by Manufacturing Process
 
+- [Assemble drilling rig](/docs/definitions/process/assemble-drilling-rig)
 - [Assemble Passenger Drone](/docs/definitions/process/assemble-passenger-drone)
 - [Assemble Cargo Drone](/docs/definitions/process/assemble-cargo-drone)
 - [Assemble LUV](/docs/definitions/process/assemble-luv)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

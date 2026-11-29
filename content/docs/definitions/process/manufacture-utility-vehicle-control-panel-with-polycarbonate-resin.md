@@ -23,11 +23,11 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Polycarbonate resin](/docs/definitions/resource/polycarbonate-resin)|Resource|2.0 kg|
+|[Polycarbonate resin](/docs/definitions/resource/polycarbonate-resin)|Resource|1.897 kg|
 |[Polyethylene](/docs/definitions/resource/polyethylene)|Resource|0.5 kg|
 |[communications circuit board](/docs/definitions/part/communications-circuit-board)|Part|1|
 |[electrical wire](/docs/definitions/part/electrical-wire)|Part|2|
-|[fiberglass](/docs/definitions/part/fiberglass)|Part|5|
+|[fiberglass](/docs/definitions/part/fiberglass)|Part|4|
 |[navigation circuit board](/docs/definitions/part/navigation-circuit-board)|Part|1|
 |[plastic bottle](/docs/definitions/part/plastic-bottle)|Part|1|
 |[polystyrene](/docs/definitions/resource/polystyrene)|Resource|1.0 kg|
@@ -43,7 +43,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -23,10 +23,10 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
+|[Aluminum ingot](/docs/definitions/part/aluminum-ingot)|Part|1|
 |[Fiberglass cloth](/docs/definitions/part/fiberglass-cloth)|Part|1|
 |[Polyurethane](/docs/definitions/resource/polyurethane)|Resource|0.1 kg|
 |[Soy fiber](/docs/definitions/resource/soy-fiber)|Resource|0.4 kg|
-|[Steel ingot](/docs/definitions/part/steel-ingot)|Part|1|
 |[Thermoplastic elastomer](/docs/definitions/resource/thermoplastic-elastomer)|Resource|0.1 kg|
 
 ## Products
@@ -34,11 +34,12 @@ hide_summary: true
 
 | Produce      | Amount |
 |--------:|:------|
+|[Aluminum scrap](/docs/definitions/resource/aluminum-scrap)|1.7 kg|
 |[EVA boot](/docs/definitions/part/eva-boot)|2|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

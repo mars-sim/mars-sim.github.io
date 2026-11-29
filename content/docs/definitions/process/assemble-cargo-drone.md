@@ -28,7 +28,7 @@ hide_summary: true
 |[Motor 10 kW](/docs/definitions/part/motor-10-kw)|Part|4|
 |[Optical lens](/docs/definitions/part/optical-lens)|Part|2|
 |[Oxygen pump](/docs/definitions/part/oxygen-pump)|Part|1|
-|[acetylene](/docs/definitions/resource/acetylene)|Resource|2.0 kg|
+|[acetylene](/docs/definitions/resource/acetylene)|Resource|0.6 kg|
 |[aluminum sheet](/docs/definitions/part/aluminum-sheet)|Part|3|
 |[battery module](/docs/definitions/part/battery-module)|Part|1|
 |[communications circuit board](/docs/definitions/part/communications-circuit-board)|Part|1|
@@ -41,6 +41,7 @@ hide_summary: true
 |[navigation circuit board](/docs/definitions/part/navigation-circuit-board)|Part|1|
 |[optical cable](/docs/definitions/part/optical-cable)|Part|2|
 |[plastic pipe](/docs/definitions/part/plastic-pipe)|Part|1|
+|[power supply](/docs/definitions/part/power-supply)|Part|1|
 |[propeller](/docs/definitions/part/propeller)|Part|4|
 |[radio antenna](/docs/definitions/part/radio-antenna)|Part|1|
 |[vehicle frame small](/docs/definitions/part/vehicle-frame-small)|Part|1|
@@ -56,7 +57,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

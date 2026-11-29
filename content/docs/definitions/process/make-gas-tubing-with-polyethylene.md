@@ -14,16 +14,16 @@ hide_summary: true
 |Type:|Manufacture|
 |Skill Level:|2|
 |Tech Level:|2|
-|Process Time:|75.0 millisols|
+|Process Time:|25.0 millisols|
 |Tooling:|Chemical|
-|Work Level:|50.0 millisols|
-|Power Required:|0.05 kW/hr|
+|Work Level:|5.0 millisols|
+|Power Required:|0.1 kW/hr|
 
 ## Inputs
 
 | Input      | Amount |
 |--------:|:------|
-|[polyethylene](/docs/definitions/resource/polyethylene)|Resource|1.0 kg|
+|[polyethylene](/docs/definitions/resource/polyethylene)|Resource|0.5 kg|
 
 ## Products
 
@@ -34,7 +34,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

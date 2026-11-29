@@ -25,14 +25,14 @@ Ambient inputs are consumed from the environment.
 ## Outputs
 | Name      | Output Rate (kg/sol) | Waste Output |
 |--------:|:------|-----:|:----|
-|[Sulfur](/docs/definitions/resource/sulfur)|17.5|false|
 |[Copper](/docs/definitions/resource/copper)|17.3|false|
 |[Iron powder](/docs/definitions/resource/iron-powder)|15.2|false|
+|[Sulfur](/docs/definitions/resource/sulfur)|17.5|false|
 
 Waste outputs are released into the environment and do not need to be stored.
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

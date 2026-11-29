@@ -26,7 +26,6 @@ hide_summary: true
 ### Parts
 |Part|Number|Default Probability|
 |---|---|---|
-|[Carbon dioxide pump](/docs/definitions/part/carbon-dioxide-pump)|3|5.0|
 |[Electrical wire](/docs/definitions/part/electrical-wire)|3|20.0|
 |[Fiberglass cloth](/docs/definitions/part/fiberglass-cloth)|3|5.0|
 |[Gas tubing](/docs/definitions/part/gas-tubing)|10|10.0|
@@ -50,5 +49,5 @@ hide_summary: true
 |---|---|
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

@@ -23,23 +23,23 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|3|
-|[electrical wire](/docs/definitions/part/electrical-wire)|Part|5|
-|[pathogen filter](/docs/definitions/part/pathogen-filter)|Part|1|
-|[steel pipe](/docs/definitions/part/steel-pipe)|Part|6|
-|[transformer](/docs/definitions/part/transformer)|Part|1|
-|[wire connector](/docs/definitions/part/wire-connector)|Part|5|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|5|
+|[Pathogen filter](/docs/definitions/part/pathogen-filter)|Part|1|
+|[Steel pipe](/docs/definitions/part/steel-pipe)|Part|1|
+|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|1|
+|[Transformer small](/docs/definitions/part/transformer-small)|Part|1|
+|[Wire connector](/docs/definitions/part/wire-connector)|Part|5|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[electrostatic precipitator](/docs/definitions/part/electrostatic-precipitator)|1|
+|[Electrostatic precipitator](/docs/definitions/part/electrostatic-precipitator)|1|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

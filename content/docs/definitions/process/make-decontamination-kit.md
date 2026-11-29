@@ -24,7 +24,7 @@ hide_summary: true
 | Input      | Amount |
 |--------:|:------|
 |[Polyethylene HDPE sheet](/docs/definitions/part/polyethylene-hdpe-sheet)|Part|1|
-|[activated charcoal](/docs/definitions/resource/activated-charcoal)|Resource|3.0 kg|
+|[activated charcoal](/docs/definitions/resource/activated-charcoal)|Resource|2.62 kg|
 |[calcium carbonate](/docs/definitions/resource/calcium-carbonate)|Resource|0.1 kg|
 
 ## Products
@@ -36,7 +36,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

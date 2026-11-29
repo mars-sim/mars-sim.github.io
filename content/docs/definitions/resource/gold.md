@@ -23,13 +23,13 @@ An element.
 
 ## Used by Manufacturing Process
 
-- [Manufacture memory module](/docs/definitions/process/manufacture-memory-module)
-- [Manufacture microcontroller](/docs/definitions/process/manufacture-microcontroller)
+- [Fabricate memory module](/docs/definitions/process/fabricate-memory-module)
+- [Fabricate microcontroller](/docs/definitions/process/fabricate-microcontroller)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

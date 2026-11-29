@@ -18,7 +18,7 @@ The Explorer Rover is the only rover that has both a lab and a sick bay bed. &#1
 |Base Speed:|35.0 kmph|
 |Crew Size:|4|
 |Cargo Capacity:|2000.0 kg|
-|Empty Mass:|1034.04 kg|
+|Empty Mass:|1261.756 kg|
 |Width:|3.5|
 |Length:|8.0|
 |Base Range:|1286.68 km|
@@ -36,11 +36,11 @@ Total storage: 2000.0 kg
 
 | Resource      | Amount |
 |--------:|:------|
-|[Water](/docs/definitions/resource/water)|200.0|
+|[Water](/docs/definitions/resource/water)|120.0|
 |[Food](/docs/definitions/resource/food)|70.0|
-|[Oxygen](/docs/definitions/resource/oxygen)|180.0|
-|[Black water](/docs/definitions/resource/black-water)|5.0|
+|[Oxygen](/docs/definitions/resource/oxygen)|210.0|
 |[Carbon dioxide](/docs/definitions/resource/carbon-dioxide)|10.0|
+|[Black water](/docs/definitions/resource/black-water)|5.0|
 |[Grey water](/docs/definitions/resource/grey-water)|20.0|
 |[Nitrogen](/docs/definitions/resource/nitrogen)|1.0|
 |[Methanol](/docs/definitions/resource/methanol)|120.0|
@@ -49,5 +49,5 @@ Total storage: 2000.0 kg
 |[Solid waste](/docs/definitions/resource/solid-waste)|20.0|
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

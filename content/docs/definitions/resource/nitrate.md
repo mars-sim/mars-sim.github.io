@@ -35,13 +35,13 @@ hide_summary: true
 - [Make crop fertilizers with Chromium](/docs/definitions/process/make-crop-fertilizers-with-chromium)
 - [Make crop fertilizers with Copper](/docs/definitions/process/make-crop-fertilizers-with-copper)
 - [Make crop fertilizers with Sandstone](/docs/definitions/process/make-crop-fertilizers-with-sandstone)
-- [Make crop fertilizers with Food](/docs/definitions/process/make-crop-fertilizers-with-food)
 - [Make crop fertilizers with Manganese](/docs/definitions/process/make-crop-fertilizers-with-manganese)
+- [Make crop fertilizers with Food](/docs/definitions/process/make-crop-fertilizers-with-food)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

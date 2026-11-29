@@ -16,9 +16,9 @@ hide_summary: true
 |Type:|Manufacture|
 |Skill Level:|2|
 |Tech Level:|2|
-|Process Time:|40.0 millisols|
+|Process Time:|20.0 millisols|
 |Tooling:|Chemical|
-|Work Level:|10.0 millisols|
+|Work Level:|5.0 millisols|
 |Power Required:|0.05 kW/hr|
 
 ## Inputs
@@ -26,19 +26,19 @@ hide_summary: true
 | Input      | Amount |
 |--------:|:------|
 |[Ethylene glycol](/docs/definitions/resource/ethylene-glycol)|Resource|0.607 kg|
-|[Terephthalic acid](/docs/definitions/resource/terephthalic-acid)|Resource|1.6613 kg|
-|[Water](/docs/definitions/resource/water)|Resource|0.3604 kg|
+|[Terephthalic acid](/docs/definitions/resource/terephthalic-acid)|Resource|1.661 kg|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[Mylar](/docs/definitions/resource/mylar)|1.9217 kg|
+|[Mylar](/docs/definitions/resource/mylar)|1.908 kg|
+|[Water](/docs/definitions/resource/water)|0.36 kg|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

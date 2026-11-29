@@ -23,24 +23,25 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
+|[Aluminum wire](/docs/definitions/part/aluminum-wire)|Part|2|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|3|
+|[Heat exchanger](/docs/definitions/part/heat-exchanger)|Part|1|
 |[Polyethylene HDPE sheet](/docs/definitions/part/polyethylene-hdpe-sheet)|Part|2|
-|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|2|
-|[aluminum wire](/docs/definitions/part/aluminum-wire)|Part|2|
-|[electrical wire](/docs/definitions/part/electrical-wire)|Part|3|
-|[heat pump](/docs/definitions/part/heat-pump)|Part|1|
-|[water pump small](/docs/definitions/part/water-pump-small)|Part|2|
-|[wire connector](/docs/definitions/part/wire-connector)|Part|6|
+|[Power supply](/docs/definitions/part/power-supply)|Part|1|
+|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|1|
+|[Water pump small](/docs/definitions/part/water-pump-small)|Part|2|
+|[Wire connector](/docs/definitions/part/wire-connector)|Part|6|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[refrigerator](/docs/definitions/part/refrigerator)|1|
+|[Refrigerator](/docs/definitions/part/refrigerator)|1|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

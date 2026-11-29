@@ -20,7 +20,6 @@ Grouped by Type.
 ### Chemical {#A-chemical}
 
 - [Acetic acid](../resource/acetic-acid)
-- [Acetylene](../resource/acetylene)
 - [Activated charcoal](../resource/activated-charcoal)
 - [Baking soda](../resource/baking-soda)
 - [Bis(2-hydroxyethyl) terephthalate](../resource/bis-2-hydroxyethyl--terephthalate)
@@ -44,9 +43,11 @@ Grouped by Type.
 - [Polyester fiber](../resource/polyester-fiber)
 - [Polyester resin](../resource/polyester-resin)
 - [Polyethylene](../resource/polyethylene)
+- [Polyethylene terephthalate (PET)](../resource/polyethylene-terephthalate--pet-)
 - [Polypropylene](../resource/polypropylene)
 - [Polystyrene](../resource/polystyrene)
 - [Polyurethane](../resource/polyurethane)
+- [Polyvinyl chloride resin](../resource/polyvinyl-chloride-resin)
 - [Propylene](../resource/propylene)
 - [Rock salt](../resource/rock-salt)
 - [Silicone elastomer](../resource/silicone-elastomer)
@@ -79,7 +80,6 @@ Grouped by Type.
 - [Nitrate](../resource/nitrate)
 - [Nitrite](../resource/nitrite)
 - [Potash lye](../resource/potash-lye)
-- [Sand](../resource/sand)
 - [Silica](../resource/silica)
 - [Sodium carbonate](../resource/sodium-carbonate)
 - [Sodium oxide](../resource/sodium-oxide)
@@ -89,6 +89,7 @@ Grouped by Type.
 
 ### Construction {#A-construction}
 
+- [Acetylene](../resource/acetylene)
 - [Cement](../resource/cement)
 - [Concrete](../resource/concrete)
 
@@ -182,8 +183,10 @@ Grouped by Type.
 ### Element {#A-element}
 
 - [Aluminum](../resource/aluminum)
+- [Antimony](../resource/antimony)
 - [Argon](../resource/argon)
 - [Barium](../resource/barium)
+- [Bismuth](../resource/bismuth)
 - [Calcium](../resource/calcium)
 - [Carbon](../resource/carbon)
 - [Chlorine](../resource/chlorine)
@@ -195,6 +198,7 @@ Grouped by Type.
 - [Hydrogen](../resource/hydrogen)
 - [Iodine](../resource/iodine)
 - [Iron powder](../resource/iron-powder)
+- [Lead](../resource/lead)
 - [Lithium](../resource/lithium)
 - [Magnesium](../resource/magnesium)
 - [Manganese](../resource/manganese)
@@ -227,6 +231,13 @@ Grouped by Type.
 ### Medical {#A-medical}
 
 - [Immune booster](../resource/immune-booster)
+
+### Metallic {#A-metallic}
+
+- [Aluminum scrap](../resource/aluminum-scrap)
+- [Brass](../resource/brass)
+- [Iron scrap](../resource/iron-scrap)
+- [Steel scrap](../resource/steel-scrap)
 
 ### Mineral {#A-mineral}
 
@@ -281,12 +292,13 @@ Grouped by Type.
 - [Spirulina](../resource/spirulina)
 - [Yeast](../resource/yeast)
 
-### Regolith {#A-regolith}
+### Raw {#A-raw}
 
 - [Regolith](../resource/regolith)
 - [Regolith-B](../resource/regolith-b)
 - [Regolith-C](../resource/regolith-c)
 - [Regolith-D](../resource/regolith-d)
+- [Sand](../resource/sand)
 
 ### Rock {#A-rock}
 
@@ -363,18 +375,26 @@ Grouped by Type.
 
 ### Utility {#A-utility}
 
+- [Acrylonitrile-Butadiene-Styrene (ABS)](../resource/acrylonitrile-butadiene-styrene--abs-)
 - [Aluminized mylar](../resource/aluminized-mylar)
 - [Ferrite magnet](../resource/ferrite-magnet)
 - [Fiber cloth](../resource/fiber-cloth)
+- [Graphite anode](../resource/graphite-anode)
+- [Graphite plate](../resource/graphite-plate)
+- [Kapton tape](../resource/kapton-tape)
 - [Kevlar](../resource/kevlar)
+- [Lexan disk](../resource/lexan-disk)
 - [Liquid crystal](../resource/liquid-crystal)
 - [Mylar](../resource/mylar)
 - [Napkin](../resource/napkin)
 - [Nylon](../resource/nylon)
 - [Paper](../resource/paper)
 - [Paraffin composites](../resource/paraffin-composites)
+- [Polyamide](../resource/polyamide)
 - [Pulp](../resource/pulp)
+- [Self-healing resin](../resource/self-healing-resin)
 - [Toilet tissue](../resource/toilet-tissue)
+- [Vectran](../resource/vectran)
 - [Zeolite](../resource/zeolite)
 
 ### Waste {#A-waste}
@@ -391,5 +411,5 @@ Grouped by Type.
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

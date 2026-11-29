@@ -18,7 +18,7 @@ The Cargo Rover is for transporting cargo from one settlement to another.&#10;&#
 |Base Speed:|30.0 kmph|
 |Crew Size:|2|
 |Cargo Capacity:|6000.0 kg|
-|Empty Mass:|1727.2 kg|
+|Empty Mass:|2096.11 kg|
 |Width:|4.0|
 |Length:|8.0|
 |Base Range:|3252.37 km|
@@ -34,11 +34,11 @@ Total storage: 6000.0 kg
 
 | Resource      | Amount |
 |--------:|:------|
-|[Water](/docs/definitions/resource/water)|800.0|
+|[Water](/docs/definitions/resource/water)|400.0|
 |[Food](/docs/definitions/resource/food)|250.0|
-|[Oxygen](/docs/definitions/resource/oxygen)|650.0|
-|[Black water](/docs/definitions/resource/black-water)|50.0|
+|[Oxygen](/docs/definitions/resource/oxygen)|700.0|
 |[Carbon dioxide](/docs/definitions/resource/carbon-dioxide)|20.0|
+|[Black water](/docs/definitions/resource/black-water)|50.0|
 |[Grey water](/docs/definitions/resource/grey-water)|200.0|
 |[Nitrogen](/docs/definitions/resource/nitrogen)|16.0|
 |[Methanol](/docs/definitions/resource/methanol)|400.0|
@@ -47,5 +47,5 @@ Total storage: 6000.0 kg
 |[Solid waste](/docs/definitions/resource/solid-waste)|80.0|
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

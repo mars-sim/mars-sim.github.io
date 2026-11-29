@@ -1,6 +1,6 @@
 ---
-title: Manufacturing Process - Make Surge Protector with Styrene
-linkTitle: Make Surge Protector with Styrene
+title: Manufacturing Process - Make surge protector with Styrene
+linkTitle: Make surge protector with Styrene
 toc_hide: true
 hide_summary: true
 ---
@@ -25,8 +25,8 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Electrical Wire](/docs/definitions/part/electrical-wire)|Part|2|
-|[Metal Oxide Varistor](/docs/definitions/part/metal-oxide-varistor)|Part|4|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|2|
+|[Metal oxide varistor](/docs/definitions/part/metal-oxide-varistor)|Part|3|
 |[Styrene](/docs/definitions/resource/styrene)|Resource|0.2 kg|
 
 ## Products
@@ -34,11 +34,11 @@ hide_summary: true
 
 | Produce      | Amount |
 |--------:|:------|
-|[Surge Protector](/docs/definitions/part/surge-protector)|1|
+|[Surge protector](/docs/definitions/part/surge-protector)|1|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

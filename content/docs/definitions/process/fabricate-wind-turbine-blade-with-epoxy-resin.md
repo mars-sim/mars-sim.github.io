@@ -28,9 +28,9 @@ hide_summary: true
 |[Aluminum](/docs/definitions/resource/aluminum)|Resource|5.0 kg|
 |[Carbon](/docs/definitions/resource/carbon)|Resource|5.0 kg|
 |[Epoxy resin](/docs/definitions/resource/epoxy-resin)|Resource|10.0 kg|
+|[Fiberglass](/docs/definitions/part/fiberglass)|Part|16|
 |[Polyester fiber](/docs/definitions/resource/polyester-fiber)|Resource|10.0 kg|
 |[Steel ingot](/docs/definitions/part/steel-ingot)|Part|2|
-|[fiberglass](/docs/definitions/part/fiberglass)|Part|16|
 |[styrene](/docs/definitions/resource/styrene)|Resource|10.0 kg|
 
 ## Products
@@ -42,7 +42,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

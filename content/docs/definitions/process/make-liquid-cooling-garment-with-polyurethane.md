@@ -25,14 +25,14 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Aluminized mylar](/docs/definitions/resource/aluminized-mylar)|Resource|0.2 kg|
-|[Fiber cloth](/docs/definitions/resource/fiber-cloth)|Resource|0.2 kg|
+|[Aluminized mylar](/docs/definitions/resource/aluminized-mylar)|Resource|0.1 kg|
+|[Fiber cloth](/docs/definitions/resource/fiber-cloth)|Resource|0.1 kg|
 |[Gas tubing](/docs/definitions/part/gas-tubing)|Part|3|
 |[Liquid tubing](/docs/definitions/part/liquid-tubing)|Part|6|
-|[Nylon](/docs/definitions/resource/nylon)|Resource|0.2 kg|
+|[Nylon](/docs/definitions/resource/nylon)|Resource|0.1 kg|
 |[Paraffin composites](/docs/definitions/resource/paraffin-composites)|Resource|0.1 kg|
 |[Polypropylene](/docs/definitions/resource/polypropylene)|Resource|0.1 kg|
-|[Polyurethane](/docs/definitions/resource/polyurethane)|Resource|0.6 kg|
+|[Polyurethane](/docs/definitions/resource/polyurethane)|Resource|0.15 kg|
 |[Thermoplastic elastomer](/docs/definitions/resource/thermoplastic-elastomer)|Resource|0.1 kg|
 
 ## Products
@@ -44,7 +44,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

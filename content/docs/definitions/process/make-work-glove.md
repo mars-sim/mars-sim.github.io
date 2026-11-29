@@ -24,7 +24,6 @@ hide_summary: true
 | Input      | Amount |
 |--------:|:------|
 |[Cane fiber](/docs/definitions/resource/cane-fiber)|Resource|0.1 kg|
-|[fiberglass](/docs/definitions/part/fiberglass)|Part|1|
 |[fiberglass cloth](/docs/definitions/part/fiberglass-cloth)|Part|1|
 
 ## Products
@@ -36,7 +35,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

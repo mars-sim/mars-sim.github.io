@@ -20,21 +20,21 @@ hide_summary: true
 |--------:|:------|-----:|:----|
 |[Olivine](/docs/definitions/resource/olivine)|20.0|0.001|false|
 |[Sand](/docs/definitions/resource/sand)|61.0|0.0031|false|
-|[Brine Water](/docs/definitions/resource/brine-water)|9.0|5.0E-4|false|
 |[Magnesium](/docs/definitions/resource/magnesium)|10.0|5.0E-4|false|
+|[Brine Water](/docs/definitions/resource/brine-water)|9.0|5.0E-4|false|
 
 Ambient inputs are consumed from the environment.
 
 ## Outputs
 | Name      | Output Rate (kg/sol) | Waste Output |
 |--------:|:------|-----:|:----|
-|[Concrete](/docs/definitions/resource/concrete)|94.0|false|
 |[Hydrogen](/docs/definitions/resource/hydrogen)|1.0|false|
+|[Concrete](/docs/definitions/resource/concrete)|94.0|false|
 
 Waste outputs are released into the environment and do not need to be stored.
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

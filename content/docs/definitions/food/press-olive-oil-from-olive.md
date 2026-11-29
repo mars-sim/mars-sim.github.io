@@ -36,7 +36,7 @@ Ripe olives can yield up to 30% of oil. It&#39;s about &#10;&#9;&#9;&#9;3 kg of 
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -23,12 +23,12 @@ no description available.
 ## Used by Manufacturing Process
 
 - [Make floodlight](/docs/definitions/process/make-floodlight)
-- [Manufacture carbon dioxide laser](/docs/definitions/process/manufacture-carbon-dioxide-laser)
-- [Manufacture helium neon laser](/docs/definitions/process/manufacture-helium-neon-laser)
+- [Fabricate carbon dioxide laser](/docs/definitions/process/fabricate-carbon-dioxide-laser)
+- [Fabricate helium neon laser](/docs/definitions/process/fabricate-helium-neon-laser)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

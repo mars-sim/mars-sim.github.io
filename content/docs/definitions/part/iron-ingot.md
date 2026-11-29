@@ -18,34 +18,47 @@ no description available.
 
 ## Made by Manufacturing Process
 
-- [Cast iron ingot](/docs/definitions/process/cast-iron-ingot)
 - [Recycle iron scrap](/docs/definitions/process/recycle-iron-scrap)
-- [Make iron ingot](/docs/definitions/process/make-iron-ingot)
-- [Make iron ingot with iron oxide](/docs/definitions/process/make-iron-ingot-with-iron-oxide)
+- [Cast iron ingot](/docs/definitions/process/cast-iron-ingot)
 
 ## Used by Manufacturing Process
 
 - [Roll iron sheet](/docs/definitions/process/roll-iron-sheet)
 - [Manufacture turbine generator](/docs/definitions/process/manufacture-turbine-generator)
-- [Make Gears](/docs/definitions/process/make-gears)
+- [Make Bot Head](/docs/definitions/process/make-bot-head)
+- [Make Bot Torso](/docs/definitions/process/make-bot-torso)
+- [Make Bot Arm](/docs/definitions/process/make-bot-arm)
+- [Make Bot Leg](/docs/definitions/process/make-bot-leg)
 - [Manufacture Gearbox](/docs/definitions/process/manufacture-gearbox)
-- [Manufacture Actuator](/docs/definitions/process/manufacture-actuator)
-- [Manufacture Servo Motor](/docs/definitions/process/manufacture-servo-motor)
-- [Manufacture Stepper Motor](/docs/definitions/process/manufacture-stepper-motor)
+- [Manufacture actuator](/docs/definitions/process/manufacture-actuator)
+- [Manufacture servo motor](/docs/definitions/process/manufacture-servo-motor)
+- [Manufacture stepper motor](/docs/definitions/process/manufacture-stepper-motor)
+- [Manufacture 1 kW Motor](/docs/definitions/process/manufacture-1-kw-motor)
+- [Manufacture 1 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-1-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 1 kW Motor with Polyester resin](/docs/definitions/process/manufacture-1-kw-motor-with-polyester-resin)
 - [Manufacture 5 kW Motor](/docs/definitions/process/manufacture-5-kw-motor)
+- [Manufacture 5 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-5-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 5 kW Motor with Polyester resin](/docs/definitions/process/manufacture-5-kw-motor-with-polyester-resin)
 - [Manufacture 10 kW Motor](/docs/definitions/process/manufacture-10-kw-motor)
+- [Manufacture 10 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-10-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 10 kW Motor with Polyester resin](/docs/definitions/process/manufacture-10-kw-motor-with-polyester-resin)
 - [Manufacture 30 kW Motor](/docs/definitions/process/manufacture-30-kw-motor)
+- [Manufacture 30 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-30-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 30 kW Motor with Polyester resin](/docs/definitions/process/manufacture-30-kw-motor-with-polyester-resin)
 - [Make fuel pump](/docs/definitions/process/make-fuel-pump)
 - [Make oxygen pump](/docs/definitions/process/make-oxygen-pump)
-- [Make carbon dioxide pump](/docs/definitions/process/make-carbon-dioxide-pump)
+- [Make carbon dioxide small pump](/docs/definitions/process/make-carbon-dioxide-small-pump)
+- [Make carbon dioxide small pump with Polyethylene](/docs/definitions/process/make-carbon-dioxide-small-pump-with-polyethylene)
+- [Make carbon dioxide large pump](/docs/definitions/process/make-carbon-dioxide-large-pump)
+- [Make carbon dioxide large pump with Polyethylene](/docs/definitions/process/make-carbon-dioxide-large-pump-with-polyethylene)
 - [Make large water pump](/docs/definitions/process/make-large-water-pump)
 - [Make small water pump](/docs/definitions/process/make-small-water-pump)
-- [Make heat pump](/docs/definitions/process/make-heat-pump)
-- [Manufacture transformer](/docs/definitions/process/manufacture-transformer)
+- [Make heat exchanger](/docs/definitions/process/make-heat-exchanger)
+- [Manufacture transformer large](/docs/definitions/process/manufacture-transformer-large)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

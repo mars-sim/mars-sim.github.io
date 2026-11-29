@@ -23,7 +23,6 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Acetylene](/docs/definitions/resource/acetylene)|Resource|0.1 kg|
 |[Aerogel tile](/docs/definitions/part/aerogel-tile)|Part|25|
 |[Epoxy resin](/docs/definitions/resource/epoxy-resin)|Resource|12.75 kg|
 |[Gas tubing](/docs/definitions/part/gas-tubing)|Part|1|
@@ -31,6 +30,7 @@ hide_summary: true
 |[Kevlar](/docs/definitions/resource/kevlar)|Resource|10.0 kg|
 |[Polyethylene](/docs/definitions/resource/polyethylene)|Resource|20.0 kg|
 |[Steel sheet](/docs/definitions/part/steel-sheet)|Part|10|
+|[acetylene](/docs/definitions/resource/acetylene)|Resource|0.2 kg|
 |[gasket](/docs/definitions/part/gasket)|Part|1|
 |[plastic bottle](/docs/definitions/part/plastic-bottle)|Part|1|
 |[valve](/docs/definitions/part/valve)|Part|1|
@@ -44,7 +44,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

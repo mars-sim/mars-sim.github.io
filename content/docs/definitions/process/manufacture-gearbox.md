@@ -23,13 +23,12 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Gear](/docs/definitions/part/gear)|Part|24|
-|[copper wire](/docs/definitions/part/copper-wire)|Part|12|
-|[electrical wire](/docs/definitions/part/electrical-wire)|Part|12|
-|[iron ingot](/docs/definitions/part/iron-ingot)|Part|1|
-|[logic board](/docs/definitions/part/logic-board)|Part|6|
-|[magnesium](/docs/definitions/resource/magnesium)|Resource|0.6 kg|
-|[wire connector](/docs/definitions/part/wire-connector)|Part|12|
+|[Electrical wire](/docs/definitions/part/electrical-wire)|Part|3|
+|[Gear](/docs/definitions/part/gear)|Part|18|
+|[Iron ingot](/docs/definitions/part/iron-ingot)|Part|1|
+|[Logic board](/docs/definitions/part/logic-board)|Part|6|
+|[Magnesium](/docs/definitions/resource/magnesium)|Resource|0.1 kg|
+|[Wire connector](/docs/definitions/part/wire-connector)|Part|6|
 
 ## Products
 
@@ -37,10 +36,11 @@ hide_summary: true
 | Produce      | Amount |
 |--------:|:------|
 |[Gearbox](/docs/definitions/part/gearbox)|6|
+|[Iron scrap](/docs/definitions/resource/iron-scrap)|5.264 kg|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

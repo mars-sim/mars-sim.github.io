@@ -20,6 +20,15 @@ hide_summary: true
 
 ## Used by Manufacturing Process
 
+- [Make airleak patch](/docs/definitions/process/make-airleak-patch)
+- [Manufacture 1 kW Motor](/docs/definitions/process/manufacture-1-kw-motor)
+- [Manufacture 1 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-1-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 5 kW Motor](/docs/definitions/process/manufacture-5-kw-motor)
+- [Manufacture 5 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-5-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 10 kW Motor](/docs/definitions/process/manufacture-10-kw-motor)
+- [Manufacture 10 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-10-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture 30 kW Motor](/docs/definitions/process/manufacture-30-kw-motor)
+- [Manufacture 30 kW Motor with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-30-kw-motor-with-acrylonitrile-butadiene-styrene--abs-)
 - [Manufacture large methane fuel tank](/docs/definitions/process/manufacture-large-methane-fuel-tank)
 - [Manufacture medium methane fuel tank](/docs/definitions/process/manufacture-medium-methane-fuel-tank)
 - [Manufacture small methane fuel tank](/docs/definitions/process/manufacture-small-methane-fuel-tank)
@@ -28,22 +37,21 @@ hide_summary: true
 - [Manufacture small methanol fuel tank](/docs/definitions/process/manufacture-small-methanol-fuel-tank)
 - [Fabricate wind turbine blade with Epoxy resin](/docs/definitions/process/fabricate-wind-turbine-blade-with-epoxy-resin)
 - [Make Fiberglass-epoxy composite](/docs/definitions/process/make-fiberglass-epoxy-composite)
-- [Manufacture memory module](/docs/definitions/process/manufacture-memory-module)
-- [Manufacture microcontroller](/docs/definitions/process/manufacture-microcontroller)
+- [Fabricate memory module](/docs/definitions/process/fabricate-memory-module)
+- [Fabricate microcontroller](/docs/definitions/process/fabricate-microcontroller)
 - [Manufacture radio](/docs/definitions/process/manufacture-radio)
 - [Manufacture loudspeaker](/docs/definitions/process/manufacture-loudspeaker)
+- [Manufacture headset](/docs/definitions/process/manufacture-headset)
 - [Manufacture diode](/docs/definitions/process/manufacture-diode)
-- [Manufacture diode with Aluminum oxide](/docs/definitions/process/manufacture-diode-with-aluminum-oxide)
 - [Manufacture power transistor](/docs/definitions/process/manufacture-power-transistor)
-- [Manufacture power transistor with Aluminum oxide](/docs/definitions/process/manufacture-power-transistor-with-aluminum-oxide)
 - [Manufacture logic board](/docs/definitions/process/manufacture-logic-board)
-- [Manufacture logic board with Aluminum oxide](/docs/definitions/process/manufacture-logic-board-with-aluminum-oxide)
+- [Make metal oxide varistor with Epoxy resin](/docs/definitions/process/make-metal-oxide-varistor-with-epoxy-resin)
 - [Manufacture data recorder](/docs/definitions/process/manufacture-data-recorder)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

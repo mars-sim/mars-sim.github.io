@@ -24,7 +24,7 @@ Bake Wheat Burger Bun from Wheat Flour
 | Input      | Amount |
 |--------:|:------|
 |[Sesame Seed](/docs/definitions/resource/sesame-seed)|Resource|0.05 kg|
-|[Wheat flour](/docs/definitions/resource/wheat-flour)|Resource|0.95 kg|
+|[Wheat flour](/docs/definitions/resource/wheat-flour)|Resource|0.94 kg|
 |[oven](/docs/definitions/part/oven)|Part|1|
 |[water](/docs/definitions/resource/water)|Resource|1.0 kg|
 |[yeast](/docs/definitions/resource/yeast)|Resource|0.01 kg|
@@ -34,12 +34,13 @@ Bake Wheat Burger Bun from Wheat Flour
 
 | Produce      | Amount |
 |--------:|:------|
+|[Grey water](/docs/definitions/resource/grey-water)|1.0 kg|
 |[Wheat Bun](/docs/definitions/resource/wheat-bun)|1.0 kg|
 |[oven](/docs/definitions/part/oven)|1|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

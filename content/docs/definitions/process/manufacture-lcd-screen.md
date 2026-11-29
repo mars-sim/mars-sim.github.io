@@ -23,7 +23,7 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Glass](/docs/definitions/resource/glass)|Resource|1.7 kg|
+|[Glass](/docs/definitions/resource/glass)|Resource|1.65 kg|
 |[Liquid crystal](/docs/definitions/resource/liquid-crystal)|Resource|0.25 kg|
 |[Polarizer film](/docs/definitions/part/polarizer-film)|Part|2|
 
@@ -36,7 +36,7 @@ hide_summary: true
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

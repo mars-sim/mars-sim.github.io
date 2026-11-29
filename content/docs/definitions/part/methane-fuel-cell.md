@@ -18,16 +18,15 @@ Assume each advanced, thin-film, solid oxide fuel cell (SOFC) can generate 200W&
 
 ## Made by Manufacturing Process
 
-- [Make methane solid oxide fuel cells](/docs/definitions/process/make-methane-solid-oxide-fuel-cells)
-- [Make methane solid oxide fuel cells with Aluminum oxide](/docs/definitions/process/make-methane-solid-oxide-fuel-cells-with-aluminum-oxide)
+- [Manufacture methane solid oxide fuel cells](/docs/definitions/process/manufacture-methane-solid-oxide-fuel-cells)
 
 ## Used by Manufacturing Process
 
-- [Make methane fuel cell stack](/docs/definitions/process/make-methane-fuel-cell-stack)
+- [Manufacture methane fuel cell stack](/docs/definitions/process/manufacture-methane-fuel-cell-stack)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

@@ -28,23 +28,29 @@ No Description
 - [Make bleaching chemical for paper making](/docs/definitions/process/make-bleaching-chemical-for-paper-making)
 - [Make bleaching chemical for paper making (large batch)](/docs/definitions/process/make-bleaching-chemical-for-paper-making--large-batch-)
 - [Make hydrogen peroxide](/docs/definitions/process/make-hydrogen-peroxide)
+- [Make Sulphuric acid](/docs/definitions/process/make-sulphuric-acid)
 - [Make crop fertilizers with Oxygen](/docs/definitions/process/make-crop-fertilizers-with-oxygen)
 - [Make Nitrites](/docs/definitions/process/make-nitrites)
 - [Make Nitrates](/docs/definitions/process/make-nitrates)
 - [Make steel ingot from iron oxide](/docs/definitions/process/make-steel-ingot-from-iron-oxide)
 - [Produce Terephthalic Acid](/docs/definitions/process/produce-terephthalic-acid)
+- [Produce polyvinyl chloride resin](/docs/definitions/process/produce-polyvinyl-chloride-resin)
+- [Make Kapton tape](/docs/definitions/process/make-kapton-tape)
+- [Make Polyamide](/docs/definitions/process/make-polyamide)
 - [Make Nylon](/docs/definitions/process/make-nylon)
 - [Make Kevlar](/docs/definitions/process/make-kevlar)
+- [Make power cable](/docs/definitions/process/make-power-cable)
 - [Make polarizer film](/docs/definitions/process/make-polarizer-film)
 - [Make liquid crystal](/docs/definitions/process/make-liquid-crystal)
 - [Produce bisphenol-a](/docs/definitions/process/produce-bisphenol-a)
 - [Make ceramic electrolyte](/docs/definitions/process/make-ceramic-electrolyte)
-- [Make ceramic electrolyte with Aluminum oxide](/docs/definitions/process/make-ceramic-electrolyte-with-aluminum-oxide)
+- [Manufacture Methanol reformer medium](/docs/definitions/process/manufacture-methanol-reformer-medium)
+- [Manufacture Methanol reformer large](/docs/definitions/process/manufacture-methanol-reformer-large)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

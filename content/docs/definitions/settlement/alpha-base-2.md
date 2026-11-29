@@ -149,7 +149,7 @@ Alpha Base 2 (8*3 + 12*3 &#61; 24 + 36 &#61; 50)
 |[Bore drill pipe](/docs/definitions/part/bore-drill-pipe)|Part|120|
 |[Bulldozer blade](/docs/definitions/part/bulldozer-blade)|Part|12|
 |[Carbon dioxide laser](/docs/definitions/part/carbon-dioxide-laser)|Part|32|
-|[Carbon dioxide pump](/docs/definitions/part/carbon-dioxide-pump)|Part|18|
+|[Carbon dioxide small pump](/docs/definitions/part/carbon-dioxide-small-pump)|Part|18|
 |[Charcoal filter](/docs/definitions/part/charcoal-filter)|Part|30|
 |[Communications circuit board](/docs/definitions/part/communications-circuit-board)|Part|39|
 |[Condenser coil](/docs/definitions/part/condenser-coil)|Part|6|
@@ -160,7 +160,7 @@ Alpha Base 2 (8*3 + 12*3 &#61; 24 + 36 &#61; 50)
 |[Decontamination kit](/docs/definitions/part/decontamination-kit)|Part|12|
 |[Drilling rig](/docs/definitions/part/drilling-rig)|Part|6|
 |[Dynamic Albedo of Neutrons Meter](/docs/definitions/part/dynamic-albedo-of-neutrons-meter)|Part|5|
-|[EVA antenna](/docs/definitions/part/eva-antenna)|Part|192|
+|[EVA antenna](/docs/definitions/part/eva-antenna)|Part|197|
 |[EVA backpack](/docs/definitions/part/eva-backpack)|Part|48|
 |[EVA battery](/docs/definitions/part/eva-battery)|Part|96|
 |[EVA boot](/docs/definitions/part/eva-boot)|Part|96|
@@ -183,9 +183,10 @@ Alpha Base 2 (8*3 + 12*3 &#61; 24 + 36 &#61; 50)
 |[Gearbox](/docs/definitions/part/gearbox)|Part|6|
 |[Gravity Gradiometer](/docs/definitions/part/gravity-gradiometer)|Part|5|
 |[Ground Penetrating Radar](/docs/definitions/part/ground-penetrating-radar)|Part|5|
+|[Headset](/docs/definitions/part/headset)|Part|30|
+|[Heat Exchanger](/docs/definitions/part/heat-exchanger)|Part|12|
 |[Heat pipe](/docs/definitions/part/heat-pipe)|Part|156|
 |[Heat probe](/docs/definitions/part/heat-probe)|Part|50|
-|[Heat pump](/docs/definitions/part/heat-pump)|Part|12|
 |[Heating element](/docs/definitions/part/heating-element)|Part|156|
 |[Helium neon laser](/docs/definitions/part/helium-neon-laser)|Part|32|
 |[Helmet visor](/docs/definitions/part/helmet-visor)|Part|48|
@@ -202,18 +203,21 @@ Alpha Base 2 (8*3 + 12*3 &#61; 24 + 36 &#61; 50)
 |[Methanol fuel cell stack medium](/docs/definitions/part/methanol-fuel-cell-stack-medium)|Part|26|
 |[Microcontroller](/docs/definitions/part/microcontroller)|Part|390|
 |[Microwave](/docs/definitions/part/microwave)|Part|18|
+|[Motor 1 kW](/docs/definitions/part/motor-1-kw)|Part|54|
 |[Motor 10 kW](/docs/definitions/part/motor-10-kw)|Part|26|
 |[Motor 30 kW](/docs/definitions/part/motor-30-kw)|Part|13|
 |[Motor 5 kW](/docs/definitions/part/motor-5-kw)|Part|39|
 |[Mushroom containment kit](/docs/definitions/part/mushroom-containment-kit)|Part|30|
 |[Navigation circuit board](/docs/definitions/part/navigation-circuit-board)|Part|26|
-|[Optical lens](/docs/definitions/part/optical-lens)|Part|130|
-|[Optical prism](/docs/definitions/part/optical-prism)|Part|130|
+|[Optical lens](/docs/definitions/part/optical-lens)|Part|70|
+|[Optical prism](/docs/definitions/part/optical-prism)|Part|70|
 |[Oven](/docs/definitions/part/oven)|Part|30|
 |[Oxygen](/docs/definitions/resource/oxygen)|Resource|5760.0 kg|
 |[Oxygen pump](/docs/definitions/part/oxygen-pump)|Part|12|
 |[Pathogen filter](/docs/definitions/part/pathogen-filter)|Part|18|
 |[Petri dish](/docs/definitions/part/petri-dish)|Part|600|
+|[Photodetector](/docs/definitions/part/photodetector)|Part|70|
+|[Photodiode](/docs/definitions/part/photodiode)|Part|70|
 |[Plasma cutter](/docs/definitions/part/plasma-cutter)|Part|12|
 |[Plastic bottle](/docs/definitions/part/plastic-bottle)|Part|1080|
 |[Plastic pipe](/docs/definitions/part/plastic-pipe)|Part|108|
@@ -223,6 +227,7 @@ Alpha Base 2 (8*3 + 12*3 &#61; 24 + 36 &#61; 50)
 |[Power transistor](/docs/definitions/part/power-transistor)|Part|390|
 |[Pressure suit](/docs/definitions/part/pressure-suit)|Part|96|
 |[Propeller](/docs/definitions/part/propeller)|Part|26|
+|[Radio](/docs/definitions/part/radio)|Part|35|
 |[Radio antenna](/docs/definitions/part/radio-antenna)|Part|52|
 |[Refrigerator](/docs/definitions/part/refrigerator)|Part|18|
 |[Rover control panel](/docs/definitions/part/rover-control-panel)|Part|12|
@@ -232,18 +237,19 @@ Alpha Base 2 (8*3 + 12*3 &#61; 24 + 36 &#61; 50)
 |[Satellite dish](/docs/definitions/part/satellite-dish)|Part|26|
 |[Seismoelectric Sensor](/docs/definitions/part/seismoelectric-sensor)|Part|50|
 |[Semiconductor wafer](/docs/definitions/part/semiconductor-wafer)|Part|30|
-|[Servo motor](/docs/definitions/part/servo-motor)|Part|8|
+|[Servo motor](/docs/definitions/part/servo-motor)|Part|56|
 |[Soil compactor](/docs/definitions/part/soil-compactor)|Part|12|
 |[Solar panel](/docs/definitions/part/solar-panel)|Part|12|
 |[Spark plug](/docs/definitions/part/spark-plug)|Part|108|
 |[Steel pipe](/docs/definitions/part/steel-pipe)|Part|72|
-|[Stepper motor](/docs/definitions/part/stepper-motor)|Part|52|
+|[Stepper motor](/docs/definitions/part/stepper-motor)|Part|56|
 |[Stove](/docs/definitions/part/stove)|Part|18|
 |[Suit heating unit](/docs/definitions/part/suit-heating-unit)|Part|48|
 |[Surface Nuclear Magnetic Resonance Sounder](/docs/definitions/part/surface-nuclear-magnetic-resonance-sounder)|Part|5|
 |[Time Domain Electromagnetic Sounder](/docs/definitions/part/time-domain-electromagnetic-sounder)|Part|5|
 |[Timing belt](/docs/definitions/part/timing-belt)|Part|96|
-|[Transformer](/docs/definitions/part/transformer)|Part|32|
+|[Transformer large](/docs/definitions/part/transformer-large)|Part|8|
+|[Transformer small](/docs/definitions/part/transformer-small)|Part|32|
 |[Utility vehicle control panel](/docs/definitions/part/utility-vehicle-control-panel)|Part|12|
 |[Valve](/docs/definitions/part/valve)|Part|288|
 |[Vehicle chassis panel](/docs/definitions/part/vehicle-chassis-panel)|Part|24|
@@ -266,7 +272,7 @@ Alpha Base 2 (8*3 + 12*3 &#61; 24 + 36 &#61; 50)
 |barrel|120|
 |wheelbarrow|24|
 |specimen box|120|
-|eva suit|36|
+|eva suit|52|
 |data recorder|24|
 |bag|120|
 |large bag|120|
@@ -305,5 +311,5 @@ Alpha Base 2 (8*3 + 12*3 &#61; 24 + 36 &#61; 50)
 |Scale up Delivery|300|[Resupply for Phase 3](/docs/definitions/manifest/resupply-for-phase-3)|-1|
     
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

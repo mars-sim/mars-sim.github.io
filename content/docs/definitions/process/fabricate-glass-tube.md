@@ -23,18 +23,18 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[sand](/docs/definitions/resource/sand)|Resource|10.0 kg|
+|[Sand](/docs/definitions/resource/sand)|Resource|10.0 kg|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[glass tube](/docs/definitions/part/glass-tube)|2|
+|[Glass tube](/docs/definitions/part/glass-tube)|2|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

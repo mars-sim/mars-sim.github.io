@@ -13,7 +13,7 @@ no description available.
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|20.0 kg|
+|Mass:|19.712 kg|
 |Type:|Kitchen|
 
 ## Made by Manufacturing Process
@@ -23,7 +23,7 @@ no description available.
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

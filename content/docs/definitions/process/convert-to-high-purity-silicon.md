@@ -17,28 +17,28 @@ hide_summary: true
 |Skill Level:|2|
 |Tech Level:|3|
 |Process Time:|500.0 millisols|
-|Tooling:|3D Printer|
+|Tooling:|Chemical|
 |Work Level:|50.0 millisols|
-|Power Required:|0.9 kW/hr|
+|Power Required:|1.5 kW/hr|
 
 ## Inputs
 
 | Input      | Amount |
 |--------:|:------|
-|[Carbon](/docs/definitions/resource/carbon)|Resource|12.01 kg|
-|[Silica](/docs/definitions/resource/silica)|Resource|69.09 kg|
+|[Carbon](/docs/definitions/resource/carbon)|Resource|24.0 kg|
+|[Silica](/docs/definitions/resource/silica)|Resource|60.0 kg|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[Carbon monoxide](/docs/definitions/resource/carbon-monoxide)|28.01 kg|
-|[Silicon](/docs/definitions/resource/silicon)|28.09 kg|
+|[Carbon monoxide](/docs/definitions/resource/carbon-monoxide)|28.0 kg|
+|[Silicon](/docs/definitions/resource/silicon)|56.0 kg|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

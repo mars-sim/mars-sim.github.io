@@ -31,7 +31,6 @@ Fiber processed from Sugarcane.
 - [Make EVA backpack with Polypropylene](/docs/definitions/process/make-eva-backpack-with-polypropylene)
 - [Make work glove](/docs/definitions/process/make-work-glove)
 - [Make fiber cloth](/docs/definitions/process/make-fiber-cloth)
-- [Make biosensor](/docs/definitions/process/make-biosensor)
 
 
 ## Made by Food Process
@@ -46,6 +45,6 @@ Fiber processed from Sugarcane.
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

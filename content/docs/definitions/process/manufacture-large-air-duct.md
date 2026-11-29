@@ -14,27 +14,28 @@ hide_summary: true
 |Type:|Manufacture|
 |Skill Level:|0|
 |Tech Level:|1|
-|Process Time:|50.0 millisols|
+|Process Time:|5.0 millisols|
 |Tooling:|3D Printer|
-|Work Level:|50.0 millisols|
+|Work Level:|20.0 millisols|
 |Power Required:|0.3 kW/hr|
 
 ## Inputs
 
 | Input      | Amount |
 |--------:|:------|
-|[aluminum sheet](/docs/definitions/part/aluminum-sheet)|Part|1|
+|[Aluminum sheet](/docs/definitions/part/aluminum-sheet)|Part|1|
 
 ## Products
 
 
 | Produce      | Amount |
 |--------:|:------|
-|[air duct](/docs/definitions/part/air-duct)|2|
+|[Air duct](/docs/definitions/part/air-duct)|5|
+|[Aluminum scrap](/docs/definitions/resource/aluminum-scrap)|0.72 kg|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

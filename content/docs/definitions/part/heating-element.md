@@ -13,7 +13,7 @@ The heating element is a thermofoil conductive&#10;&#9;&#9;electrical element em
 
 | Attribute      | Value |
 |--------:|:------|
-|Mass:|1.0 kg|
+|Mass:|0.25 kg|
 |Type:|Electrical|
 
 ## Made by Manufacturing Process
@@ -28,11 +28,10 @@ The heating element is a thermofoil conductive&#10;&#9;&#9;electrical element em
 - [Make mushroom containment kit](/docs/definitions/process/make-mushroom-containment-kit)
 - [Manufacture SLS 3D Printer](/docs/definitions/process/manufacture-sls-3d-printer)
 - [Manufacture plasma cutter](/docs/definitions/process/manufacture-plasma-cutter)
-- [Manufacture plasma cutter with Aluminum oxide](/docs/definitions/process/manufacture-plasma-cutter-with-aluminum-oxide)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

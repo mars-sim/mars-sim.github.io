@@ -18,17 +18,16 @@ Assume each methanol fuel cell can generate 200W&#10;&#9;&#9;continuous power. A
 
 ## Made by Manufacturing Process
 
-- [Make methanol fuel cells](/docs/definitions/process/make-methanol-fuel-cells)
-- [Make methanol fuel cells with Aluminum oxide](/docs/definitions/process/make-methanol-fuel-cells-with-aluminum-oxide)
+- [Manufacture methanol fuel cells](/docs/definitions/process/manufacture-methanol-fuel-cells)
 
 ## Used by Manufacturing Process
 
-- [Make large methanol fuel cell stack](/docs/definitions/process/make-large-methanol-fuel-cell-stack)
-- [Make medium methanol fuel cell stack](/docs/definitions/process/make-medium-methanol-fuel-cell-stack)
+- [Manufacture large methanol fuel cell stack](/docs/definitions/process/manufacture-large-methanol-fuel-cell-stack)
+- [Manufacture medium methanol fuel cell stack](/docs/definitions/process/manufacture-medium-methanol-fuel-cell-stack)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

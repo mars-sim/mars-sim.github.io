@@ -18,8 +18,8 @@ hide_summary: true
 |Population Threshold:|6|
 
 ## Objectives
-- Transportation Hub
 - Research Campus
+- Transportation Hub
 
 ## Preferred Leader Jobs
 - Areologist
@@ -45,5 +45,5 @@ None defined.
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 

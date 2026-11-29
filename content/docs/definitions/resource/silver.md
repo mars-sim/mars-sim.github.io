@@ -23,14 +23,23 @@ An element.
 
 ## Used by Manufacturing Process
 
-- [Fabricate solar parabolic mirror](/docs/definitions/process/fabricate-solar-parabolic-mirror)
-- [Manufacture memory module](/docs/definitions/process/manufacture-memory-module)
-- [Manufacture microcontroller](/docs/definitions/process/manufacture-microcontroller)
+- [Manufacture solar parabolic mirror](/docs/definitions/process/manufacture-solar-parabolic-mirror)
+- [Fabricate biosensor](/docs/definitions/process/fabricate-biosensor)
+- [Fabricate biosensor with Polyester fiber](/docs/definitions/process/fabricate-biosensor-with-polyester-fiber)
+- [Fabricate memory module](/docs/definitions/process/fabricate-memory-module)
+- [Fabricate microcontroller](/docs/definitions/process/fabricate-microcontroller)
+- [Fabricate photodiode](/docs/definitions/process/fabricate-photodiode)
+- [Fabricate photodetector](/docs/definitions/process/fabricate-photodetector)
+- [Fabricate signal processing chip](/docs/definitions/process/fabricate-signal-processing-chip)
+- [Manufacture fuse](/docs/definitions/process/manufacture-fuse)
+- [Manufacture fuse with Brass](/docs/definitions/process/manufacture-fuse-with-brass)
+- [Manufacture fuse with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-fuse-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture fuse with Silica](/docs/definitions/process/manufacture-fuse-with-silica)
 
 
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

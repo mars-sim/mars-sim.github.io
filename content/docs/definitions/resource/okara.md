@@ -32,8 +32,8 @@ The Soy Pulp consisting of insoluble parts of the soybean which&#10;&#9;&#9; aft
 ## Used by Food Process
 
 - [Make Okara Protein Bar](/docs/definitions/food/make-okara-protein-bar)
-- [Make Okara Protein Bar with Spirulina](/docs/definitions/food/make-okara-protein-bar-with-spirulina)
 - [Make Okara Protein Bar with glucose](/docs/definitions/food/make-okara-protein-bar-with-glucose)
+- [Make Okara Protein Bar with Spirulina](/docs/definitions/food/make-okara-protein-bar-with-spirulina)
 - [Make Okara Protein Bar with sugarcane juice](/docs/definitions/food/make-okara-protein-bar-with-sugarcane-juice)
 - [Make Okara Protein Bar with Blueberry](/docs/definitions/food/make-okara-protein-bar-with-blueberry)
 - [Make Okara Protein Bar with rice](/docs/definitions/food/make-okara-protein-bar-with-rice)
@@ -47,6 +47,6 @@ The Soy Pulp consisting of insoluble parts of the soybean which&#10;&#9;&#9; aft
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 

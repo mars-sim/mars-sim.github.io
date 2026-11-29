@@ -23,10 +23,8 @@ hide_summary: true
 
 | Input      | Amount |
 |--------:|:------|
-|[Polyethylene HDPE sheet](/docs/definitions/part/polyethylene-hdpe-sheet)|Part|1|
-|[Steel sheet](/docs/definitions/part/steel-sheet)|Part|1|
-|[Stepper Motor](/docs/definitions/part/stepper-motor)|Part|1|
-|[aluminum wire](/docs/definitions/part/aluminum-wire)|Part|1|
+|[Polycarbonate resin](/docs/definitions/resource/polycarbonate-resin)|Resource|3.0 kg|
+|[Stepper Motor](/docs/definitions/part/stepper-motor)|Part|3|
 |[electrical wire](/docs/definitions/part/electrical-wire)|Part|1|
 |[wire connector](/docs/definitions/part/wire-connector)|Part|3|
 
@@ -35,11 +33,11 @@ hide_summary: true
 
 | Produce      | Amount |
 |--------:|:------|
-|[ventilation fan](/docs/definitions/part/ventilation-fan)|1|
+|[ventilation fan](/docs/definitions/part/ventilation-fan)|3|
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
 

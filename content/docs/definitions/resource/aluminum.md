@@ -21,7 +21,7 @@ An element.
 
 - [Break down meteorite](/docs/definitions/process/break-down-meteorite)
 - [Cast aluminum ingot](/docs/definitions/process/cast-aluminum-ingot)
-- [Make aluminum](/docs/definitions/process/make-aluminum)
+- [Reduce aluminum oxide by electrolysis](/docs/definitions/process/reduce-aluminum-oxide-by-electrolysis)
 
 ## Used by Manufacturing Process
 
@@ -31,6 +31,8 @@ An element.
 - [Make steering wheel](/docs/definitions/process/make-steering-wheel)
 - [Make steering wheel with Polycarbonate resin](/docs/definitions/process/make-steering-wheel-with-polycarbonate-resin)
 - [Make steering wheel with Styrene](/docs/definitions/process/make-steering-wheel-with-styrene)
+- [Make electrical wire with Aluminum](/docs/definitions/process/make-electrical-wire-with-aluminum)
+- [Roll heat pipe from aluminum](/docs/definitions/process/roll-heat-pipe-from-aluminum)
 - [Fabricate wind turbine blade](/docs/definitions/process/fabricate-wind-turbine-blade)
 - [Fabricate wind turbine blade with Polycarbonate resin](/docs/definitions/process/fabricate-wind-turbine-blade-with-polycarbonate-resin)
 - [Fabricate wind turbine blade with Fiber Cloth](/docs/definitions/process/fabricate-wind-turbine-blade-with-fiber-cloth)
@@ -39,12 +41,19 @@ An element.
 - [Manufacture EVA battery](/docs/definitions/process/manufacture-eva-battery)
 - [Manufacture EVA battery with Polypropylene](/docs/definitions/process/manufacture-eva-battery-with-polypropylene)
 - [Make ceramic electrolyte](/docs/definitions/process/make-ceramic-electrolyte)
-- [Make methane solid oxide fuel cells](/docs/definitions/process/make-methane-solid-oxide-fuel-cells)
-- [Make methanol fuel cells](/docs/definitions/process/make-methanol-fuel-cells)
+- [Manufacture methane solid oxide fuel cells](/docs/definitions/process/manufacture-methane-solid-oxide-fuel-cells)
+- [Manufacture methanol fuel cells](/docs/definitions/process/manufacture-methanol-fuel-cells)
+- [Manufacture Methanol reformer medium](/docs/definitions/process/manufacture-methanol-reformer-medium)
+- [Manufacture Methanol reformer large](/docs/definitions/process/manufacture-methanol-reformer-large)
 - [Manufacture resistor](/docs/definitions/process/manufacture-resistor)
 - [Manufacture capacitor](/docs/definitions/process/manufacture-capacitor)
 - [Manufacture diode](/docs/definitions/process/manufacture-diode)
 - [Manufacture power transistor](/docs/definitions/process/manufacture-power-transistor)
+- [Manufacture fuse](/docs/definitions/process/manufacture-fuse)
+- [Manufacture fuse with Brass](/docs/definitions/process/manufacture-fuse-with-brass)
+- [Manufacture fuse with Acrylonitrile-Butadiene-Styrene (ABS)](/docs/definitions/process/manufacture-fuse-with-acrylonitrile-butadiene-styrene--abs-)
+- [Manufacture fuse with Silica](/docs/definitions/process/manufacture-fuse-with-silica)
+- [Manufacture heat sink](/docs/definitions/process/manufacture-heat-sink)
 - [Manufacture logic board](/docs/definitions/process/manufacture-logic-board)
 - [Manufacture plasma cutter](/docs/definitions/process/manufacture-plasma-cutter)
 - [Manufacture insulation board](/docs/definitions/process/manufacture-insulation-board)
@@ -56,6 +65,6 @@ An element.
     
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-08T08:43:01.4265212" >}}
+{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
 
 
