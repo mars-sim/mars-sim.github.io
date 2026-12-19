@@ -33,10 +33,9 @@ The Hallway is a 2m wide pressurized access tube connecting inhabitable building
 
 ## Power Sources
       
-
-## Heating Sources
-
+- Solar Power Source
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
+
+{{< definition-tail version="4.2" generatedOn="2026-12-19T12:07:51.2787933" >}}
 

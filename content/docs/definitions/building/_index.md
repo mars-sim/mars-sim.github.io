@@ -56,7 +56,6 @@ Grouped by Category.
 - [Bioreactor-F](../building/bioreactor-f)
 - [Bioreactor-G](../building/bioreactor-g)
 - [Bioreactor-M](../building/bioreactor-m)
-- [Laboratory](../building/laboratory)
 - [Mining Lab](../building/mining-lab)
 - [Research Hab](../building/research-hab)
 - [Server Farm](../building/server-farm)
@@ -107,6 +106,7 @@ Grouped by Category.
 - [Core A](../building/core-a)
 - [Core B](../building/core-b)
 - [Core C](../building/core-c)
+- [Core3x3](../building/core3x3)
 - [Fuel Storage](../building/fuel-storage)
 - [Gas Storage](../building/gas-storage)
 - [Ice Storage](../building/ice-storage)
@@ -125,11 +125,13 @@ Grouped by Category.
 
 ### Workshop {#A-workshop}
 
+- [Fabrication Shop](../building/fabrication-shop)
+- [Laboratory](../building/laboratory)
 - [Machinery Hab](../building/machinery-hab)
 - [Manufacturing Shed](../building/manufacturing-shed)
 - [Workshop](../building/workshop)
 
 
 
-{{< definition-tail version="4.1" generatedOn="2026-11-29T16:18:14.8486885" >}}
+{{< definition-tail version="4.2" generatedOn="2026-12-19T12:07:51.2787933" >}}
 
